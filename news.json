@@ -1,5 +1,95 @@
 [
   {
+    "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
+    "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its electrical and magnetic properties. But because a single crystal can support such a huge number of plausible spin patterns, it would be impossible to test them one at a time.",
+    "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/symmetry-shortcut-narr.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-11-28T18:20:01+00:00"
+  },
+  {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-11-28T17:46:47+00:00"
+  },
+  {
+    "title": "How learning on the land is bringing back traditional food knowledge and healing",
+    "summary": "A viral 2017 poll claimed that 7% of American adults believe chocolate milk comes from brown cows. The results drew a lot of laughs, along with criticism of the poll's accuracy. But nearly a decade later, the results still raise an important question: How much do people really know about where their food comes from and how it's grown?",
+    "url": "https://phys.org/news/2026-11-traditional-food-knowledge.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/field-trip.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-11-28T17:40:01+00:00"
+  },
+  {
+    "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
+    "summary": "Sewing together a blood vessel just a millimeter wide is delicate work. The connection must withstand each pulse while limiting damage to the vessel's inner lining. A new adhesive inspired by plant roots offers another approach. In rats, it cut the average joining time from about 39 minutes to less than nine while preserving a smoother passage for blood.",
+    "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/plant-inspired-adhesiv-1.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-11-28T17:00:01+00:00"
+  },
+  {
+    "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
+    "summary": "Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these blasts within a centimeter (0.4 inches) of each other's eyes and brains.",
+    "url": "https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/snapping-shrimp-withou.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-11-28T16:00:01+00:00"
+  },
+  {
+    "title": "New agent framework facilitates biological database retrieval and integration",
+    "summary": "Biological research questions often span multiple bioinformatics databases, which differ in data structures, access interfaces and coverage. To retrieve and integrate data across databases, researchers need to select suitable sources and call the corresponding query interfaces.",
+    "url": "https://phys.org/news/2026-11-agent-framework-biological-database.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-agent-framework-fa-2.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-11-28T15:00:04+00:00"
+  },
+  {
+    "title": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests",
+    "summary": "People may have been getting high off cannabis earlier than previously thought—at least 2,800 years ago, a new study suggests.",
+    "url": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/switzerland-cannabis-s.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-11-28T14:00:02+00:00"
+  },
+  {
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-11-28T14:00:00+00:00"
+  },
+  {
+    "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+    "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "image": "https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-11-28T13:44:12+00:00"
+  },
+  {
+    "title": "Why squeezing a rock can pull it apart",
+    "summary": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this phenomenon has remained largely unclear.",
+    "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/squeezing-brittle-mate.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-11-28T12:40:01+00:00"
+  },
+  {
     "title": "Apollo 17 VIP Site Anaglyph",
     "summary": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground.",
     "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
@@ -16,6 +106,15 @@
     "source": "Phys.org",
     "category": "Science",
     "published": "2026-11-28T04:20:02+00:00"
+  },
+  {
+    "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+    "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+    "image": "https://www.sciencedaily.com/images/1920/neonate-eastern-pacific-leatherback-turtle.webp",
+    "source": "ScienceDaily",
+    "category": "Science",
+    "published": "2026-11-28T04:03:17+00:00"
   },
   {
     "title": "Event Horizon Telescope views the dynamics and geometry of a black hole jet in extreme detail",
@@ -36,6 +135,15 @@
     "published": "2026-11-28T01:40:01+00:00"
   },
   {
+    "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+    "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+    "image": "https://www.sciencedaily.com/images/1920/ultra-faint-galaxy-lap1-b.webp",
+    "source": "ScienceDaily",
+    "category": "Space",
+    "published": "2026-11-28T01:30:16+00:00"
+  },
+  {
     "title": "New technologies help Natural History Museum uncover 92 species in its transformed gardens",
     "summary": "The Natural History Museum's transformed gardens in South Kensington are revealing new insights into London's urban wildlife. Among the 92 species recorded at the site for the first time between its reopening in July 2024 and the end of 2025 are the striking emperor moth and small red-eyed damselfly.",
     "url": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
@@ -52,69 +160,6 @@
     "source": "Phys.org",
     "category": "Discoveries",
     "published": "2026-11-28T00:00:01+00:00"
-  },
-  {
-    "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
-    "summary": "To predict how a material will behave, we need to know which atoms are located where. This allows us, for example, to explain whether a material is suitable as a catalyst for certain chemical reactions. But often, that is not enough: even if all the atoms stay exactly where they are, the distribution of electric charge within the material can change dramatically. Electrons can jump from one atom to another, changing the forces between atoms as well as the material's chemical reactivity.",
-    "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artificial-intelligenc-29.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-11-27T23:40:05+00:00"
-  },
-  {
-    "title": "Targeted conversion of carbon dioxide into chemical feedstocks: CO₂ helps shape its own catalyst",
-    "summary": "Electrochemists at the University of Duisburg-Essen have discovered through computer simulations that carbon dioxide (CO₂) helps shape the surface of its own catalyst when the catalyst is restructured using voltage pulses. The calculations suggest that this allows CO₂ to be converted preferentially into formic acid. The findings have been published in Advanced Functional Materials.",
-    "url": "https://phys.org/news/2026-11-conversion-carbon-dioxide-chemical-feedstocks.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/voltage-pulses-and-car.jpg",
-    "source": "Phys.org",
-    "category": "AI & Technology",
-    "published": "2026-11-27T23:40:01+00:00"
-  },
-  {
-    "title": "Rocks under the lens: A simple microscope opens new possibilities for quantitative rock analysis",
-    "summary": "Rocks hold a wealth of information about Earth's history. The size, shape and orientation of the mineral grains that make them up can reveal how rocks formed, deformed and changed deep beneath the surface. However, collecting this information has traditionally required specialized equipment and time-consuming analysis.",
-    "url": "https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-simple-microscope-op.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-11-27T23:20:10+00:00"
-  },
-  {
-    "title": "Lab experiments suggest bat RSV can enter human cells, but existing antibodies block it",
-    "summary": "Respiratory syncytial virus (RSV) causes severe respiratory disease and is responsible for numerous deaths each year. A research team led by DZIF scientist Dr. Wendy K. Jo and DZIF scientist Dr. Jan Felix Drexler at Charité—University Medicine Berlin, as well as DZIF board member Dr. Thomas Pietschmann and Dr. Sibylle Haid from TWINCORE in Hanover, has now characterized a virus in West African fruit bats that is genetically distinct from known RSV variants but belongs to the same viral family as RSV.",
-    "url": "https://phys.org/news/2026-11-lab-rsv-human-cells-antibodies.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-study-bat.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-11-27T23:20:01+00:00"
-  },
-  {
-    "title": "Battery-free implant harvests ultrasound energy and glows to reveal its condition",
-    "summary": "Implantable bioelectronics enable health care professionals to continuously monitor patients' physiological conditions, deliver targeted treatments and support recovery. However, once implanted, these devices are difficult to inspect directly, and damage or degradation may go undetected until complications occur. Limited battery lifetimes and leakage risks also raise safety concerns.",
-    "url": "https://phys.org/news/2026-11-battery-free-implant-harvests-ultrasound.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/polyu-researchers-deve.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-11-27T23:00:04+00:00"
-  },
-  {
-    "title": "Work-life balance predicts job satisfaction more strongly than pay or flexible working in study",
-    "summary": "Work-life balance has a stronger association with job satisfaction than pay or flexible working arrangements, according to a study of employees in small and medium-sized enterprises (SMEs) published in the International Journal of Economics and Business Research.",
-    "url": "https://phys.org/news/2026-11-life-job-satisfaction-strongly-pay.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/parent-working.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-11-27T23:00:01+00:00"
-  },
-  {
-    "title": "New research establishes fundamental complexity limit for quantum circuit optimization",
-    "summary": "Quantum circuit optimization is an important research area, as the computational resources required to execute quantum algorithms remain a major challenge. In particular, two-qubit operations are generally associated with higher error rates than single-qubit gates on current quantum hardware, making reducing the number of two-qubit gates an important objective.",
-    "url": "https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-research-establish.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-11-27T22:40:04+00:00"
   },
   {
     "title": "Artemis III Astronaut Andre Douglas Visits VAB",
@@ -169,50 +214,5 @@
     "source": "NASA",
     "category": "Science",
     "published": "2026-11-27T05:01:00+00:00"
-  },
-  {
-    "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-    "summary": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-    "image": "https://www.sciencedaily.com/images/1920/cute-boy-staring-at-cell-phone-screen.webp",
-    "source": "ScienceDaily",
-    "category": "Science",
-    "published": "2026-11-27T03:56:06+00:00"
-  },
-  {
-    "title": "Scientists discover signs of a hidden extinction crisis deep beneath the ocean",
-    "summary": "The deep sea has long been considered a safe haven for marine life, but new genetic research suggests a hidden biodiversity crisis may be unfolding far beneath the waves.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
-    "image": "https://www.sciencedaily.com/images/1920/lanternfish.webp",
-    "source": "ScienceDaily",
-    "category": "Science",
-    "published": "2026-11-27T01:55:42+00:00"
-  },
-  {
-    "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-    "summary": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-    "image": "https://www.sciencedaily.com/images/1920/uintatheres.webp",
-    "source": "ScienceDaily",
-    "category": "Science",
-    "published": "2026-11-27T01:05:56+00:00"
-  },
-  {
-    "title": "For decades, scientists may have misunderstood how brain cells work",
-    "summary": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
-    "image": "https://www.sciencedaily.com/images/1920/brain-neurons-complex-structure.webp",
-    "source": "ScienceDaily",
-    "category": "Science",
-    "published": "2026-11-26T21:36:09+00:00"
-  },
-  {
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China",
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-11-26T20:03:54+00:00"
   }
 ]
