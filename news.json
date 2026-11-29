@@ -1,5 +1,68 @@
 [
   {
+    "title": "Barnard 68: Dark Molecular Cloud",
+    "summary": "Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud.",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-11-29T05:05:00+00:00"
+  },
+  {
+    "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+    "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+    "image": "https://www.sciencedaily.com/images/1920/early-earth-plate-tectonics.webp",
+    "source": "ScienceDaily",
+    "category": "Science",
+    "published": "2026-11-29T04:15:58+00:00"
+  },
+  {
+    "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+    "summary": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+    "image": "https://www.sciencedaily.com/images/1920/prairie-rattlesnake-on-rock.webp",
+    "source": "ScienceDaily",
+    "category": "Science",
+    "published": "2026-11-29T03:18:11+00:00"
+  },
+  {
+    "title": "Why damaged nerves struggle to heal may come down to a single protein",
+    "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new…",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+    "image": "https://www.sciencedaily.com/images/1920/neurons-electrical-signal-regeneration.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-11-29T00:58:19+00:00"
+  },
+  {
+    "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+    "summary": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+    "image": "https://www.sciencedaily.com/images/1920/brain-scan-mri.webp",
+    "source": "ScienceDaily",
+    "category": "Science",
+    "published": "2026-11-28T23:51:04+00:00"
+  },
+  {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-11-28T20:45:00+00:00"
+  },
+  {
+    "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+    "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
+    "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lab-experiment-shows-h.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-11-28T20:00:01+00:00"
+  },
+  {
     "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
     "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its electrical and magnetic properties. But because a single crystal can support such a huge number of plausible spin patterns, it would be impossible to test them one at a time.",
     "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
@@ -151,68 +214,5 @@
     "source": "Phys.org",
     "category": "Science",
     "published": "2026-11-28T00:20:07+00:00"
-  },
-  {
-    "title": "RNA discovery reveals how gut bacterium adapts to life in intestinal mucus",
-    "summary": "The mucus layer in the human gut is a tough place for bacteria: nutrients are scarce, and conditions are harsh. How do bacteria adapt to such extreme environments? Researchers at the Helmholtz Institute for RNA-based Infection Research (HIRI) and the Chair of Microbiology of the Julius-Maximilians-Universität (JMU) in Würzburg, working with scientists at Vanderbilt Health in the United States, have identified a key regulator.",
-    "url": "https://phys.org/news/2026-11-rna-discovery-reveals-gut-bacterium.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/survival-experts-in-th.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-11-28T00:00:01+00:00"
-  },
-  {
-    "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-    "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
-    "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-11-27T15:01:00+00:00"
-  },
-  {
-    "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-    "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency.",
-    "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-    "image": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-11-27T14:22:00+00:00"
-  },
-  {
-    "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-    "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-    "image": "https://www.sciencedaily.com/images/1920/narwhal-monodon-monoceros.webp",
-    "source": "ScienceDaily",
-    "category": "Science",
-    "published": "2026-11-27T10:01:39+00:00"
-  },
-  {
-    "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-    "summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-    "image": "https://www.sciencedaily.com/images/1920/connor-thompson-engine-oil-sample.webp",
-    "source": "ScienceDaily",
-    "category": "Discoveries",
-    "published": "2026-11-27T09:52:24+00:00"
-  },
-  {
-    "title": "The Moon Watchers",
-    "summary": "On November 24, all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its…",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-11-27T05:05:00+00:00"
-  },
-  {
-    "title": "Shivelyuch Socked In",
-    "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view",
-    "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-    "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-    "source": "NASA",
-    "category": "Science",
-    "published": "2026-11-27T05:01:00+00:00"
   }
 ]
