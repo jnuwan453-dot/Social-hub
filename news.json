@@ -72,6 +72,24 @@
     "published": "2026-11-30T05:00:02+00:00"
   },
   {
+    "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+    "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+    "image": "https://www.sciencedaily.com/images/1920/chaetoderma-shenloong-dracosphera-bacteria-symbiosis.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-11-30T02:03:01+00:00"
+  },
+  {
+    "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+    "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+    "image": "https://www.sciencedaily.com/images/1920/waterlogged-melon-seed-remain.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-11-30T01:02:24+00:00"
+  },
+  {
     "title": "Artificial lighting causes extensive genetic changes in bats, increasing risk of decline",
     "summary": "A new study has revealed for the first time why light pollution is so harmful to bats, finding that it changes the way genes behave in the moment and in the longer term.",
     "url": "https://phys.org/news/2026-11-artificial-extensive-genetic-decline.html",
@@ -90,6 +108,15 @@
     "published": "2026-11-29T20:17:39+00:00"
   },
   {
+    "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+    "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+    "image": "https://www.sciencedaily.com/images/1920/paleolithic-flint-tools.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-11-29T13:37:04+00:00"
+  },
+  {
     "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
     "summary": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate.",
     "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
@@ -99,39 +126,12 @@
     "published": "2026-11-29T12:55:28+00:00"
   },
   {
-    "title": "Barnard 68: Dark Molecular Cloud",
-    "summary": "Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud.",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-11-29T05:05:00+00:00"
-  },
-  {
-    "title": "Why damaged nerves struggle to heal may come down to a single protein",
-    "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new…",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-    "image": "https://www.sciencedaily.com/images/1920/neurons-electrical-signal-regeneration.webp",
+    "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+    "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering…",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+    "image": "https://www.sciencedaily.com/images/1920/magic-mushrooms-psilocybin-brain-therapy.webp",
     "source": "ScienceDaily",
-    "category": "Discoveries",
-    "published": "2026-11-29T00:58:19+00:00"
-  },
-  {
-    "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-    "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-    "image": "https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp",
-    "source": "ScienceDaily",
-    "category": "Discoveries",
-    "published": "2026-11-28T13:44:12+00:00"
-  },
-  {
-    "title": "Apollo 17 VIP Site Anaglyph",
-    "summary": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground.",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-    "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-11-28T05:05:00+00:00"
+    "category": "Science",
+    "published": "2026-11-29T09:13:43+00:00"
   }
 ]
