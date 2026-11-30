@@ -65,7 +65,7 @@ FEEDS = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; TheCivicBriefNewsBot/1.0)",
+    "User-Agent": "Mozilla/5.0 (compatible; GlobalSocialHubNewsBot/1.0)",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, /",
 }
 
@@ -80,8 +80,8 @@ VALID_CATEGORIES = {
 OUTPUT_FILE = "news.json"
 TEMP_FILE = "news.json.tmp"
 
-MAX_ARTICLES = 24
-MAX_ITEMS_PER_FEED = 12
+MAX_ARTICLES = 15
+MAX_ITEMS_PER_FEED = 8
 FALLBACK_SUMMARY = "Read the original report for the latest details."
 
 
@@ -587,10 +587,70 @@ def classify_category(title, summary, fallback="Space"):
     ):
         return "Science"
 
-    if fallback in VALID_CATEGORIES:
-        return fallback
+    return None
 
-    return "Science"
+
+# --------------------------------------------------
+# TOPIC GATE AND IMAGE SIZING
+# --------------------------------------------------
+
+BLOCKED_PATTERNS = re.compile(
+    r"\b(startups?|venture capital|funding round|seed round|"
+    r"series [a-e] round|ipo|shuts? down|shutting down|"
+    r"dating apps?|celebrity|box office|stock market|"
+    r"quarterly earnings|bitcoin price)\b",
+    re.IGNORECASE,
+)
+
+
+def is_blocked(title, summary=""):
+
+    return bool(
+        BLOCKED_PATTERNS.search(
+            f"{title} {summary}"
+        )
+    )
+
+
+def is_on_topic(article):
+
+    title = article.get("title", "")
+    summary = article.get("summary", "")
+
+    if is_blocked(title, summary):
+        return False
+
+    if classify_category(title, summary) is not None:
+        return True
+
+    return article.get("source", "") in (
+        "NASA",
+        "ESA",
+    )
+
+
+def shrink_image_url(url):
+
+    if not url:
+        return url
+
+    if "images.unsplash.com" in url:
+        url = re.sub(r"w=\d+", "w=640", url)
+        url = re.sub(r"q=\d+", "q=60", url)
+
+    if "images-assets.nasa.gov" in url:
+        url = url.replace("~orig.jpg", "~medium.jpg")
+        url = url.replace("~orig.png", "~medium.png")
+
+    if "thumb.wikimedia.org" in url:
+        url = re.sub(
+            r"/(1[0-9]{3}|9[0-9]{2})px-",
+            "/800px-",
+            url,
+        )
+
+    return url
+
 
 
 # --------------------------------------------------
@@ -1030,6 +1090,11 @@ def refresh_preserved_article(article):
     # Preserve existing fields and image.
     updated = dict(article)
 
+    if updated.get("image"):
+        updated["image"] = shrink_image_url(
+            updated["image"]
+        )
+
     title = updated.get("title", "")
     summary = updated.get("summary", "")
 
@@ -1154,6 +1219,28 @@ def main():
                     feed["category"],
                 )
 
+                if is_blocked(title, summary):
+
+                    print(
+                        f"Blocked off-topic story: {title[:60]}"
+                    )
+
+                    continue
+
+                if category is None:
+
+                    if source_name in ("NASA", "ESA"):
+
+                        category = feed["category"]
+
+                    else:
+
+                        print(
+                            f"Skipping unmatched story: {title[:60]}"
+                        )
+
+                        continue
+
                 published = get_text(
                     item,
                     "pubDate",
@@ -1184,7 +1271,7 @@ def main():
                     "title": title,
                     "summary": summary,
                     "url": link,
-                    "image": image_url,
+                    "image": shrink_image_url(image_url),
                     "source": source_name,
                     "category": category,
                     "published": parse_published(published),
@@ -1262,7 +1349,7 @@ def main():
         should_preserve = (
             old_source in failed_sources
             or old_source not in configured_sources
-        )
+        ) and is_on_topic(old_article)
 
         if (
             should_preserve
