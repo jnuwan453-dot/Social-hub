@@ -545,7 +545,7 @@ def classify_category(title, summary, fallback="Space"):
         r"\b(artificial intelligence|machine learning|robotics|"
         r"technology|algorithm|computer|cybersecurity|"
         r"quantum computing|semiconductor|microchip|"
-        r"generative ai|software)\b",
+        r"generative ai|software|openai|anthropic|nvidia|claude|chatgpt|gemini|chips?)\b",
         text,
     ):
         return "AI & Technology"
@@ -566,7 +566,7 @@ def classify_category(title, summary, fallback="Space"):
 
     # Discoveries and scientific breakthroughs.
     if re.search(
-        r"\b(discovery|discoveries|discovered|detection|"
+        r"\b(discovery|discoveries|discovered|discover|detection|fossils?|ancient|early humans|"
         r"detected|evidence of|newly found|first ever|"
         r"new finding|newly discovered|signs of life|"
         r"breakthrough|scientists reveal)\b",
@@ -582,7 +582,7 @@ def classify_category(title, summary, fallback="Space"):
         r"flooding|river|rainfall|drought|water surge|"
         r"water levels|soil|forest|volcano|earthquake|"
         r"flow country|peatland|wetland|habitat|ecology|"
-        r"environment|environmental|pollution)\b",
+        r"environment|environmental|pollution|tectonic|brain|neuroscience|cancer|vaccine|disease|nerves?)\b",
         text,
     ):
         return "Science"
