@@ -5,6 +5,11 @@ on:
     # 01:00 UTC = 06:30 Asia/Colombo, every day. The publish script
     # itself decides whether an article is due (Mon-Fri queue dates).
     - cron: "0 1 * * *"
+    # Backup trigger 08:00 Asia/Colombo (02:30 UTC): GitHub's scheduled
+    # runs sometimes do not fire (missed on 2026-11-30 and 2026-12-01).
+    # The publish script is idempotent, so this second run is a no-op
+    # when the first run already published that day's article.
+    - cron: "30 2 * * *"
   workflow_dispatch:
 
 permissions:
