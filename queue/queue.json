@@ -9,8 +9,7 @@
     "image": "https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&fit=crop&w=1200&q=85",
     "image_alt": "The Moon and Earth seen from a spacecraft in orbit",
     "read_time": 4,
-    "status": "published",
-    "published_on": "2026-11-30"
+    "status": "queued"
   },
   {
     "date": "2026-12-01",
@@ -31,8 +30,8 @@
     "title": "The Teeth That Rewrote the Story of Homo Erectus",
     "card_category": "Discoveries",
     "card_text": "Nine teeth from two caves in southern China say Homo erectus survived 216,000 years longer than we thought — in tropical rainforest. And one tooth belongs to no one we know.",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=85",
-    "image_alt": "Earth seen from a spacecraft in orbit",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Homo_erectus_Java_man_skull.jpg/800px-Homo_erectus_Java_man_skull.jpg",
+    "image_alt": "Fossil skull of Homo erectus (Java Man)",
     "read_time": 4,
     "status": "queued"
   },
@@ -59,44 +58,5 @@
     "image_alt": "Climate monitoring and weather measurements",
     "read_time": 4,
     "status": "queued"
-  },
-  {
-    "date": "2026-11-29",
-    "display_date": "November 29, 2026",
-    "file": "bepicolombo-mercury-orbit.html",
-    "title": "Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury",
-    "card_category": "Space",
-    "card_text": "After eight years and nine flybys, Europe and Japan's BepiColombo is only the second spacecraft ever to orbit Mercury — and its arrival came with a software glitch, a safe mode, and a happy ending.",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=85",
-    "image_alt": "Earth seen from a spacecraft in orbit",
-    "read_time": 5,
-    "status": "published",
-    "published_on": "2026-11-29"
-  },
-  {
-    "date": "2026-11-29",
-    "display_date": "November 29, 2026",
-    "file": "dinosaur-blood-heme-fossil.html",
-    "title": "Blood's Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone",
-    "card_category": "Discoveries",
-    "card_text": "Scientists have detected heme — the molecule at the heart of blood — inside a 115-million-year-old dinosaur bone. The fossil survived mine blasts and a museum fire to tell its story.",
-    "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=85",
-    "image_alt": "Scientific research laboratory",
-    "read_time": 5,
-    "status": "published",
-    "published_on": "2026-11-29"
-  },
-  {
-    "date": "2026-11-29",
-    "display_date": "November 29, 2026",
-    "file": "hera-dart-crater-dimorphos.html",
-    "title": "We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage.",
-    "card_category": "Space",
-    "card_text": "In 2022, NASA's DART slammed into the asteroid Dimorphos at 13,645 mph. Now ESA's Hera has arrived to inspect the damage — a stadium-sized crater, a tumbling asteroid, and hundreds of mystery boulders.",
-    "image": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=85",
-    "image_alt": "Deep space filled with stars",
-    "read_time": 5,
-    "status": "published",
-    "published_on": "2026-11-29"
   }
 ]
