@@ -817,6 +817,50 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 }
 </style>
+
+<style>
+/* ===== Redesign 2026-12-01: curated homepage, category rows, resources strip ===== */
+.feature-card .story-image{aspect-ratio:2/1;height:auto;min-height:0}
+.hero-stories{display:grid;grid-template-columns:2fr 1fr;gap:21px;margin-top:26px}
+.hero-main{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:340px;display:flex;align-items:flex-end;text-decoration:none}
+.hero-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-main .hero-overlay{position:relative;background:linear-gradient(transparent,rgba(10,18,32,.88) 55%);padding:64px 26px 22px;width:100%}
+.hero-tag{display:inline-block;background:var(--red);color:#fff;font-size:10.5px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;padding:5px 10px;border-radius:4px;margin-bottom:10px}
+.hero-main h2{color:#fff;font:bold 30px/1.22 Georgia,serif;margin:0 0 8px}
+.hero-main p{color:#cfdce9;font-size:14.5px;line-height:1.55;margin:0 0 10px;max-width:60ch}
+.hero-meta-line{color:#9fb4c9;font-size:12.5px}
+.hero-side{display:flex;flex-direction:column;gap:21px}
+.hero-mini{flex:1;background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;text-decoration:none}
+.hero-mini .story-image{aspect-ratio:2/1;overflow:hidden}
+.hero-mini img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-mini .mini-body{padding:13px 16px 15px}
+.hero-mini h3{color:var(--navy);font:bold 16.5px/1.3 Georgia,serif;margin:6px 0 6px}
+.hero-mini .story-meta{font-size:12px}
+.nl-band{background:linear-gradient(120deg,var(--navy),var(--navy2));border-radius:var(--radius);padding:26px 28px;margin:34px 0 6px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;box-shadow:var(--shadow)}
+.nl-band h2{color:#fff;font:bold 21px Georgia,serif;margin:0 0 5px}
+.nl-band p{color:#b9c9da;font-size:13.5px;margin:0;max-width:52ch}
+.nl-form{display:flex;gap:9px;flex-wrap:wrap}
+.nl-form input{padding:12px 15px;border-radius:999px;border:1px solid #35507a;background:#0c1626;color:#fff;min-width:240px;font-size:14px}
+.nl-form button{padding:12px 22px;border-radius:999px;border:none;background:var(--gold);color:#231a05;font-weight:bold;font-size:14px;cursor:pointer}
+.cat-row-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.view-all{font-size:13px;font-weight:bold;color:var(--blue);text-decoration:none;white-space:nowrap}
+.view-all:hover{text-decoration:underline}
+.res-strip{display:flex;flex-wrap:wrap;gap:9px}
+.res-chip{display:inline-flex;align-items:center;gap:8px;background:white;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:13px;color:var(--ink);text-decoration:none;box-shadow:var(--shadow)}
+.res-chip:hover{border-color:var(--blue)}
+.res-chip .res-tag{font-size:10px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:#8a6d1d;background:#fdf6e0;padding:3px 7px;border-radius:4px}
+.headlines-note{color:var(--muted);font-size:13px;margin-top:-6px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--blue);text-decoration:none}
+.page-hero{padding:38px 0 6px}
+.page-hero h1{font:bold 36px/1.15 Georgia,serif;color:var(--navy);margin:0 0 10px}
+.page-hero p{color:#43536a;font-size:16px;line-height:1.65;max-width:72ch;margin:0}
+.pillar-tag{display:inline-block;background:var(--gold);color:#231a05;font-size:10.5px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;padding:5px 10px;border-radius:4px;margin-bottom:10px}
+.prose{max-width:76ch;color:#2c3a4a;font-size:15.5px;line-height:1.75}
+.prose h2{color:var(--navy);font:bold 23px Georgia,serif;margin:28px 0 8px}
+.prose a{color:var(--blue)}
+@media (max-width:900px){.hero-stories{grid-template-columns:1fr}.hero-main{min-height:280px}.hero-main h2{font-size:24px}}
+</style>
 </head>
 
 <body>
@@ -855,25 +899,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 <div class="nav-wrap">
 
   <nav aria-label="Main navigation">
-
-    <a class="active" href="#home" data-nav-category="All">Home</a>
-
-    <a href="#articles" data-nav-category="All">Latest Stories</a>
-
-    <a href="#articles" data-nav-category="Space">Space</a>
-
-    <a href="#articles" data-nav-category="Science">Science</a>
-
-    <a href="#articles" data-nav-category="Discoveries">Discoveries</a>
-
-    <a href="#articles" data-nav-category="AI & Technology">AI & Technology</a>
-
-    <a href="#articles" data-nav-category="World News">World News</a>
-
+    <a class="active" href="./">Home</a>
+    <a href="space.html">Space</a>
+    <a href="science.html">Science</a>
+    <a href="discoveries.html">Discoveries</a>
+    <a href="ai-technology.html">AI &amp; Technology</a>
+    <a href="world-news.html">World News</a>
     <a href="#facebook-feed" class="nav-fb"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>Facebook</a>
-
     <a href="#about">About</a>
-
   </nav>
 
 </div>
@@ -917,6 +950,28 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
     <div class="hero-art" role="img" aria-label="Deep space and distant galaxies"></div>
 
+  
+    <div class="hero-stories">
+      <a class="hero-main" href="articles/europa-clipper-jupiter-mission.html">
+        <img src="https://images-assets.nasa.gov/image/PIA19048/PIA19048~orig.jpg" alt="Europa Clipper: The Long Voyage to an Ocean Moon">
+        <span class="hero-overlay">
+          <span class="hero-tag">Top Story · Space</span>
+          <h2>Europa Clipper: The Long Voyage to an Ocean Moon</h2>
+          <p>NASA&#x27;s Europa Clipper is on a 1.8-billion-mile journey to Jupiter&#x27;s moon Europa, where a global ocean hides beneath the ice. In December 2026 it swings past Earth one…</p>
+          <span class="hero-meta-line">Global Social Hub · November 26, 2026 · 4 min read</span>
+        </span>
+      </a>
+      <div class="hero-side">
+        <a class="hero-mini" href="articles/bepicolombo-mercury-orbit.html">
+          <span class="story-image"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg/1280px-Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg" alt="Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury" loading="lazy"></span>
+          <span class="mini-body"><span class="category">Space</span><h3>Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury</h3><span class="story-meta">November 29, 2026 · 5 min read</span></span>
+        </a>
+        <a class="hero-mini" href="articles/dinosaur-blood-heme-fossil.html">
+          <span class="story-image"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/FMNH_SUE_Trex.jpg/1280px-FMNH_SUE_Trex.jpg" alt="Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone" loading="lazy"></span>
+          <span class="mini-body"><span class="category">Discoveries</span><h3>Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone</h3><span class="story-meta">November 29, 2026 · 5 min read</span></span>
+        </a>
+      </div>
+    </div>
   </section>
 
   <div class="editorial-strip">
@@ -929,390 +984,77 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <span>Stories from <strong>NASA</strong> &middot; <strong>ESA</strong> &middot; <strong>ScienceDaily</strong> &middot; <strong>TechCrunch</strong> &middot; <strong>Phys.org</strong> &mdash; every story links to the original publisher.</span>
   </div>
 
-  <section id="articles">
-
-    <div class="section-heading">
-
-      <div>
-        <h2>Latest Stories</h2>
-        <p>Clear explanations. Interesting discoveries. Trusted sources.</p>
-      </div>
-
-      <p id="story-count" aria-live="polite">Loading stories...</p>
-
-    </div>
-
-    <div class="toolbar">
-
-      <input
-        id="search"
-        type="search"
-        placeholder="Search stories..."
-        aria-label="Search stories"
-      >
-
-      <select id="category-filter" aria-label="Filter by category">
-        <option value="All">All Topics</option>
-        <option value="Space">Space</option>
-        <option value="Science">Science</option>
-        <option value="Discoveries">Discoveries</option>
-        <option value="AI & Technology">AI & Technology</option>
-        <option value="World News">World News</option>
-      </select>
-
-    </div>
-
-    <div class="story-grid" id="story-grid">
-
-      <!-- SPACE 1 -->
-
-      <article class="story-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://images-assets.nasa.gov/image/PIA04921/PIA04921~medium.jpg"
-               alt="Planet Jupiter"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>How Scientists Explore Distant Worlds</h3>
-          <p>From powerful telescopes to robotic spacecraft, discover how researchers study planets far beyond Earth.</p>
-          <div class="story-meta">Space · Educational overview · External resource</div>
-          <a class="read-link" href="https://science.nasa.gov/" target="_blank" rel="noopener noreferrer">Explore NASA Resources ↗️</a>
-        </div>
-      </article>
-
-      <!-- SCIENCE 1 -->
-
-      <article class="story-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=640&q=60"
-               alt="Scientific research laboratory"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>How Scientific Discoveries Are Tested</h3>
-          <p>Learn how observation, experiments, peer review and repeated testing help scientists evaluate new ideas.</p>
-          <div class="story-meta">Science · Explainer · External resource</div>
-          <a class="read-link" href="https://www.nationalacademies.org/" target="_blank" rel="noopener noreferrer">Explore Science Resources ↗️</a>
-        </div>
-      </article>
-
-      <!-- DISCOVERIES 1 -->
-
-      <article class="story-card" data-category="Discoveries">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=640&q=60"
-               alt="Earth viewed from space"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Discoveries</span>
-          <h3>Inside the Search for New Forms of Life</h3>
-          <p>Researchers investigate extreme environments on Earth to understand where life might survive elsewhere.</p>
-          <div class="story-meta">Discoveries · Research overview · External resource</div>
-          <a class="read-link" href="https://astrobiology.nasa.gov/" target="_blank" rel="noopener noreferrer">Explore Astrobiology ↗️</a>
-        </div>
-      </article>
-
-      <!-- WORLD NEWS 1 -->
-
-      <article class="story-card" data-category="World News">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=640&q=60"
-               alt="Global news reporting"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">World News</span>
-          <h3>Understanding Global Events Through Reliable Sources</h3>
-          <p>A practical guide to comparing reporting, checking original statements and separating verified facts from claims.</p>
-          <div class="story-meta">World News · Media literacy · External resource</div>
-          <a class="read-link" href="https://news.un.org/" target="_blank" rel="noopener noreferrer">Read UN News ↗️</a>
-        </div>
-      </article>
-
-      <!-- SPACE 2 -->
-
-      <article class="story-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=60"
-               alt="Earth and satellite communications"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Why Space Missions Need Careful Planning</h3>
-          <p>Explore the engineering, navigation and teamwork behind missions beyond our planet.</p>
-          <div class="story-meta">Space · Mission basics · External resource</div>
-          <a class="read-link" href="https://www.nasa.gov/missions/" target="_blank" rel="noopener noreferrer">Explore NASA Missions ↗️</a>
-        </div>
-      </article>
-
-      <!-- SCIENCE 2 -->
-
-      <article class="story-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1561553873-e8491a564f01?auto=format&fit=crop&w=640&q=60"
-               alt="Climate monitoring and weather measurements"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>What Climate Measurements Tell Us</h3>
-          <p>Understand how long-term observations help researchers study changes in Earth's climate system.</p>
-          <div class="story-meta">Science · Earth systems · External resource</div>
-          <a class="read-link" href="https://climate.nasa.gov/" target="_blank" rel="noopener noreferrer">Explore Climate Science ↗️</a>
-        </div>
-      </article>
-
-      <!-- DISCOVERIES 2 -->
-
-      <article class="story-card" data-category="Discoveries">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=640&q=60"
-               alt="Distant galaxies in deep space"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Discoveries</span>
-          <h3>How New Telescopes Expand Our View</h3>
-          <p>Modern observatories help researchers investigate distant galaxies, stars and the history of the universe.</p>
-          <div class="story-meta">Discoveries · Astronomy · External resource</div>
-          <a class="read-link" href="https://science.nasa.gov/universe/" target="_blank" rel="noopener noreferrer">Explore the Universe ↗️</a>
-        </div>
-      </article>
-
-      <!-- WORLD NEWS 2 -->
-
-      <article class="story-card" data-category="World News">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=640&q=60"
-               alt="Newspaper and world news journalism"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">World News</span>
-          <h3>Five Ways to Check a News Report</h3>
-          <p>Check the date, find the original source, compare independent reporting and verify images before sharing.</p>
-          <div class="story-meta">World News · Verification guide · External resource</div>
-          <a class="read-link" href="https://www.reuters.com/fact-check/" target="_blank" rel="noopener noreferrer">Explore Fact Checks ↗️</a>
-        </div>
-      </article>
-
-      <!-- AI 1 -->
-
-      <article class="story-card" data-category="AI & Technology">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=640&q=60"
-               alt="Artificial intelligence technology"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">AI & Technology</span>
-          <h3>How Artificial Intelligence Is Changing Everyday Life</h3>
-          <p>Discover how AI is transforming education, healthcare, communication and the way people work.</p>
-          <div class="story-meta">AI & Technology · Explainer · External resource</div>
-          <a class="read-link" href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener noreferrer">Explore AI ↗️</a>
-        </div>
-      </article>
-
-      <!-- AI 2 -->
-
-      <article class="story-card" data-category="AI & Technology">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=640&q=60"
-               alt="Cybersecurity technology"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">AI & Technology</span>
-          <h3>Can AI Be Trusted? Understanding AI Safety</h3>
-          <p>Learn why accuracy, transparency, privacy and human oversight matter when using artificial intelligence.</p>
-          <div class="story-meta">AI & Technology · AI Safety · External resource</div>
-          <a class="read-link" href="https://www.nist.gov/artificial-intelligence" target="_blank" rel="noopener noreferrer">Explore AI Safety ↗️</a>
-        </div>
-      </article>
-
-      <!-- AI 3 -->
-
-      <article class="story-card" data-category="AI & Technology">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=640&q=60"
-               alt="Computer workstation and future of work"
-               loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">AI & Technology</span>
-          <h3>Will AI Change the Future of Human Jobs?</h3>
-          <p>Explore how automation and AI tools may change workplace skills, careers and future opportunities.</p>
-          <div class="story-meta">AI & Technology · Future of Work · External resource</div>
-          <a class="read-link" href="https://www.weforum.org/agenda/archive/future-of-work/" target="_blank" rel="noopener noreferrer">Explore Future of Work ↗️</a>
-        </div>
-      </article>
-
-      <div class="no-results" id="no-results">
-        No matching stories. Try another search or topic.
-      </div>
-
-    </div>
-
-    <p class="notice">
-      Editorial note: These introductory stories provide background information.
-      Follow the linked original sources for current information.
-    </p>
-
-  </section>
-
-    <section id="featured-articles">
-
+  <section id="latest">
     <div class="section-heading">
       <div>
-        <h2>Featured Articles</h2>
-        <p>Original explainers from Global Social Hub — written to make big ideas clear.</p>
+        <h2>Latest Articles</h2>
+        <p>Our newest original explainers — researched from the original sources.</p>
       </div>
     </div>
-
+    <div class="nl-band">
+      <div>
+        <h2>New stories, in your inbox</h2>
+        <p>Join the list and we will email you when new explainers are published. No spam, ever — just the stories.</p>
+      </div>
+      <form class="nl-form" action="https://formsubmit.co/jnuwan453@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New GSH email signup">
+        <input type="hidden" name="_next" value="https://theglobalsocialhub.com/">
+        <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+        <button type="submit">Join free</button>
+      </form>
+    </div>
     <div class="feature-grid">
-
       <article class="feature-card" data-category="Science">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=85" alt="Scientific research laboratory" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Science</span>
           <h3>Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light</h3>
-          <p>Splitting carbon dioxide used to take furnace heat. Rice University scientists just did it with visible light, a copper antenna and an 'oxygen sponge' — turning a pollutant into a product.</p>
+          <p>Splitting carbon dioxide used to take furnace heat. Rice University scientists just did it with visible light, a copper antenna and an &#x27;oxygen sponge&#x27; — turning a pollutant into a product.</p>
           <div class="story-meta">Global Social Hub &middot; December 1, 2026 &middot; 4 min read</div>
           <a class="read-link" href="articles/turning-carbon-dioxide-into-fuel-with-light.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
       <article class="feature-card" data-category="Space">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&fit=crop&w=640&q=60" alt="The Moon and Earth seen from a spacecraft in orbit" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A Nuclear Spaceship to Mars: NASA&#x27;s SR-1 Freedom Explained" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Space</span>
-          <h3>A Nuclear Spaceship to Mars: NASA's SR-1 Freedom Explained</h3>
+          <h3>A Nuclear Spaceship to Mars: NASA&#x27;s SR-1 Freedom Explained</h3>
           <p>NASA is building the first spacecraft that will ride a nuclear fission reactor to another planet. SR-1 Freedom launches for Mars in 2028 — and its design just took a leap forward.</p>
           <div class="story-meta">Global Social Hub &middot; November 30, 2026 &middot; 4 min read</div>
           <a class="read-link" href="articles/nuclear-spaceship-mars-sr1-freedom.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
       <article class="feature-card" data-category="Space">
         <div class="story-image">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Dimorphos.jpg/1280px-Dimorphos.jpg" alt="Deep space filled with stars" loading="lazy">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Dimorphos.jpg/1280px-Dimorphos.jpg" alt="We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage." loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Space</span>
           <h3>We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage.</h3>
-          <p>In 2022, NASA's DART slammed into the asteroid Dimorphos at 13,645 mph. Now ESA's Hera has arrived to inspect the damage — a stadium-sized crater, a tumbling asteroid, and hundreds of mystery boulders.</p>
+          <p>In 2022, NASA&#x27;s DART slammed into the asteroid Dimorphos at 13,645 mph. Now ESA&#x27;s Hera has arrived to inspect the damage — a stadium-sized crater, a tumbling asteroid, and hundreds of mystery boulders.</p>
           <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
           <a class="read-link" href="articles/hera-dart-crater-dimorphos.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
-      <article class="feature-card" data-category="Discoveries">
-        <div class="story-image">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/FMNH_SUE_Trex.jpg/1280px-FMNH_SUE_Trex.jpg" alt="Scientific research laboratory" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Discoveries</span>
-          <h3>Blood's Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone</h3>
-          <p>Scientists have detected heme — the molecule at the heart of blood — inside a 115-million-year-old dinosaur bone. The fossil survived mine blasts and a museum fire to tell its story.</p>
-          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/dinosaur-blood-heme-fossil.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
       <article class="feature-card" data-category="Space">
         <div class="story-image">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg/1280px-Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg" alt="Earth seen from a spacecraft in orbit" loading="lazy">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Artemis_I_Launch_%28NHQ202211160011%29.jpg/1280px-Artemis_I_Launch_%28NHQ202211160011%29.jpg" alt="Back to the Moon: NASA&#x27;s Artemis Program Explained" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Space</span>
-          <h3>Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury</h3>
-          <p>After eight years and nine flybys, Europe and Japan's BepiColombo is only the second spacecraft ever to orbit Mercury — and its arrival came with a software glitch, a safe mode, and a happy ending.</p>
-          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/bepicolombo-mercury-orbit.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Geostationary_orbit_ESA375612.jpg/1280px-Geostationary_orbit_ESA375612.jpg" alt="Earth seen from orbit with satellite communications" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Space Is Full: The Kessler Syndrome Explained</h3>
-          <p>Tens of thousands of dead satellites and fragments circle Earth at bullet speed. One collision could start a chain reaction.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/kessler-syndrome-space-junk.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://images-assets.nasa.gov/image/PIA04921/PIA04921~medium.jpg" alt="Planet Jupiter photographed by a NASA spacecraft" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Voyager 1: The Farthest Human-Made Object</h3>
-          <p>More than 16 billion miles away, a spacecraft built in the 1970s is still calling home. In November 2026 its signal began taking a full 24 hours to arrive.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/voyager-farthest-human-object.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Artemis_I_Launch_%28NHQ202211160011%29.jpg/1280px-Artemis_I_Launch_%28NHQ202211160011%29.jpg" alt="Earth viewed from a spacecraft in orbit" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Back to the Moon: NASA's Artemis Program Explained</h3>
-          <p>Apollo was a visit. Artemis is a move-in. NASA's plan to return astronauts to the Moon — and stay there.</p>
+          <h3>Back to the Moon: NASA&#x27;s Artemis Program Explained</h3>
+          <p>Apollo was a visit. Artemis is a move-in. NASA&#x27;s plan to return astronauts to the Moon — and stay there.</p>
           <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
           <a class="read-link" href="articles/artemis-back-to-the-moon.html">Read Article &rarr;</a>
         </div>
       </article>
-
-      <article class="feature-card" data-category="Discoveries">
-        <div class="story-image">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/EHT_Sagittarius_A_black_hole.tif/lossy-page1-1280px-EHT_Sagittarius_A_black_hole.tif.jpg" alt="Distant galaxies in deep space" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Discoveries</span>
-          <h3>The Monster at the Center: Sagittarius A*</h3>
-          <p>Four million suns packed into a space smaller than Mercury's orbit — and in 2022, astronomers showed us its picture.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/sagittarius-a-black-hole.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-      <article class="feature-card" data-category="AI & Technology">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=640&q=60" alt="Artificial intelligence and robotics technology" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">AI & Technology</span>
-          <h3>Robots Report for Work: The Machines Joining the Workforce</h3>
-          <p>Four million robots already work in the world's factories. Now humanoid machines are applying for warehouse jobs.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/robots-report-for-work.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
       <article class="feature-card" data-category="Science">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=640&q=60" alt="Cells glowing under a fluorescence microscope" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="CRISPR Explained: Editing the Code of Life" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Science</span>
@@ -1324,7 +1066,120 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       </article>
       <article class="feature-card" data-category="Science">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=640&q=60" alt="Anatomical model of the human brain in cross-section" loading="lazy">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jellyfish_tentacles_over_a_catshark.jpg/1280px-Jellyfish_tentacles_over_a_catshark.jpg" alt="The Deep Ocean: Earth&#x27;s Last Great Frontier" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>The Deep Ocean: Earth&#x27;s Last Great Frontier</h3>
+          <p>Below 650 feet, the ocean is pitch black, near freezing and crushed by pressure — yet full of life. In March 2025 a colossal squid was filmed alive there for the…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/deep-ocean-explained.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>Space</h2></div>
+      <a class="view-all" href="space.html">View all Space &rarr;</a>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A Nuclear Spaceship to Mars: NASA&#x27;s SR-1 Freedom Explained" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>A Nuclear Spaceship to Mars: NASA&#x27;s SR-1 Freedom Explained</h3>
+          <p>NASA is building the first spacecraft that will ride a nuclear fission reactor to another planet. SR-1 Freedom launches for Mars in 2028 — and its design just took a leap forward.</p>
+          <div class="story-meta">Global Social Hub &middot; November 30, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/nuclear-spaceship-mars-sr1-freedom.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg/1280px-Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg" alt="Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury</h3>
+          <p>After eight years and nine flybys, Europe and Japan&#x27;s BepiColombo is only the second spacecraft ever to orbit Mercury — and its arrival came with a software glitch, a safe mode, and a happy ending.</p>
+          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/bepicolombo-mercury-orbit.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Dimorphos.jpg/1280px-Dimorphos.jpg" alt="We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage." loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage.</h3>
+          <p>In 2022, NASA&#x27;s DART slammed into the asteroid Dimorphos at 13,645 mph. Now ESA&#x27;s Hera has arrived to inspect the damage — a stadium-sized crater, a tumbling asteroid, and hundreds of mystery boulders.</p>
+          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/hera-dart-crater-dimorphos.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Artemis_I_Launch_%28NHQ202211160011%29.jpg/1280px-Artemis_I_Launch_%28NHQ202211160011%29.jpg" alt="Back to the Moon: NASA&#x27;s Artemis Program Explained" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>Back to the Moon: NASA&#x27;s Artemis Program Explained</h3>
+          <p>Apollo was a visit. Artemis is a move-in. NASA&#x27;s plan to return astronauts to the Moon — and stay there.</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/artemis-back-to-the-moon.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>Science</h2></div>
+      <a class="view-all" href="science.html">View all Science &rarr;</a>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light</h3>
+          <p>Splitting carbon dioxide used to take furnace heat. Rice University scientists just did it with visible light, a copper antenna and an &#x27;oxygen sponge&#x27; — turning a pollutant into a product.</p>
+          <div class="story-meta">Global Social Hub &middot; December 1, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/turning-carbon-dioxide-into-fuel-with-light.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="CRISPR Explained: Editing the Code of Life" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>CRISPR Explained: Editing the Code of Life</h3>
+          <p>CRISPR lets scientists rewrite DNA letter by letter — and in 2025 it became a treatment built for a single patient, baby KJ. How gene editing works, what it has…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/crispr-gene-editing-explained.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jellyfish_tentacles_over_a_catshark.jpg/1280px-Jellyfish_tentacles_over_a_catshark.jpg" alt="The Deep Ocean: Earth&#x27;s Last Great Frontier" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>The Deep Ocean: Earth&#x27;s Last Great Frontier</h3>
+          <p>Below 650 feet, the ocean is pitch black, near freezing and crushed by pressure — yet full of life. In March 2025 a colossal squid was filmed alive there for the…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/deep-ocean-explained.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="The Human Brain: 86 Billion Neurons at Work" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Science</span>
@@ -1334,57 +1189,29 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/human-brain-86-billion-neurons.html">Read Article &rarr;</a>
         </div>
       </article>
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jellyfish_tentacles_over_a_catshark.jpg/1280px-Jellyfish_tentacles_over_a_catshark.jpg" alt="A small shark and a red jellyfish in the dark deep ocean" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>The Deep Ocean: Earth's Last Great Frontier</h3>
-          <p>Below 650 feet, the ocean is pitch black, near freezing and crushed by pressure — yet full of life. In March 2025 a colossal squid was filmed alive there for the…</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/deep-ocean-explained.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/IBM_Q_system_%28Fraunhofer_2%29.jpg/1280px-IBM_Q_system_%28Fraunhofer_2%29.jpg" alt="An IBM Quantum System One quantum computer in a glass enclosure" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>Quantum Computing Explained: Beyond Bits</h3>
-          <p>Quantum computers use qubits that can be 0 and 1 at once. Google's Willow chip and Microsoft's Majorana 1 made 2024–25 a turning point. What these machines can do,…</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/quantum-computing-explained.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg/1280px-Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg" alt="Aerial view of the Grand Prismatic Spring in Yellowstone National Park" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>Supervolcanoes Explained: The Giant Beneath Yellowstone</h3>
-          <p>Yellowstone is not a mountain waiting to blow — it is a vast volcanic system that last erupted 640,000 years ago. What a supervolcano is, what USGS instruments…</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/supervolcanoes-yellowstone-explained.html">Read Article &rarr;</a>
-        </div>
-      </article>
+    </div>
+  </section>
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>Discoveries</h2></div>
+      <a class="view-all" href="discoveries.html">View all Discoveries &rarr;</a>
+    </div>
+    <div class="feature-grid">
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=640&q=60" alt="Distant stars and galaxies in deep space" loading="lazy">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/FMNH_SUE_Trex.jpg/1280px-FMNH_SUE_Trex.jpg" alt="Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Discoveries</span>
-          <h3>K2-18b: A Distant World and the Search for Life</h3>
-          <p>124 light-years away, the exoplanet K2-18b sits in its star's habitable zone. In 2025 a Cambridge team reported possible hints of a gas linked to life — a claim other…</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/k2-18b-search-for-life.html">Read Article &rarr;</a>
+          <h3>Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone</h3>
+          <p>Scientists have detected heme — the molecule at the heart of blood — inside a 115-million-year-old dinosaur bone. The fossil survived mine blasts and a museum fire to tell its story.</p>
+          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/dinosaur-blood-heme-fossil.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg" alt="The excavated stone enclosures of Göbekli Tepe in Türkiye" loading="lazy">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg" alt="Göbekli Tepe: The Temple Older Than the Pyramids" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Discoveries</span>
@@ -1396,71 +1223,99 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       </article>
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Final_land_excursion_to_Isla_Bartolome_and_the_lava_beds_on_the_E_coast_of_Isla_San_Salvador_-_Lava_Heron_%2816071293583%29.jpg/1280px-Final_land_excursion_to_Isla_Bartolome_and_the_lava_beds_on_the_E_coast_of_Isla_San_Salvador_-_Lava_Heron_%2816071293583%29.jpg" alt="Earth seen from a spacecraft in orbit" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="K2-18b: A Distant World and the Search for Life" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Discoveries</span>
+          <h3>K2-18b: A Distant World and the Search for Life</h3>
+          <p>124 light-years away, the exoplanet K2-18b sits in its star&#x27;s habitable zone. In 2025 a Cambridge team reported possible hints of a gas linked to life — a claim other…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/k2-18b-search-for-life.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Discoveries">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Final_land_excursion_to_Isla_Bartolome_and_the_lava_beds_on_the_E_coast_of_Isla_San_Salvador_-_Lava_Heron_%2816071293583%29.jpg/1280px-Final_land_excursion_to_Isla_Bartolome_and_the_lava_beds_on_the_E_coast_of_Isla_San_Salvador_-_Lava_Heron_%2816071293583%29.jpg" alt="New to Science: Species Discovered in 2025" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">Discoveries</span>
           <h3>New to Science: Species Discovered in 2025</h3>
           <p>A fuzzy flower called the woolly devil, a fish named after Darth Vader, a heron hiding in plain sight: the California Academy of Sciences alone described 72 new…</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 3 min read</div>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
           <a class="read-link" href="articles/new-species-discovered-2025.html">Read Article &rarr;</a>
         </div>
       </article>
-      <article class="feature-card" data-category="AI & Technology">
+    </div>
+  </section>
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>AI &amp; Technology</h2></div>
+      <a class="view-all" href="ai-technology.html">View all AI &amp; Technology &rarr;</a>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" data-category="AI &amp; Technology">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=60" alt="Earth at night with glowing networks of light" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="How AI Chatbots Work: Inside the Machine That Talks" loading="lazy">
         </div>
         <div class="story-content">
-          <span class="category">AI & Technology</span>
-          <h3>How GPS Works: The Satellites That Guide Your Day</h3>
-          <p>Your phone finds itself by timing radio signals from atomic clocks 12,550 miles overhead — a system so precise it must correct for Einstein's relativity. How GPS…</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/how-gps-works.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="AI & Technology">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=640&q=60" alt="A SpaceX Falcon rocket lifting off" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">AI & Technology</span>
-          <h3>How Starlink Works: Internet From Orbit</h3>
-          <p>Starlink's trick is altitude: thousands of satellites just 340 miles up, close enough for fast, low-lag internet — and, since 2025, a signal that reaches ordinary…</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/how-starlink-works.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="AI & Technology">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=640&q=60" alt="A robotic hand reaching toward a human hand, symbolizing artificial intelligence" loading="lazy">
-        </div>
-        <div class="story-content">
-          <span class="category">AI & Technology</span>
+          <span class="category">AI &amp; Technology</span>
           <h3>How AI Chatbots Work: Inside the Machine That Talks</h3>
           <p>Chatbots like ChatGPT feel like they understand you — but inside, a large language model is doing something simpler and stranger: predicting one token at a time. How…</p>
           <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
           <a class="read-link" href="articles/how-ai-chatbots-work.html">Read Article &rarr;</a>
         </div>
       </article>
-      <article class="feature-card" data-category="World News">
+      <article class="feature-card" data-category="AI &amp; Technology">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&fit=crop&w=640&q=60" alt="The Moon and Earth seen from a spacecraft in orbit" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="How GPS Works: The Satellites That Guide Your Day" loading="lazy">
         </div>
         <div class="story-content">
-          <span class="category">World News</span>
-          <h3>The New Space Race: Why Everyone Wants the Moon's South Pole</h3>
-          <p>The United States, China and India are all racing to the same frozen corner of the Moon. The prize is water ice hidden in craters that never see sunlight — and the…</p>
+          <span class="category">AI &amp; Technology</span>
+          <h3>How GPS Works: The Satellites That Guide Your Day</h3>
+          <p>Your phone finds itself by timing radio signals from atomic clocks 12,550 miles overhead — a system so precise it must correct for Einstein&#x27;s relativity. How GPS…</p>
           <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/moon-south-pole-space-race.html">Read Article &rarr;</a>
+          <a class="read-link" href="articles/how-gps-works.html">Read Article &rarr;</a>
         </div>
       </article>
+      <article class="feature-card" data-category="AI &amp; Technology">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="How Starlink Works: Internet From Orbit" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">AI &amp; Technology</span>
+          <h3>How Starlink Works: Internet From Orbit</h3>
+          <p>Starlink&#x27;s trick is altitude: thousands of satellites just 340 miles up, close enough for fast, low-lag internet — and, since 2025, a signal that reaches ordinary…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/how-starlink-works.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="AI &amp; Technology">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Robots Report for Work: The Machines Joining the Workforce" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">AI &amp; Technology</span>
+          <h3>Robots Report for Work: The Machines Joining the Workforce</h3>
+          <p>Four million robots already work in the world&#x27;s factories. Now humanoid machines are applying for warehouse jobs.</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/robots-report-for-work.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>World News</h2></div>
+      <a class="view-all" href="world-news.html">View all World News &rarr;</a>
+    </div>
+    <div class="feature-grid">
       <article class="feature-card" data-category="World News">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&fit=crop&w=640&q=60" alt="The Sun shining through clouds, the original fusion reactor" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Fusion Energy&#x27;s Record Run: Power Like the Sun" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">World News</span>
-          <h3>Fusion Energy's Record Run: Power Like the Sun</h3>
+          <h3>Fusion Energy&#x27;s Record Run: Power Like the Sun</h3>
           <p>In April 2025, a laser facility in California produced a record 8.6 megajoules of fusion energy. With ITER rising in France and nearly $10 billion of private money in…</p>
           <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
           <a class="read-link" href="articles/fusion-energy-record-year.html">Read Article &rarr;</a>
@@ -1468,7 +1323,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       </article>
       <article class="feature-card" data-category="World News">
         <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=60" alt="A computer circuit board with a microchip at its center" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="The Great Chip Race: Why Nations Are Building Factories" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">World News</span>
@@ -1478,24 +1333,51 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/global-chip-factories-race.html">Read Article &rarr;</a>
         </div>
       </article>
-      <article class="feature-card" data-category="Space">
+      <article class="feature-card" data-category="World News">
         <div class="story-image">
-          <img src="https://images-assets.nasa.gov/image/PIA19048/PIA19048~medium.jpg" alt="Jupiter's moon Europa, showing its cracked icy surface" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="The New Space Race: Why Everyone Wants the Moon&#x27;s South Pole" loading="lazy">
         </div>
         <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Europa Clipper: The Long Voyage to an Ocean Moon</h3>
-          <p>NASA's Europa Clipper is on a 1.8-billion-mile journey to Jupiter's moon Europa, where a global ocean hides beneath the ice. In December 2026 it swings past Earth one…</p>
+          <span class="category">World News</span>
+          <h3>The New Space Race: Why Everyone Wants the Moon&#x27;s South Pole</h3>
+          <p>The United States, China and India are all racing to the same frozen corner of the Moon. The prize is water ice hidden in craters that never see sunlight — and the…</p>
           <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
-          <a class="read-link" href="articles/europa-clipper-jupiter-mission.html">Read Article &rarr;</a>
+          <a class="read-link" href="articles/moon-south-pole-space-race.html">Read Article &rarr;</a>
         </div>
       </article>
-
     </div>
-
+  </section>
+  <section id="headlines">
+    <div class="section-heading">
+      <div>
+        <h2>Latest Headlines</h2>
+        <p class="headlines-note">Science headlines from established news sources, gathered automatically — follow the link to read the original reporting.</p>
+      </div>
+    </div>
+    <div class="story-grid" id="story-grid"></div>
   </section>
 
-  
+  <section id="resources">
+    <div class="section-heading">
+      <div>
+        <h2>Trusted Resources</h2>
+        <p>Go deeper with the agencies, institutes and publications we follow — these links leave Global Social Hub.</p>
+      </div>
+    </div>
+    <div class="res-strip">
+      <a class="res-chip" href="https://science.nasa.gov/" target="_blank" rel="noopener noreferrer">How Scientists Explore Distant Worlds <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.nationalacademies.org/" target="_blank" rel="noopener noreferrer">How Scientific Discoveries Are Tested <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://astrobiology.nasa.gov/" target="_blank" rel="noopener noreferrer">Inside the Search for New Forms of Life <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://news.un.org/" target="_blank" rel="noopener noreferrer">Understanding Global Events Through Reliable Sources <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.nasa.gov/missions/" target="_blank" rel="noopener noreferrer">Why Space Missions Need Careful Planning <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://climate.nasa.gov/" target="_blank" rel="noopener noreferrer">What Climate Measurements Tell Us <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://science.nasa.gov/universe/" target="_blank" rel="noopener noreferrer">How New Telescopes Expand Our View <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.reuters.com/fact-check/" target="_blank" rel="noopener noreferrer">Five Ways to Check a News Report <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener noreferrer">How Artificial Intelligence Is Changing Everyday Life <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.nist.gov/artificial-intelligence" target="_blank" rel="noopener noreferrer">Can AI Be Trusted? Understanding AI Safety <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.weforum.org/agenda/archive/future-of-work/" target="_blank" rel="noopener noreferrer">Will AI Change the Future of Human Jobs? <span class="res-tag">External resource</span></a>
+    </div>
+  </section>
 
   <section class="about" id="about">
 
@@ -1539,7 +1421,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
   <div class="footer-bottom">
     Informative stories and links to original sources.<br><br>
-    <a href="about.html" style="color:#e9b85d">About Us</a> &nbsp;·&nbsp; <a href="privacy-policy.html" style="color:#e9b85d">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html" style="color:#e9b85d">Terms &amp; Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html" style="color:#e9b85d">Contact</a>
+    <a href="about.html" style="color:#e9b85d">About Us</a> &nbsp;·&nbsp; <a href="how-we-research.html" style="color:#e9b85d">How We Research</a> &nbsp;·&nbsp; <a href="corrections.html" style="color:#e9b85d">Corrections</a> &nbsp;·&nbsp; <a href="privacy-policy.html" style="color:#e9b85d">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html" style="color:#e9b85d">Terms &amp; Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html" style="color:#e9b85d">Contact</a>
     <br><br>
     Follow our Facebook page: <a href="https://www.facebook.com/profile.php?id=61590741833588" target="_blank" rel="noopener noreferrer" style="color:#e9b85d;font-weight:bold">Global Social Hub</a> &mdash; daily space, science and AI videos.
   </div>
@@ -1551,22 +1433,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 /* ELEMENTS */
 
-const searchInput = document.getElementById('search');
-const categoryFilter = document.getElementById('category-filter');
 const storyGrid = document.getElementById('story-grid');
-const count = document.getElementById('story-count');
-const noResults = document.getElementById('no-results');
-
-let cards = [];
-
-
-/* REFRESH STORY LIST */
-
-function refreshCards() {
-  cards = Array.from(
-    document.querySelectorAll('.story-card')
-  );
-}
 
 
 /* IMAGE FALLBACK */
@@ -1592,66 +1459,6 @@ function setupImageFallback(img) {
 
 document.querySelectorAll('.story-image img').forEach(img => {
   setupImageFallback(img);
-});
-
-
-/* SEARCH AND FILTER */
-
-function filterStories() {
-  const query = searchInput.value.trim().toLowerCase();
-  const searchWords = query.split(/\s+/).filter(Boolean);
-  const category = categoryFilter.value;
-
-  let visible = 0;
-
-  cards.forEach(card => {
-    const searchableText = card.innerText.toLowerCase();
-
-    const matchesText = searchWords.every(word =>
-      searchableText.includes(word)
-    );
-
-    const matchesCategory =
-      category === 'All' ||
-      card.dataset.category === category;
-
-    const show = matchesText && matchesCategory;
-
-    card.style.display = show ? 'flex' : 'none';
-
-    if (show) visible++;
-  });
-
-  count.textContent =
-    visible + (visible === 1 ? ' story' : ' stories');
-
-  noResults.style.display =
-    visible === 0 ? 'block' : 'none';
-}
-
-
-searchInput.addEventListener('input', filterStories);
-categoryFilter.addEventListener('change', filterStories);
-
-
-/* NAVIGATION */
-
-document.querySelectorAll('nav a').forEach(link => {
-  link.addEventListener('click', function() {
-    const category = this.dataset.navCategory;
-
-    if (category !== undefined) {
-      categoryFilter.value = category;
-      searchInput.value = '';
-      filterStories();
-    }
-
-    document.querySelectorAll('nav a').forEach(item => {
-      item.classList.remove('active');
-    });
-
-    this.classList.add('active');
-  });
 });
 
 
@@ -1823,8 +1630,6 @@ async function loadLiveNews() {
     });
 
 
-    refreshCards();
-    filterStories();
 
     try { fillTicker(validStories); } catch (tickerError) {}
 
@@ -1839,16 +1644,12 @@ async function loadLiveNews() {
       error
     );
 
-    refreshCards();
-    filterStories();
   }
 }
 
 
 /* INITIALIZE */
 
-refreshCards();
-filterStories();
 loadLiveNews();
 
 
