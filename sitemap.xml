@@ -1,60 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://theglobalsocialhub.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
   </url>
-
   <url>
     <loc>https://theglobalsocialhub.com/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://theglobalsocialhub.com/privacy-policy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://theglobalsocialhub.com/terms.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://theglobalsocialhub.com/contact.html</loc>
-  </url>
-
-
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/kessler-syndrome-space-junk.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
-
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/voyager-farthest-human-object.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-
   <url>
     <loc>https://theglobalsocialhub.com/articles/artemis-back-to-the-moon.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/sagittarius-a-black-hole.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/robots-report-for-work.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/crispr-gene-editing-explained.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://theglobalsocialhub.com/articles/human-brain-86-billion-neurons.html</loc>
+    <loc>https://theglobalsocialhub.com/articles/bepicolombo-mercury-orbit.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/crispr-gene-editing-explained.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -66,55 +55,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://theglobalsocialhub.com/articles/quantum-computing-explained.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://theglobalsocialhub.com/articles/dinosaur-blood-heme-fossil.html</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://theglobalsocialhub.com/articles/supervolcanoes-yellowstone-explained.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/k2-18b-search-for-life.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/gobekli-tepe-oldest-temple.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/new-species-discovered-2025.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/how-gps-works.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/how-starlink-works.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/how-ai-chatbots-work.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/moon-south-pole-space-race.html</loc>
+    <loc>https://theglobalsocialhub.com/articles/europa-clipper-jupiter-mission.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -132,20 +79,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://theglobalsocialhub.com/articles/europa-clipper-jupiter-mission.html</loc>
+    <loc>https://theglobalsocialhub.com/articles/gobekli-tepe-oldest-temple.html</loc>
     <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/bepicolombo-mercury-orbit.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://theglobalsocialhub.com/articles/dinosaur-blood-heme-fossil.html</loc>
-    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -156,14 +91,92 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://theglobalsocialhub.com/articles/nuclear-spaceship-mars-sr1-freedom.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://theglobalsocialhub.com/articles/how-ai-chatbots-work.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/how-gps-works.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/how-starlink-works.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/human-brain-86-billion-neurons.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/k2-18b-search-for-life.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/kessler-syndrome-space-junk.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/moon-south-pole-space-race.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/new-species-discovered-2025.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/quantum-computing-explained.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/robots-report-for-work.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/sagittarius-a-black-hole.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/supervolcanoes-yellowstone-explained.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/voyager-farthest-human-object.html</loc>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/turning-carbon-dioxide-into-fuel-with-light.html</loc>
     <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/nuclear-spaceship-mars-sr1-freedom.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
