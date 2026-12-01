@@ -14,8 +14,8 @@
 <meta property="og:title" content="Global Social Hub | Space, Science, AI & World News">
 <meta property="og:description" content="Explore the latest stories in space, science, AI, technology and world news.">
 <meta property="og:url" content="https://theglobalsocialhub.com/">
-<meta property="og:image" content="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85">
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85">
+<meta property="og:image" content="https://theglobalsocialhub.com/home-banner.jpg">
+<meta name="twitter:image" content="https://theglobalsocialhub.com/home-banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="canonical" href="https://theglobalsocialhub.com/">
@@ -851,6 +851,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .res-chip .res-tag{font-size:10px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:#8a6d1d;background:#fdf6e0;padding:3px 7px;border-radius:4px}
 .headlines-note{color:var(--muted);font-size:13px;margin-top:-6px}
 .crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.home-banner{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin:26px 0 4px}
+.home-banner img{width:100%;height:auto;display:block}
+.hb-labels{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:linear-gradient(transparent,rgba(10,18,32,.82) 45%)}
+.hb-labels a{color:#fff;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;text-align:center;padding:26px 4px 11px}
+.hb-labels a:hover{color:var(--gold)}
+@media (max-width:600px){.hb-labels a{font-size:9.5px;padding:18px 2px 8px}}
 .crumb a{color:var(--blue);text-decoration:none}
 .page-hero{padding:38px 0 6px}
 .page-hero h1{font:bold 36px/1.15 Georgia,serif;color:var(--navy);margin:0 0 10px}
@@ -984,6 +990,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <span>Stories from <strong>NASA</strong> &middot; <strong>ESA</strong> &middot; <strong>ScienceDaily</strong> &middot; <strong>TechCrunch</strong> &middot; <strong>Phys.org</strong> &mdash; every story links to the original publisher.</span>
   </div>
 
+
+  <div class="home-banner">
+    <img src="home-banner.jpg" alt="Inside Global Social Hub: Europa, a quantum computer, Göbekli Tepe, a rocket launch and Earth at night">
+    <div class="hb-labels">
+      <a href="space.html">Space</a>
+      <a href="science.html">Science</a>
+      <a href="discoveries.html">Discoveries</a>
+      <a href="ai-technology.html">AI &amp; Tech</a>
+      <a href="world-news.html">World News</a>
+    </div>
+  </div>
   <section id="latest">
     <div class="section-heading">
       <div>
