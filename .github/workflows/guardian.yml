@@ -1,0 +1,44 @@
+name: Guardian Check
+on:
+  schedule:
+    - cron: "30 0 * * *"
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  guardian:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get repository files
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Run guardian check
+        id: check
+        env:
+          SITE: "https://theglobalsocialhub.com"
+        run: |
+          set +e
+          python scripts/guardian_check.py > guardian-report.txt 2>&1
+          code=$?
+          cat guardian-report.txt
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          exit 0
+      - name: Open an issue if problems were found
+        if: steps.check.outputs.exit_code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TODAY=$(date -u +%Y-%m-%d)
+          TITLE="Guardian: site problems found ($TODAY)"
+          EXISTING=$(gh issue list --search "$TITLE" --state open --json number --jq 'length')
+          if [ "$EXISTING" = "0" ]; then
+            gh issue create --title "$TITLE" --body-file guardian-report.txt
+          else
+            echo "An open guardian issue for today already exists - not duplicating."
+          fi
+          exit 1
