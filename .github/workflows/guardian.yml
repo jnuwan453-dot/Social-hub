@@ -1,8 +1,10 @@
 name: Guardian Check
 on:
   schedule:
-    - cron: "30 0 * * *"
-    - cron: "30 12 * * *"
+    - cron: "37 0 * * *"
+    - cron: "19 1 * * *"
+    - cron: "37 12 * * *"
+    - cron: "19 13 * * *"
   workflow_dispatch:
 permissions:
   contents: read
