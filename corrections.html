@@ -861,6 +861,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .prose a{color:var(--blue)}
 @media (max-width:900px){.hero-stories{grid-template-columns:1fr}.hero-main{min-height:280px}.hero-main h2{font-size:24px}}
 </style>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+    });
+  });
+</script>
 </head><body>
 <header id="home">
 

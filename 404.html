@@ -68,6 +68,15 @@ form button:hover{background:var(--blue)}
 <meta name="twitter:title" content="Page Not Found | Global Social Hub">
 <meta name="twitter:description" content="The page you are looking for could not be found on Global Social Hub. Head back home or browse our latest stories in space, science, discoveries, AI and world news.">
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+    });
+  });
+</script>
 </head>
 <body>
 <div class="topline"></div>

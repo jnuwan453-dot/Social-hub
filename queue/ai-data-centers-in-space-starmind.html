@@ -113,6 +113,15 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   "dateModified": "2026-12-03"
 }
 </script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+    });
+  });
+</script>
 </head>
 <body>
 <div class="topline"></div>
