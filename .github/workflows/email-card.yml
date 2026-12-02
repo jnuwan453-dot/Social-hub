@@ -1,0 +1,38 @@
+name: Install In-Article Email Card
+
+# One-off installer (dispatch only): inserts the MailerLite email signup
+# card into every GSH article page, before its Sources section.
+# Idempotent — safe to run again; pages with the card are skipped.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install-email-card:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Insert card into article pages
+        run: python3 scripts/email_card_install.py
+
+      - name: Commit changes
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions"
+            git config user.email "github-actions@github.com"
+            git add -A
+            git commit -m "Add in-article email signup card"
+            git push
+          else
+            echo "no changes"
+          fi
