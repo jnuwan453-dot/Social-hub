@@ -63,6 +63,7 @@ CATEGORIES = {
             "how-gps-works.html",
             "how-starlink-works.html",
             "robots-report-for-work.html",
+          "ai-data-centers-in-space-starmind.html",
         ],
     },
     "WORLD NEWS": {
