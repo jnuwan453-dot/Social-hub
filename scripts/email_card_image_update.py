@@ -57,7 +57,7 @@ CATEGORIES = {
         ],
     },
     "AI & TECHNOLOGY": {
-        "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=85",
+        "img": "https://theglobalsocialhub.com/images/email-banner-ai-technology.jpg",
         "files": [
             "how-ai-chatbots-work.html",
             "how-gps-works.html",
