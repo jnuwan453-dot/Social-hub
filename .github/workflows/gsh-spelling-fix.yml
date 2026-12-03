@@ -1,0 +1,25 @@
+name: Fix GSH Spelling 2026-12-03
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: Social-Hub
+      - name: Run spelling fix
+        run: python3 scripts/fix_spelling_2026_12_03.py
+      - name: Commit if changed
+        run: |
+          git config user.name "gsh-spelling-fix"
+          git config user.email "actions@github.com"
+          git add articles/voyager-farthest-human-object.html articles/homo-erectus-teeth-china-discovery.html
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "US spelling: travelling->traveling, catalogued->cataloged"
+            git push
+          fi
