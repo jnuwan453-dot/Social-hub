@@ -1,7 +1,18 @@
 #!/usr/bin/env python3
 """Publish scheduled articles for theglobalsocialhub.com.
 
-Reads queue/queue.json. Each entry whose "date" is today or earlier
+Reads queue/queue.json.
+
+APPROVAL GATE (added 2026-12-04, permanent fix): an entry publishes
+only when its "approved" field is exactly true — set only after Nuwan
+has seen that article and OK'd it for scheduling. A missing, false or
+any other value means NOT approved (fail-closed): the entry is logged
+as "SKIPPED (not approved)" and left untouched. An article Nuwan has
+OK'd and told Muse to schedule publishes automatically on its date
+with no further asking. KILL SWITCH: if a file named HOLD exists in
+queue/, nothing publishes at all and the run exits 0.
+
+Each approved entry whose "date" is today or earlier
 (Asia/Colombo) and whose "status" is "queued" gets published:
   1. queue/<file> is copied to articles/<file>
   2. A card for it is inserted at the top of the Featured Articles
@@ -39,6 +50,7 @@ except Exception:  # pragma: no cover - zoneinfo is stdlib on 3.9+
 ROOT = Path(__file__).resolve().parent.parent
 QUEUE_DIR = ROOT / "queue"
 QUEUE_JSON = QUEUE_DIR / "queue.json"
+HOLD_FILE = QUEUE_DIR / "HOLD"
 ARTICLES_DIR = ROOT / "articles"
 INDEX_HTML = ROOT / "index.html"
 SITEMAP_XML = ROOT / "sitemap.xml"
@@ -114,6 +126,10 @@ def main() -> int:
     today = date.fromisoformat(override) if override else today_local()
     print(f"Publish run for {today.isoformat()} (Asia/Colombo)")
 
+    if HOLD_FILE.exists():
+        print("PUBLISHING ON HOLD — queue/HOLD file present. Nothing published.")
+        return 0
+
     with open(QUEUE_JSON, encoding="utf-8") as fh:
         queue = json.load(fh)
 
@@ -127,6 +143,9 @@ def main() -> int:
         if entry.get("status") != "queued":
             continue
         if date.fromisoformat(entry["date"]) > today:
+            continue
+        if entry.get("approved") is not True:
+            print(f"SKIPPED (not approved): {entry['file']} (due {entry['date']})")
             continue
         index_text, sitemap_text, _ = publish_entry(entry, index_text, sitemap_text)
         entry["status"] = "published"
