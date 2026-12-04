@@ -6,12 +6,32 @@
     <description>Science, space and technology — explained in plain English.</description>
     <language>en-us</language>
     <ns0:link href="https://theglobalsocialhub.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 16:56:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:37:34 +0000</lastBuildDate>
     <image>
       <url>https://theglobalsocialhub.com/home-banner.jpg</url>
       <title>Global Social Hub</title>
       <link>https://theglobalsocialhub.com/</link>
     </image>
+    <item>
+      <title>The Year Clean Energy Passed Coal</title>
+      <link>https://theglobalsocialhub.com/articles/renewable-energy-passes-coal.html</link>
+      <guid isPermaLink="true">https://theglobalsocialhub.com/articles/renewable-energy-passes-coal.html</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 +0000</pubDate>
+      <description>Renewables generated 33.8 percent of the world's electricity in 2025, edging past coal's 33.0 percent for the first time in history. Inside the record-breaking numbers — 5,149 gigawatts and counting — and the grid challenge that comes next.</description>
+      <ns1:encoded>&lt;p&gt;&lt;img src=&quot;https://theglobalsocialhub.com/renewables-hook.jpg&quot; alt=&quot;&quot;/&gt;&lt;/p&gt;&lt;p&gt;For over a century, coal powered the world. In 2025 it quietly lost the lead: renewables generated 33.8% of the world's electricity, coal 33.0% — the first crossover in the history of power.&lt;/p&gt;
+&lt;p&gt;For more than a century, coal was the backbone of the world's electricity — the fuel of industrial revolutions on three continents. In 2025, according to Ember's Global Electricity Review, it was quietly overtaken: renewable sources generated 33.8 percent of global electricity, against coal's 33.0 percent. The margin is slim. The symbolism is enormous. For the first time since the dawn of the electrical age, humanity got more of its power from sun, wind, water and other clean sources than from burning coal.&lt;/p&gt;
+&lt;h2&gt;Solar did the heavy lifting&lt;/h2&gt;
+&lt;p&gt;The crossover was built panel by panel. Data from the International Renewable Energy Agency (IRENA) show that global renewable capacity reached 5,149 gigawatts by the end of 2025, after a record 692 gigawatts was added in a single year — growth of 15.5 percent, the fastest ever recorded, with renewables accounting for 85.6 percent of all new power capacity of any kind. Solar photovoltaic power is the story within the story: 2,392 gigawatts installed (47 percent of all renewables), with a record 511 gigawatts added in 2025 alone. Wind added its own record 159 gigawatts, reaching 1,291 gigawatts, just behind hydropower's 1,296. Together, solar and wind supplied 96.8 percent of all new renewable capacity. The economics explain the stampede: solar panel prices have fallen by more than 90 percent since 2010, making sunlight the cheapest source of new electricity in most of the world, and the IEA projects solar will supply about 20 percent of global electricity by 2030.&lt;/p&gt;
+&lt;h2&gt;China's outsized role&lt;/h2&gt;
+&lt;p&gt;No account of the milestone is honest without China, which has installed roughly 1,400 gigawatts of renewable capacity — more than the next five countries combined — and manufactures over 80 percent of the world's solar panels. That concentration drove global costs down, even as it raised supply-chain anxieties in Western capitals. It also introduces the plot twist in the IEA's Renewables 2026 outlook: after 21 consecutive years of records, global renewable additions are forecast to dip about 11 percent in 2026, mainly because China's solar build-out is slowing as support shifts from fixed payments to competitive auctions. Even so, 2026 would remain the second-biggest year in history, with growth in India, Europe, the United States and emerging markets cushioning the slowdown — and the IEA still expects some 4,600 gigawatts of new capacity between 2025 and 2030.&lt;/p&gt;
+&lt;h2&gt;Winning generation, wrestling the grid&lt;/h2&gt;
+&lt;p&gt;Passing coal in generation does not finish the job; it relocates it. Sunshine and wind arrive on their own schedules, while demand peaks in the evening. Battery storage — the technology meant to bridge that gap — stood at only about 100 gigawatts worldwide at the end of 2025 and, by industry estimates, must scale six to ten times to support grids where renewables supply half or more of all power. The wires themselves are the other bottleneck: the IEA estimates grids need around $600 billion in investment every year through 2030, and in major markets including the United States, the United Kingdom and Brazil, new projects already wait two to five years just to connect. The age of arguing about whether clean energy can out-generate coal is over. The argument now — over storage, transmission and time — is about how fast the rest of the system can catch up.&lt;/p&gt;
+&lt;h2&gt;The year fossil power fell in both giants at once&lt;/h2&gt;
+&lt;p&gt;The global numbers hide a first. In 2025, fossil-fuel generation fell in China and India in the same year — something that has not happened this century, according to Ember. Together the two countries account for 42 percent of the world's fossil generation, so when both turn down at once, the world total turns with them: global fossil generation slipped 38 terawatt-hours, or 0.2 percent, even as the world economy grew about 3.2 percent.&lt;/p&gt;
+&lt;p&gt;China's fall was the more remarkable. Its fossil output dropped 56 terawatt-hours (0.9 percent), its first decline since 2015, in a year when electricity demand still jumped 503 terawatt-hours (5.0 percent). Clean generation grew even faster, by 561 terawatt-hours, and solar alone added 336 terawatt-hours — enough to meet two-thirds of the entire increase in demand. India's fossil generation fell 52 terawatt-hours (3.3 percent) as renewable output rose a record 98 terawatt-hours (24 percent), helped by mild weather that spared the country an estimated 32 terawatt-hours of cooling demand. Combined, the two countries' power-sector emissions dropped 79 million metric tons — about what Brazil's power sector emits in a whole year. Fossil power is not collapsing; in the United States and Europe it rose slightly in 2025. But its two biggest strongholds have now shown, in the same year, that rising demand no longer has to mean rising coal and gas.&lt;/p&gt;</ns1:encoded>
+      <ns2:content url="https://theglobalsocialhub.com/renewables-hook.jpg" medium="image"/>
+      <enclosure url="https://theglobalsocialhub.com/renewables-hook.jpg" length="357448" type="image/jpeg"/>
+    </item>
     <item>
       <title>AI Data Centers in Space: The Plan for a Million Satellites</title>
       <link>https://theglobalsocialhub.com/articles/ai-data-centers-in-space-starmind.html</link>
@@ -90,7 +110,7 @@
 &lt;h2&gt;A test flight for a new era&lt;/h2&gt;
 &lt;p&gt;NASA is candid that the deepest purpose of SR-1 is the journey itself. Chemical rockets are superb sprinters and poor marathon runners; a reactor that produces power continuously, for years, changes the mathematics of deep-space travel — heavier payloads, more flexible trajectories, and missions that do not have to coast helplessly between planets. If SR-1 Freedom performs as designed, the quiet announcement of a shorter boom and a cooling contract in November 2026 will read, in hindsight, like the moment interplanetary travel started growing up.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" medium="image"/>
-      <enclosure url="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="290665" type="image/jpeg"/>
+      <enclosure url="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="290214" type="image/jpeg"/>
     </item>
     <item>
       <title>Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury</title>
@@ -187,7 +207,7 @@
 &lt;h2&gt;What comes next&lt;/h2&gt;
 &lt;p&gt;KJ's case is now reshaping regulation: in February 2026, the FDA joined his doctors in announcing a &quot;plausible mechanism&quot; framework intended to speed approval of one-off treatments for rare diseases, where large clinical trials are impossible. Challenges remain formidable — delivering editors to organs beyond the liver, keeping treatments affordable, and proving edits never land in the wrong place. But the direction is clear. Medicine spent a century treating diseases shared by millions. CRISPR has shown it can also treat a disease carried by exactly one child.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" medium="image"/>
-      <enclosure url="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="158072" type="image/jpeg"/>
+      <enclosure url="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="155902" type="image/jpeg"/>
     </item>
     <item>
       <title>The Deep Ocean: Earth's Last Great Frontier</title>
@@ -243,7 +263,7 @@
 &lt;h2&gt;Why this decade is different&lt;/h2&gt;
 &lt;p&gt;Fusion's eternal joke — always thirty years away — assumed progress would crawl. Instead, the field now has demonstrated ignition, a reactor-scale experiment under construction, and a private industry racing both. Obstacles remain formidable: materials that survive years of neutron bombardment, breeding the tritium fuel, and doing it all cheaply enough to compete. But for the first time, the question has shifted from whether fusion can work to who will make it work first — and that is what a record run looks like.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" medium="image"/>
-      <enclosure url="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="97517" type="image/jpeg"/>
+      <enclosure url="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="99633" type="image/jpeg"/>
     </item>
     <item>
       <title>The Great Chip Race: Why Nations Are Building Factories</title>
@@ -339,7 +359,7 @@
 &lt;h2&gt;The costs of a crowded sky&lt;/h2&gt;
 &lt;p&gt;Starlink's scale brings real concerns. Astronomers worry about satellite trails crossing telescope images and the growing brightness of the night sky; SpaceX has responded with darker coatings and sunshades, with mixed results. Orbit safety matters too — with tens of thousands of satellites planned across several companies' constellations, collision avoidance is a daily operational task, and each Starlink satellite is designed to deorbit and burn up completely within about five years of launch. Whether the benefits of global connectivity outweigh the costs is a live public debate — but the technology itself is no longer experimental. Internet from orbit is simply here.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" medium="image"/>
-      <enclosure url="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="151208" type="image/jpeg"/>
+      <enclosure url="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="151238" type="image/jpeg"/>
     </item>
     <item>
       <title>The Human Brain: 86 Billion Neurons at Work</title>
@@ -357,7 +377,7 @@
 &lt;h2&gt;Why the numbers matter&lt;/h2&gt;
 &lt;p&gt;Knowing the brain contains 86 billion neurons is more than trivia. Cell counts anchor computer models of the brain, guide comparisons with other species, and help researchers understand what diseases actually destroy. And as blood tests begin to reveal the brain's hidden chemistry years before symptoms peak, the organ that science once could not even count is slowly becoming one it can measure.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" medium="image"/>
-      <enclosure url="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="103105" type="image/jpeg"/>
+      <enclosure url="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="103971" type="image/jpeg"/>
     </item>
     <item>
       <title>K2-18b: A Distant World and the Search for Life</title>
@@ -378,7 +398,7 @@
 &lt;h2&gt;What would settle it&lt;/h2&gt;
 &lt;p&gt;The honest verdict is that K2-18b is a genuinely water-rich, temperate world — and that no one has yet demonstrated life there. Confirming or ruling out DMS will take many more hours of Webb observing time, better laboratory measurements of how these molecules absorb light, and eventually a new generation of telescopes designed to study Earth-like planets directly. The episode is not a failure of science; it is science working as intended — an extraordinary claim, tested in the open, by rivals with the same data.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" medium="image"/>
-      <enclosure url="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="194253" type="image/jpeg"/>
+      <enclosure url="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="194142" type="image/jpeg"/>
     </item>
     <item>
       <title>Space Is Full: The Kessler Syndrome Explained</title>
@@ -419,7 +439,7 @@
 &lt;h2&gt;Why it matters now&lt;/h2&gt;
 &lt;p&gt;Unlike Apollo, this race is not about flags. Whoever first learns to find, extract and use polar ice gains the fuel depot, the power supply and the practical experience every deeper mission will need. The rules are still being written — the Artemis Accords on one side, China's open invitation to join its station on the other — and the mining technology is still unproven. But the destination is no longer in doubt. The south pole of the Moon is where the next era of exploration will be won or lost.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" medium="image"/>
-      <enclosure url="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="290665" type="image/jpeg"/>
+      <enclosure url="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="290214" type="image/jpeg"/>
     </item>
     <item>
       <title>New to Science: Species Discovered in 2025</title>
@@ -476,7 +496,7 @@
 &lt;p&gt;Every wave of automation has raised the same fear, and the honest answer from the data is &quot;both.&quot; Robots do replace specific tasks, especially repetitive and dangerous ones. But historically they have also created work that did not exist before — somebody designs, builds, programs, supervises and repairs 4 million machines. The World Economic Forum's Future of Jobs research finds employers expect automation to change the mix of jobs far more than the total: roles shrink in routine manual work and grow in technology, care, and skilled trades.&lt;/p&gt;
 &lt;p&gt;The practical lesson of the robot era so far is that machines take tasks, not whole professions — and the workers who thrive are those whose jobs shift toward judgment, creativity and human contact, the things robots remain worst at. The robots have reported for work. The task for the rest of us is deciding what work is worth keeping human.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" medium="image"/>
-      <enclosure url="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="256220" type="image/jpeg"/>
+      <enclosure url="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" length="256370" type="image/jpeg"/>
     </item>
     <item>
       <title>The Monster at the Center: Sagittarius A*</title>
