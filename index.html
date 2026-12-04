@@ -1612,6 +1612,74 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       }
     </style>
 
+<!-- Google sign-in (added alongside the MailerLite form — the form below is unchanged) -->
+<div class="g-signin" style="margin:0 0 14px">
+  <div id="g-signin-button"></div>
+  <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
+  <p style="font-size:12px;color:#8fa8c4;margin:8px 0 0">One click with Google, then confirm in your inbox. Signing up is only for these story emails — every article stays free to read, no account needed.</p>
+</div>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  // ===== PER-CARD CONFIG — only "offer" changes per card (see table) =====
+  var GSIGNIN_CONFIG = {
+    offer: "gsh-newsletter", // gsh-newsletter | gsh-article | ts-newsletter | ts-cheatsheet
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com" // public value
+  };
+  // =======================================================================
+
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+
+  function gSigninOnCredential(response) {
+    // Google has verified the reader and handed us a signed ID token.
+    // The Worker verifies it again server-side, stores a pending record,
+    // and emails the reader a confirmation link from THIS site's domain.
+    gSigninShowMsg("Almost done — sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to finish joining. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      // Google's script was blocked or failed to load: point at the form
+      // below, which remains the working signup path.
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+<!-- /Google sign-in -->
     <div id="mlb2-49333038" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49333038">
       <div class="ml-form-align-center ">
         <div class="ml-form-embedWrapper embedForm">
