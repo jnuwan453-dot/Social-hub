@@ -18,17 +18,24 @@ Each approved entry whose "date" is today or earlier
   2. A card for it is inserted at the top of the Featured Articles
      grid in index.html
   3. Its URL is appended to sitemap.xml
-  4. The entry is marked "published" in queue/queue.json
+  4. A card for it is inserted at the top of the "All stories" grid
+     on its category page and that page's "N original explainers"
+     count is incremented (added 2026-12-05, permanent fix — the
+     publish flow previously never updated category pages, so the
+     Dec 2-4 articles never appeared on theirs)
+  5. The entry is marked "published" in queue/queue.json
 
 The script is idempotent: already-published entries, existing article
-files, existing homepage cards and existing sitemap URLs are all
-skipped safely. It never touches news.json or the news workflow.
+files, existing homepage cards, existing category cards and existing
+sitemap URLs are all skipped safely. It never touches news.json or
+the news workflow.
 
 For testing, set PUBLISH_DATE=YYYY-MM-DD to override "today".
 """
 
 import json
 import os
+import re
 import shutil
 import sys
 from datetime import date, datetime
@@ -56,6 +63,15 @@ INDEX_HTML = ROOT / "index.html"
 SITEMAP_XML = ROOT / "sitemap.xml"
 SITE = "https://theglobalsocialhub.com"
 
+# Category name (queue "card_category") -> category page file at repo root.
+CATEGORY_PAGES = {
+    "Space": "space.html",
+    "Science": "science.html",
+    "Discoveries": "discoveries.html",
+    "AI & Technology": "ai-technology.html",
+    "World News": "world-news.html",
+}
+
 CARD_TEMPLATE = """      <article class="feature-card" data-category="{card_category}">
         <div class="story-image">
           <img src="{image}" alt="{image_alt}" loading="lazy">
@@ -80,8 +96,47 @@ SITEMAP_TEMPLATE = """  <url>
 """
 
 
-def publish_entry(entry: dict, index_text: str, sitemap_text: str):
-    """Publish one queue entry. Returns (index_text, sitemap_text, changed)."""
+def insert_category_card(entry: dict, page_text: str):
+    """Insert the article's card into its category page's "All stories"
+    grid (newest first) and increment the "N original explainers" count.
+    Returns (page_text, changed). Idempotent: an existing card is skipped.
+    """
+    fname = entry["file"]
+    href = f"articles/{fname}"
+    if href in page_text:
+        return page_text, False
+
+    match = re.search(r"(\d+) original explainers, newest first\.", page_text)
+    if not match:
+        print(f"ERROR: explainers count line not found in category page for {fname}")
+        sys.exit(1)
+    anchor = '<div class="feature-grid">'
+    pos = page_text.find(anchor, match.end())
+    if pos == -1:
+        print(f"ERROR: All-stories feature-grid not found in category page for {fname}")
+        sys.exit(1)
+    insert_at = pos + len(anchor) + 1  # just after the newline
+
+    # Category pages escape the ampersand in "AI & Technology" as &amp;
+    card_entry = dict(entry)
+    card_entry["card_category"] = entry["card_category"].replace("&", "&amp;")
+    card = CARD_TEMPLATE.format(**card_entry)
+    page_text = page_text[:insert_at] + "\n" + card + page_text[insert_at:]
+
+    # The count digits sit before the insertion point, so their offsets
+    # are still valid in the updated text.
+    new_count = int(match.group(1)) + 1
+    page_text = page_text[: match.start(1)] + str(new_count) + page_text[match.end(1) :]
+    print(f"Added category card for {fname} (explainers count -> {new_count})")
+    return page_text, True
+
+
+def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text):
+    """Publish one queue entry.
+    Returns (index_text, sitemap_text, category_text, changed).
+    category_text is the current text of the entry's category page,
+    or None when the entry has no known category page.
+    """
     changed = False
     fname = entry["file"]
 
@@ -118,7 +173,12 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str):
         changed = True
         print(f"Added {fname} to sitemap.xml")
 
-    return index_text, sitemap_text, changed
+    # 4. Insert the card into the category page's "All stories" grid
+    if category_text is not None:
+        category_text, cat_changed = insert_category_card(entry, category_text)
+        changed = changed or cat_changed
+
+    return index_text, sitemap_text, category_text, changed
 
 
 def main() -> int:
@@ -138,6 +198,9 @@ def main() -> int:
     with open(SITEMAP_XML, encoding="utf-8") as fh:
         sitemap_text = fh.read()
 
+    category_texts = {}  # category page filename -> current text
+    category_dirty = set()
+
     published_any = False
     for entry in queue:
         if entry.get("status") != "queued":
@@ -147,7 +210,23 @@ def main() -> int:
         if entry.get("approved") is not True:
             print(f"SKIPPED (not approved): {entry['file']} (due {entry['date']})")
             continue
-        index_text, sitemap_text, _ = publish_entry(entry, index_text, sitemap_text)
+
+        page_name = CATEGORY_PAGES.get(entry.get("card_category"))
+        category_text = None
+        if page_name is not None:
+            if page_name not in category_texts:
+                with open(ROOT / page_name, encoding="utf-8") as fh:
+                    category_texts[page_name] = fh.read()
+            category_text = category_texts[page_name]
+
+        index_text, sitemap_text, category_text, _ = publish_entry(
+            entry, index_text, sitemap_text, category_text
+        )
+        if page_name is not None:
+            if category_text != category_texts[page_name]:
+                category_dirty.add(page_name)
+            category_texts[page_name] = category_text
+
         entry["status"] = "published"
         entry["published_on"] = today.isoformat()
         published_any = True
@@ -161,10 +240,14 @@ def main() -> int:
         fh.write(index_text)
     with open(SITEMAP_XML, "w", encoding="utf-8") as fh:
         fh.write(sitemap_text)
+    for page_name in sorted(category_dirty):
+        with open(ROOT / page_name, "w", encoding="utf-8") as fh:
+            fh.write(category_texts[page_name])
     with open(QUEUE_JSON, "w", encoding="utf-8") as fh:
         json.dump(queue, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
-    print("Saved index.html, sitemap.xml and queue/queue.json")
+    saved = ["index.html", "sitemap.xml", "queue/queue.json"] + sorted(category_dirty)
+    print("Saved " + ", ".join(saved))
     return 0
 
 
