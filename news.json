@@ -1,57 +1,111 @@
 [
   {
-    "title": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
-    "summary": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within nanocrystals to help convert near-infrared (NIR) light into visible light. The system overcomes an energy barrier that has long made this conversion difficult.",
-    "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-harness-ma.jpg",
-    "source": "Phys.org",
-    "category": "AI & Technology",
-    "published": "2026-12-04T20:40:04+00:00"
+    "title": "MESSENGER's First Day",
+    "summary": "One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day…",
+    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1024&h=627&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-05T05:05:00+00:00"
   },
   {
-    "title": "Doñana National Park's iconic yellow rockrose loses ground to rosemary",
-    "summary": "One of the most iconic sights in Doñana National Park is the blanket of grayish leaves and characteristic small yellow flowers of the yellow rockrose (Halimium halimifolium). These colors are, in fact, what give the national park's shrubland ecosystem—known as \"monte blanco\"—its name.",
-    "url": "https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/doana-national-parks-i.jpg",
+    "title": "Cyborg insects selected for earthquake rescue field trials",
+    "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+    "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uqs-cyborg-insects-sel.jpg",
     "source": "Phys.org",
     "category": "Science",
-    "published": "2026-12-04T20:20:06+00:00"
+    "published": "2026-12-05T03:20:02+00:00"
   },
   {
-    "title": "Human gut microbiomes may be simpler than we thought",
-    "summary": "Perhaps you've considered the microbiome of an animal's gut a hopelessly complicated thing. This is understandable; many scientists have thought the same. But with mathematical modeling, Yale's Purushottam Dixit and his graduate trainee Karthik Srinivasan have figured out that it's much simpler than previously thought. It's a breakthrough that could lead to new ways to study microbiomes and significantly reduce harmful methane emissions. The results are published in PRX Life.",
-    "url": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/your-gut-not-so-compli.jpg",
+    "title": "Bird flu infects five dairy workers in Oregon and Washington",
+    "summary": "In a report, the European Centre for Disease Prevention and Control (ECDC) summarized five recent human cases of H5N1 avian flu in Washington state and Oregon, a cluster that emerged with a spike of infections in dairy cattle in the region.",
+    "url": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/dairy-cattle.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-05T02:00:01+00:00"
+  },
+  {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-12-05T01:29:08+00:00"
+  },
+  {
+    "title": "Sols 5091-5096: The Little Camera That Could",
+    "summary": "Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the",
+    "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1024&h=746&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-05T00:20:06+00:00"
+  },
+  {
+    "title": "Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase",
+    "summary": "A collaboration between an ancient historian and 3D imaging specialists at the University of Warwick has produced new insight into Roman history. In the 1990s, a widely accepted reconstruction of missing letters on Rome's Colosseum suggested that the text credited the emperor Vespasian and his son Titus with building the amphitheater, paid for \"ex manubiis\"—\"from the spoils of war.\" Warwick researchers are now proposing that the text is just as likely to have celebrated the remodeling of the arena by Vespasian's younger son, the emperor Domitian. The findings are published in the Journal of Roman Archaeology.",
+    "url": "https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/colosseum-laser-scans.jpg",
     "source": "Phys.org",
     "category": "Discoveries",
-    "published": "2026-12-04T20:20:02+00:00"
+    "published": "2026-12-05T00:20:01+00:00"
   },
   {
-    "title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
-    "summary": "Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, computer simulations of galaxy evolution rely on this process. But a new study using the Atacama Large Millimeter/submillimeter Array (ALMA), of which the U.S. National Science Foundation National Radio Astronomy Observatory (NSF NRAO) is a partner, finds that, in nearby galaxies, the evidence for it is missing exactly where it might be expected.",
-    "url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/archive-treasure-hunt.jpg",
-    "source": "Phys.org",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+    "source": "TechCrunch",
     "category": "AI & Technology",
-    "published": "2026-12-04T20:00:01+00:00"
+    "published": "2026-12-05T00:14:47+00:00"
   },
   {
-    "title": "Hidden ocean influence on atmospheric waves linked to deadly winter cold snaps",
-    "summary": "Scientists have uncovered the mechanism that contributed to a much-studied atmospheric phenomenon linked to a deadly bout of winter cold outbreaks.",
-    "url": "https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hidden-ocean-influence.jpg",
+    "title": "Portable test strip can detect phosphate pollution in water",
+    "summary": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quality and identifying nutrient pollution before it causes significant environmental damage.",
+    "url": "https://phys.org/news/2026-12-portable-phosphate-pollution.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/november-2026-cover-of.jpg",
     "source": "Phys.org",
     "category": "Science",
-    "published": "2026-12-04T19:40:05+00:00"
+    "published": "2026-12-05T00:00:01+00:00"
   },
   {
-    "title": "Ground-based lidar identifies ice crystal types in clouds",
-    "summary": "A newly developed ground-based lidar method can identify different types of ice crystals in clouds and distinguish their mixtures. The method was developed by a team led by professor Liu Dong at the Hefei Institutes of Physical Science of the Chinese Academy of Sciences.",
-    "url": "https://phys.org/news/2026-12-ground-based-lidar-ice-crystal.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ground-based-lidar-ide.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-04T19:40:02+00:00"
+    "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+    "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+    "image": "https://www.sciencedaily.com/images/1920/chemical-bonds-illustration.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-12-04T23:09:11+00:00"
+  },
+  {
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-12-04T22:07:35+00:00"
+  },
+  {
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-12-04T21:02:42+00:00"
+  },
+  {
+    "title": "Scientists discover fish from the 1800s still swimming in an American river",
+    "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+    "image": "https://www.sciencedaily.com/images/1920/blue-sucker-fish.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-12-04T17:53:21+00:00"
   },
   {
     "title": "Artemis III Crew Inspects Orion",
@@ -63,6 +117,15 @@
     "published": "2026-12-04T17:19:39+00:00"
   },
   {
+    "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+    "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+    "image": "https://www.sciencedaily.com/images/1920/brain-waves-neural-activity-signals.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-12-04T16:48:15+00:00"
+  },
+  {
     "title": "NASA, Italy to Provide Update on Moon Base Plans",
     "summary": "Credit: NASA NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial…",
     "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
@@ -70,68 +133,5 @@
     "source": "NASA",
     "category": "Space",
     "published": "2026-12-04T15:22:27+00:00"
-  },
-  {
-    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-    "summary": "Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Orion spacecraft captures the Moon and the Earth in one frame during the Artemis II crew’s deep space journey on the sixth day of the mission.",
-    "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2025/09/a2-orion-moon-earth.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-04T15:01:22+00:00"
-  },
-  {
-    "title": "BepiColombo orbiters to separate on 9–10 December",
-    "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two.",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
-    "source": "ESA",
-    "category": "Space",
-    "published": "2026-12-04T08:05:56+00:00"
-  },
-  {
-    "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-    "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-    "image": "https://www.sciencedaily.com/images/1920/osteoporosis-stages-hip-bone-strength.webp",
-    "source": "ScienceDaily",
-    "category": "Discoveries",
-    "published": "2026-12-04T07:36:17+00:00"
-  },
-  {
-    "title": "Northern Mercury from BepiColombo",
-    "summary": "Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet.",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1024&h=1024&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-04T05:05:00+00:00"
-  },
-  {
-    "title": "Major Storm Soaks Southern California",
-    "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions",
-    "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&h=682&fit=clip",
-    "source": "NASA",
-    "category": "Science",
-    "published": "2026-12-04T05:01:00+00:00"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-04T00:35:52+00:00"
-  },
-  {
-    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-    "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years.",
-    "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-03T21:14:28+00:00"
   }
 ]
