@@ -59,6 +59,16 @@ def save_state(seen_ids):
         json.dump({"seen": sorted(seen_ids)}, f, indent=1)
 
 
+def auth_header(api_key):
+    # OneSignal has two REST key formats with different auth headers:
+    # new keys (os_v2_app_...) use "Key <key>", legacy keys use
+    # "Basic <key>". Detect from the key itself so a key of either
+    # format works without code changes. Strip whitespace so a
+    # paste artefact can never break authentication.
+    key = api_key.strip()
+    return "Key " + key if key.startswith("os_v2_") else "Basic " + key
+
+
 def send_push(app_id, api_key, item):
     desc = item["desc"]
     if len(desc) > MAX_DESC:
@@ -75,7 +85,7 @@ def send_push(app_id, api_key, item):
         data=json.dumps(payload).encode("utf-8"),
         headers={
             "Content-Type": "application/json",
-            "Authorization": "Key " + api_key,
+            "Authorization": auth_header(api_key),
         },
         method="POST",
     )
