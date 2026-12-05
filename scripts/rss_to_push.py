@@ -101,6 +101,10 @@ def main():
         print("ERROR: ONESIGNAL_APP_ID / ONESIGNAL_REST_API_KEY not set", file=sys.stderr)
         return 1
 
+    _k = api_key.strip()
+    _scheme = "Key" if _k.startswith("os_v2_") else "Basic"
+    print(f"api key fingerprint: {len(_k)} chars, prefix {_k[:4]}, auth scheme: {_scheme}")
+
     items = parse_items(fetch_feed())
     print(f"feed items: {len(items)}")
 
