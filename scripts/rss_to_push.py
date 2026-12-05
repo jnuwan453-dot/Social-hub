@@ -69,6 +69,30 @@ def auth_header(api_key):
     return "Key " + key if key.startswith("os_v2_") else "Basic " + key
 
 
+def validate_key(app_id, api_key):
+    # Read-only check that the key authenticates for this app, so an
+    # invalid key fails loudly at the start of every run instead of
+    # being discovered only when a real article is waiting to be
+    # pushed. Only an auth rejection (401/403) fails the run;
+    # transient API/network errors warn and let the run continue.
+    req = urllib.request.Request(
+        "https://api.onesignal.com/apps/" + app_id,
+        headers={"Authorization": auth_header(api_key)},
+        method="GET",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status == 200
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403):
+            return False
+        print(f"key validation warning: HTTP {e.code} (continuing)")
+        return True
+    except Exception as e:
+        print(f"key validation warning: {e} (continuing)")
+        return True
+
+
 def send_push(app_id, api_key, item):
     desc = item["desc"]
     if len(desc) > MAX_DESC:
@@ -104,6 +128,11 @@ def main():
     _k = api_key.strip()
     _scheme = "Key" if _k.startswith("os_v2_") else "Basic"
     print(f"api key fingerprint: {len(_k)} chars, prefix {_k[:4]}, auth scheme: {_scheme}")
+
+    if not validate_key(app_id, api_key):
+        print("FATAL: OneSignal API key is INVALID - fix the ONESIGNAL_REST_API_KEY secret", file=sys.stderr)
+        return 1
+    print("key validation: OK")
 
     items = parse_items(fetch_feed())
     print(f"feed items: {len(items)}")
