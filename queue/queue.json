@@ -243,5 +243,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 10 of the Dec 7 batch, approved via the Ok option card)."
+  },
+  {
+    "date": "2026-12-12",
+    "display_date": "December 12, 2026",
+    "file": "africa-splitting-turkana-rift-necking.html",
+    "title": "Africa Is Splitting Apart — and Scientists Just Measured the Tear",
+    "card_category": "Science",
+    "card_text": "Seismic images show the crust under Kenya's Turkana Rift has thinned from 22 miles to 8 — the 'necking' stage that primes a continent to break in two.",
+    "image": "https://theglobalsocialhub.com/turkana-hook.jpg",
+    "image_alt": "South Island, a volcanic island in Lake Turkana, Kenya, inside the East African Rift",
+    "read_time": 4,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 11 of the Dec 7 batch, approved via the Ok option card)."
   }
 ]
