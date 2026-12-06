@@ -211,5 +211,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 8 of the Dec 7 batch, approved via the Ok option card)."
+  },
+  {
+    "date": "2026-12-11",
+    "display_date": "December 11, 2026",
+    "file": "enceladus-e-ring-grains-ocean.html",
+    "title": "Saturn's Ring Is Made of Shattered Ocean Droplets — and Each Grain Keeps One Secret",
+    "card_category": "Science",
+    "card_text": "Cassini tasted a thousand grains from Saturn's E ring. They are not frozen scoops of seawater — each is a shard of a bigger ocean droplet, sorted by salt.",
+    "image": "https://theglobalsocialhub.com/enceladus-hook.jpg",
+    "image_alt": "Plumes of ice and water vapor erupting from fractures at the south pole of Saturn's moon Enceladus, photographed by Cassini",
+    "read_time": 4,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 9 of the Dec 7 batch, approved via the Ok option card)."
   }
 ]
