@@ -83,5 +83,21 @@
     "approved_by": null,
     "approved_on": null,
     "approval_note": "FLAGGED: published 2026-12-04 06:31 by the GitHub workflow AFTER the review hold — Nuwan never reviewed/OK'd this article individually. approved left FALSE to record that. Keep-or-remove is Nuwan's pending decision."
+  },
+  {
+    "date": "2026-12-07",
+    "display_date": "December 7, 2026",
+    "file": "asteroid-bennu-phosphoesters.html",
+    "title": "Life's Key Bond, Made Without Life: The Message in Asteroid Bennu's Dust",
+    "card_category": "Science",
+    "card_text": "Scientists found phosphoesters — the bond that links DNA and powers cells — formed without life in dust from asteroid Bennu. What the Nature study actually shows.",
+    "image": "https://theglobalsocialhub.com/bennu-hook.jpg",
+    "image_alt": "Asteroid Bennu, a rubble-covered, spinning-top-shaped asteroid photographed by NASA's OSIRIS-REx spacecraft",
+    "read_time": 4,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 1 of the Dec 7 batch); hook-on-photo version re-checked before queueing."
   }
 ]
