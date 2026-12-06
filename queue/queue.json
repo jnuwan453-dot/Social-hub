@@ -291,5 +291,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 13 of the Dec 7 batch, approved via the Ok option card)."
+  },
+  {
+    "date": "2026-12-13",
+    "display_date": "December 13, 2026",
+    "file": "phantom-galaxy-m74-doubled-in-size.html",
+    "title": "The Phantom Galaxy Doubled in Size in a Cosmic Blink — and a Passing Neighbor May Be to Blame",
+    "card_category": "Space",
+    "card_text": "Deep images reveal a faint blue outer disk around M74 stretching it to 100,000 light-years across — nearly twice its known size, grown in under a billion years.",
+    "image": "https://theglobalsocialhub.com/m74-hook.jpg",
+    "image_alt": "The Phantom Galaxy M74, a grand-design spiral seen face-on, in a Webb NIRCam and MIRI image",
+    "read_time": 4,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 14 of the Dec 7 batch, approved via the Ok option card)."
   }
 ]
