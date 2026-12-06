@@ -99,5 +99,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 1 of the Dec 7 batch); hook-on-photo version re-checked before queueing."
+  },
+  {
+    "date": "2026-12-07",
+    "display_date": "December 7, 2026",
+    "file": "gaia-data-release-4-star-map.html",
+    "title": "Gaia's Final Treasure Map: 2.8 Billion Stars and 23 Sleeping Black Holes",
+    "card_category": "Space",
+    "card_text": "ESA's Gaia mission released its biggest star map yet — 2.8 billion objects, 23 newly found dormant black holes and thousands of possible planets. Inside DR4.",
+    "image": "https://theglobalsocialhub.com/gaia-hook.jpg",
+    "image_alt": "ESA's Gaia all-sky map of the Milky Way from Data Release 4, the galactic plane glowing across a dark sky",
+    "read_time": 4,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 2 of the Dec 7 batch)."
   }
 ]
