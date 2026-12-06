@@ -227,5 +227,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 9 of the Dec 7 batch, approved via the Ok option card)."
+  },
+  {
+    "date": "2026-12-11",
+    "display_date": "December 11, 2026",
+    "file": "russia-rassvet-starlink-rival-third-launch.html",
+    "title": "Russia Just Launched Its Third Batch of 'Starlink Rival' Satellites",
+    "card_category": "World News",
+    "card_text": "A Soyuz rocket orbited the third batch of Rassvet broadband satellites on December 3, a day after Britain sanctioned their maker. The fleet now numbers about 46.",
+    "image": "https://theglobalsocialhub.com/rassvet-hook.jpg",
+    "image_alt": "A Soyuz rocket climbing into twilight, its exhaust plume lit by the sun — a 2019 launch from Baikonur",
+    "read_time": 4,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 10 of the Dec 7 batch, approved via the Ok option card)."
   }
 ]
