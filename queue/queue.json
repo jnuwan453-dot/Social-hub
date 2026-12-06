@@ -163,5 +163,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 5 of the Dec 7 batch, approved via the Ok option card)."
+  },
+  {
+    "date": "2026-12-09",
+    "display_date": "December 9, 2026",
+    "file": "beta-pictoris-d-hidden-planet-webb.html",
+    "title": "Webb Found a Hidden Planet Not by Seeing It — but by Reading Its Atmosphere",
+    "card_category": "Space",
+    "card_text": "A third planet hid in Beta Pictoris's glare for decades. Webb found it not as a point of light but as a chemical fingerprint in another planet's spectrum.",
+    "image": "https://theglobalsocialhub.com/betapic-hook.jpg",
+    "image_alt": "Hubble's view of the edge-on debris disk around the young star Beta Pictoris",
+    "read_time": 4,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 6 of the Dec 7 batch, approved via the Ok option card)."
   }
 ]
