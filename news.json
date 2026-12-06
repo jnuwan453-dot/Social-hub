@@ -1,5 +1,32 @@
 [
   {
+    "title": "Parker: Sounds of the Solar Wind",
+    "summary": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being…",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-06T05:05:00+00:00"
+  },
+  {
+    "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+    "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small group of nearby neighbors. In the fragile regime, they depended on rearrangements reaching farther into the surrounding structure. For the smaller particles at the lowest temperature studied, they also depended on local packing space.",
+    "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/glass-former.jpg",
+    "source": "Phys.org",
+    "category": "AI & Technology",
+    "published": "2026-12-06T01:30:01+00:00"
+  },
+  {
+    "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+    "summary": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and diversity evolved have remained unclear.",
+    "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-brain-region-r.jpg",
+    "source": "Phys.org",
+    "category": "Discoveries",
+    "published": "2026-12-05T22:00:06+00:00"
+  },
+  {
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -43,33 +70,6 @@
     "source": "Phys.org",
     "category": "Space",
     "published": "2026-12-05T16:30:01+00:00"
-  },
-  {
-    "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
-    "summary": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in SW China for this period, known as the \"missing millennia.\"",
-    "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/southwest-chinas-missi.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-05T15:20:01+00:00"
-  },
-  {
-    "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
-    "summary": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons.",
-    "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-to-save-the-congo.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-05T13:00:06+00:00"
-  },
-  {
-    "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
-    "summary": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about the planet's climatic past. Understanding these ice deposits may also help identify potential water resources for future human missions to the Red Planet.",
-    "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hidden-glaciers-inside.jpg",
-    "source": "Phys.org",
-    "category": "Space",
-    "published": "2026-12-05T11:00:01+00:00"
   },
   {
     "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
