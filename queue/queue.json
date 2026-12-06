@@ -195,5 +195,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 7 of the Dec 7 batch, approved via the Ok option card)."
+  },
+  {
+    "date": "2026-12-10",
+    "display_date": "December 10, 2026",
+    "file": "flip-software-finds-hidden-planet-webb-data.html",
+    "title": "A Planet Was Hiding in Webb's Old Photos — New Software Just Found It",
+    "card_category": "AI & Technology",
+    "card_text": "A digital twin of the Webb telescope pulled a planet out of two-year-old data that standard processing missed. More worlds may be hiding in the archives.",
+    "image": "https://theglobalsocialhub.com/flip-hook.jpg",
+    "image_alt": "Webb's NIRCam image of the exoplanet 51 Eridani b, a young Jupiter orbiting a star 96 light-years away",
+    "read_time": 4,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-06",
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 8 of the Dec 7 batch, approved via the Ok option card)."
   }
 ]
