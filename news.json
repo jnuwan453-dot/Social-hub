@@ -1,5 +1,59 @@
 [
   {
+    "title": "Deep Andromeda",
+    "summary": "What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy.",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1024&h=689&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T05:05:00+00:00"
+  },
+  {
+    "title": "A Greener Anatahan",
+    "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip",
+    "source": "NASA",
+    "category": "Science",
+    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+    "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+    "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at sea, but that birds remain the most likely carriers over long distances.",
+    "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-22-years-of-eleph-5.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-06T22:20:01+00:00"
+  },
+  {
+    "title": "Gaia observes the movements of galaxies—millions of light-years away",
+    "summary": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions of light-years away. Behind this mapping effort is Gaia, a European space telescope that, since its launch in 2013, has swept across the sky, measuring the positions, distances and motions of billions of stars.",
+    "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-observes-the-move.jpg",
+    "source": "Phys.org",
+    "category": "Space",
+    "published": "2026-12-06T21:20:01+00:00"
+  },
+  {
+    "title": "AI can be new beginning for science, say Nobel medicine laureates",
+    "summary": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said Sunday.",
+    "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nobel-laureates-peter.jpg",
+    "source": "Phys.org",
+    "category": "AI & Technology",
+    "published": "2026-12-06T20:29:48+00:00"
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-12-06T20:29:22+00:00"
+  },
+  {
     "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
     "summary": "Extending from Northern California through Oregon and Washington to British Columbia, the Cascadia Subduction Zone has a history of producing large earthquakes. A team of USGS and MBARI researchers combined ship-based, high-resolution seismic imaging with detailed seafloor maps from MBARI's autonomous robots to reveal the geological signs of recent earthquake-related deformation on the seafloor. Understanding the region's seismic history is critical to monitoring future geohazards like tsunamis for coastal communities in the Pacific Northwest. The team recently published its findings in the journal AGU Advances.",
     "url": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
@@ -18,15 +72,6 @@
     "published": "2026-12-06T17:30:01+00:00"
   },
   {
-    "title": "Tiny chest plates identify a whip spider family's first known fossils",
-    "summary": "The grasping arms of two whip spiders preserved in Brazilian limestone bristle with spines. Living members of their family have spines that form a pincer near the tip of each arm, an arrangement not seen in either fossil. The clue that paleontologists used to link the fossils to that family lay between the animals' legs, in a set of tiny plates.",
-    "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-chest-plates-iden.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-06T12:00:01+00:00"
-  },
-  {
     "title": "Parker: Sounds of the Solar Wind",
     "summary": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being…",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
@@ -34,15 +79,6 @@
     "source": "NASA",
     "category": "Space",
     "published": "2026-12-06T05:05:00+00:00"
-  },
-  {
-    "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
-    "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small group of nearby neighbors. In the fragile regime, they depended on rearrangements reaching farther into the surrounding structure. For the smaller particles at the lowest temperature studied, they also depended on local packing space.",
-    "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/glass-former.jpg",
-    "source": "Phys.org",
-    "category": "AI & Technology",
-    "published": "2026-12-06T01:30:01+00:00"
   },
   {
     "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
@@ -97,41 +133,5 @@
     "source": "TechCrunch",
     "category": "AI & Technology",
     "published": "2026-12-05T01:29:08+00:00"
-  },
-  {
-    "title": "Sols 5091-5096: The Little Camera That Could",
-    "summary": "Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the",
-    "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1024&h=746&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-05T00:20:06+00:00"
-  },
-  {
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-05T00:14:47+00:00"
-  },
-  {
-    "title": "An extinct human species survived where scientists thought it couldn’t",
-    "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-    "image": "https://www.sciencedaily.com/images/1920/homo-erectus-in-tropical-forest.webp",
-    "source": "ScienceDaily",
-    "category": "Discoveries",
-    "published": "2026-12-04T23:23:46+00:00"
-  },
-  {
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory",
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-04T22:07:35+00:00"
   }
 ]
