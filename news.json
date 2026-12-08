@@ -1,5 +1,131 @@
 [
   {
+    "title": "Gobi Desert fossils reveal multiple velociraptor species",
+    "summary": "New research led by scientists at the American Museum of Natural History and Stony Brook University finds that there was more than one species of Velociraptor, the iconic meat-eating dinosaur known for its fearsome claws and teeth. The study, published in the journal Proceedings of the National Academy of Sciences, is based on a new method for determining where one fossil species ends and another begins.",
+    "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-finds-that-t.jpg",
+    "source": "Phys.org",
+    "category": "Discoveries",
+    "published": "2026-12-08T00:20:08+00:00"
+  },
+  {
+    "title": "Unraveling the iridescence of peacock feathers: How genetics influence nanostructures",
+    "summary": "The vibrant colors of birds are due to nanostructures in the feathers themselves—that much is known. But how do genetic changes affect the formation of these nanostructures and produce such colorful splendor? A team of researchers at Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU) explored this phenomenon in collaboration with the Research Centre in Biodiversity and Genetic Resources in Portugal. The findings are published in the journal PNAS.",
+    "url": "https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/different-color-varian-2.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-08T00:00:09+00:00"
+  },
+  {
+    "title": "NASA’s Roman Space Telescope First Images Revealed",
+    "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
+    "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T23:12:16+00:00"
+  },
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-12-07T21:23:35+00:00"
+  },
+  {
+    "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+    "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our…",
+    "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T20:37:09+00:00"
+  },
+  {
+    "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+    "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=979&h=1024&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T20:36:30+00:00"
+  },
+  {
+    "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+    "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy.",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=926&h=1024&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T20:36:13+00:00"
+  },
+  {
+    "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+    "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1024&h=694&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T20:34:40+00:00"
+  },
+  {
+    "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+    "summary": "Roman Science Nancy Grace Roman Space Telescope In Single New Image, NASA’s Home About Roman Why is Roman Important? Who is Nancy Grace Roman?",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg?w=1024&h=676&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T20:32:40+00:00"
+  },
+  {
+    "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+    "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/date-issues/STScI-01M8A2TP4JE1WHEJZPVT50JSZ6.jpg?w=1024&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T20:31:28+00:00"
+  },
+  {
+    "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+    "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to…",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8PRXMW5SSM5SQ6GC1D3JHFC.jpg?w=1024&h=611&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-07T20:31:11+00:00"
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-12-07T15:47:33+00:00"
+  },
+  {
+    "title": "Stretching diamonds unlocks a hidden quantum power",
+    "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these…",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+    "image": "https://www.sciencedaily.com/images/1920/stretching-and-squeezing-diamond-ultra-precise-quantum-sensors.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-12-07T09:43:30+00:00"
+  },
+  {
+    "title": "A natural antibiotic disarms a deadly fungus without killing it",
+    "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+    "image": "https://www.sciencedaily.com/images/1920/candida-albicans-fungus-pathogen.webp",
+    "source": "ScienceDaily",
+    "category": "Discoveries",
+    "published": "2026-12-07T09:35:53+00:00"
+  },
+  {
     "title": "Deep Andromeda",
     "summary": "What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy.",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
@@ -7,131 +133,5 @@
     "source": "NASA",
     "category": "Space",
     "published": "2026-12-07T05:05:00+00:00"
-  },
-  {
-    "title": "A Greener Anatahan",
-    "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again",
-    "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_th.jpg?w=720&h=480&fit=clip",
-    "source": "NASA",
-    "category": "Science",
-    "published": "2026-12-07T05:00:00+00:00"
-  },
-  {
-    "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
-    "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at sea, but that birds remain the most likely carriers over long distances.",
-    "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-22-years-of-eleph-5.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-06T22:20:01+00:00"
-  },
-  {
-    "title": "Gaia observes the movements of galaxies—millions of light-years away",
-    "summary": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions of light-years away. Behind this mapping effort is Gaia, a European space telescope that, since its launch in 2013, has swept across the sky, measuring the positions, distances and motions of billions of stars.",
-    "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-observes-the-move.jpg",
-    "source": "Phys.org",
-    "category": "Space",
-    "published": "2026-12-06T21:20:01+00:00"
-  },
-  {
-    "title": "AI can be new beginning for science, say Nobel medicine laureates",
-    "summary": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said Sunday.",
-    "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nobel-laureates-peter.jpg",
-    "source": "Phys.org",
-    "category": "AI & Technology",
-    "published": "2026-12-06T20:29:48+00:00"
-  },
-  {
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-06T20:29:22+00:00"
-  },
-  {
-    "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
-    "summary": "Extending from Northern California through Oregon and Washington to British Columbia, the Cascadia Subduction Zone has a history of producing large earthquakes. A team of USGS and MBARI researchers combined ship-based, high-resolution seismic imaging with detailed seafloor maps from MBARI's autonomous robots to reveal the geological signs of recent earthquake-related deformation on the seafloor. Understanding the region's seismic history is critical to monitoring future geohazards like tsunamis for coastal communities in the Pacific Northwest. The team recently published its findings in the journal AGU Advances.",
-    "url": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-research-reveals-h-15.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-06T18:00:02+00:00"
-  },
-  {
-    "title": "Researchers gain rare access near Area 51 to search for Earth's earliest animals",
-    "summary": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
-    "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-gain-rare.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-06T17:30:01+00:00"
-  },
-  {
-    "title": "Parker: Sounds of the Solar Wind",
-    "summary": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being…",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-06T05:05:00+00:00"
-  },
-  {
-    "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-    "image": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
-    "source": "ScienceDaily",
-    "category": "Discoveries",
-    "published": "2026-12-05T21:29:51+00:00"
-  },
-  {
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-05T20:22:40+00:00"
-  },
-  {
-    "title": "Jensen Huang does not recall",
-    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-05T16:45:11+00:00"
-  },
-  {
-    "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
-    "summary": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
-    "image": "https://www.sciencedaily.com/images/1920/hohle-fels-bird-figurines.webp",
-    "source": "ScienceDaily",
-    "category": "Discoveries",
-    "published": "2026-12-05T05:21:30+00:00"
-  },
-  {
-    "title": "MESSENGER's First Day",
-    "summary": "One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day…",
-    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1024&h=627&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-05T05:05:00+00:00"
-  },
-  {
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-05T01:29:08+00:00"
   }
 ]
