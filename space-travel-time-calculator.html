@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Space Travel Time Calculator | Global Social Hub</title>
+<meta name="description" content="Pick a destination — the Moon, Mars or the nearest star — choose how you travel, and see how long the trip takes at each speed, from walking to light speed.">
+<meta name="theme-color" content="#101d30">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Global Social Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Space Travel Time Calculator | Global Social Hub">
+<meta property="og:description" content="Pick a destination — the Moon, Mars or the nearest star — choose how you travel, and see how long the trip takes at each speed, from walking to light speed.">
+<meta property="og:url" content="https://theglobalsocialhub.com/space-travel-time-calculator.html">
+<meta property="og:image" content="https://theglobalsocialhub.com/nuclear-spaceship-hook.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://theglobalsocialhub.com/space-travel-time-calculator.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P5NH506GM0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P5NH506GM0');
+</script>
+<style>
+:root{--navy:#101d30;--navy2:#172d49;--blue:#24547e;--red:#d94b52;--gold:#e9b85d;--paper:#f4f6f9;--ink:#172436;--muted:#68788c;--line:#e3e9f0;--shadow:0 5px 22px rgba(16,29,48,.07);--radius:13px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.topline{height:4px;background:linear-gradient(90deg,var(--red),var(--gold),#3679a7)}
+header{background:var(--navy);color:white}
+.header-inner{max-width:1240px;margin:auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand-row{display:flex;align-items:center;gap:15px}
+.logo{width:50px;height:50px;flex:0 0 50px;border-radius:12px;display:grid;place-items:center;background:var(--red);color:white;font:bold 17px Georgia,serif}
+.brand{font:bold clamp(24px,3.5vw,33px)/1.1 Georgia,serif}
+.brand-accent{color:var(--gold)}
+.tagline{margin-top:5px;color:#bdcbd9;font-size:10.5px;letter-spacing:1.2px}
+.header-label{color:#bdcbd9;font-size:12.5px;letter-spacing:.6px}
+.nav-wrap{background:var(--navy2);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(16,29,48,.25)}
+nav{max-width:1240px;margin:auto;padding:0 24px;display:flex;gap:4px;overflow-x:auto}
+nav a{color:#d7e2ed;font-size:13.5px;font-weight:600;padding:13px 12px;border-bottom:3px solid transparent;white-space:nowrap}
+nav a:hover{color:white;border-bottom-color:var(--gold)}
+nav a.active{color:white;border-bottom-color:var(--gold)}
+main{max-width:860px;margin:auto;padding:34px 24px 55px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--blue);font-weight:600}
+.category{display:inline-block;padding:5px 10px;border-radius:4px;font-size:10.5px;font-weight:bold;letter-spacing:.7px;text-transform:uppercase;color:#1c5682;background:#e8f1f9}
+h1{font:bold clamp(29px,4.6vw,42px)/1.18 Georgia,serif;color:var(--navy);margin:14px 0 12px}
+.meta{color:var(--muted);font-size:13px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.lede{font-size:17px;color:#2c3e52;margin:0 0 22px}
+.toolbox{background:white;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:24px;margin:0 0 30px}
+.toolbox h2{font:bold 19px Georgia,serif;color:var(--navy);margin:0 0 14px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:bold;color:var(--navy);margin-bottom:6px;letter-spacing:.3px}
+.field input,.field select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:9px;font-size:16px;font-family:inherit;color:var(--ink);background:#fbfcfe}
+.field input:focus,.field select:focus{outline:none;border-color:var(--blue);background:white}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.btn{display:inline-block;background:var(--navy);color:white;border:none;padding:13px 26px;border-radius:999px;font-size:15px;font-weight:bold;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--navy2)}
+.btn-gold{background:var(--gold);color:#231a05}
+.btn-gold:hover{background:#dcab45}
+.hint{font-size:13px;color:var(--muted);margin-top:8px}
+.planet-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin-top:18px}
+.planet-card{border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:11px;padding:15px 16px;background:#fbfcfe}
+.planet-card h3{font:bold 17px Georgia,serif;color:var(--navy);margin:0 0 6px}
+.planet-card .big{font-size:21px;font-weight:bold;color:var(--navy)}
+.planet-card p{margin:3px 0;font-size:13.5px;color:#43536a}
+.planet-card .lbl{font-size:11px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.result-banner{background:linear-gradient(135deg,#101d30,#172d49 65%,#3d2c07 130%);color:white;border-radius:14px;padding:24px 26px;margin:18px 0 6px;box-shadow:var(--shadow)}
+.result-banner .rb-label{color:var(--gold);font-size:11.5px;font-weight:bold;letter-spacing:1px;text-transform:uppercase}
+.result-banner .rb-big{font:bold clamp(24px,4vw,34px)/1.25 Georgia,serif;margin:7px 0 6px}
+.result-banner p{margin:0;color:#c6d4e4;font-size:14.5px}
+.article-body p{font-size:16.5px;color:#2c3e52;margin:0 0 18px}
+.article-body h2{font:bold 21px Georgia,serif;color:var(--navy);margin:32px 0 12px}
+.article-body h3{font:bold 16.5px Georgia,serif;color:var(--navy);margin:22px 0 8px}
+.article-body ul{margin:0 0 18px;padding-left:22px}
+.article-body li{font-size:16px;color:#2c3e52;margin:6px 0}
+.fact-table{width:100%;border-collapse:collapse;margin:6px 0 20px;font-size:14.5px}
+.fact-table th{text-align:left;background:var(--navy);color:white;padding:9px 12px;font-size:13px}
+.fact-table td{padding:8px 12px;border-bottom:1px solid var(--line);background:white}
+.keyfacts{background:white;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:20px 24px;margin:26px 0;box-shadow:var(--shadow)}
+.keyfacts h2{font:bold 17px Georgia,serif;color:var(--navy);margin:0 0 10px}
+.keyfacts ul{margin:0;padding-left:20px}
+.keyfacts li{margin:6px 0;font-size:14.5px}
+.quiz-q{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:20px 22px;margin:0 0 16px}
+.quiz-q h3{font:bold 16.5px Georgia,serif;color:var(--navy);margin:0 0 12px}
+.quiz-q .qnum{color:var(--red);font-size:12px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase}
+.opt{display:block;width:100%;text-align:left;background:#fbfcfe;border:1.5px solid var(--line);border-radius:9px;padding:11px 14px;margin:8px 0;font-size:15px;font-family:inherit;cursor:pointer;color:var(--ink)}
+.opt:hover{border-color:var(--blue)}
+.opt.correct{background:#e6f5ec;border-color:#2e9e5b;color:#14532d;font-weight:bold}
+.opt.wrong{background:#fdecec;border-color:var(--red);color:#7a1d22}
+.opt:disabled{cursor:default;opacity:.92}
+.explain{display:none;font-size:14px;color:#43536a;background:#eef3f8;border-radius:8px;padding:10px 13px;margin-top:10px}
+.scorebar{position:sticky;top:52px;z-index:40;background:var(--navy);color:white;border-radius:11px;padding:13px 18px;display:flex;justify-content:space-between;align-items:center;box-shadow:var(--shadow);margin-bottom:20px}
+.scorebar strong{color:var(--gold)}
+.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.more-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);transition:transform .2s;display:block}
+.more-card:hover{transform:translateY(-3px)}
+.more-card h3{font:bold 17px/1.3 Georgia,serif;color:var(--navy);margin:9px 0 7px}
+.more-card p{color:#59697c;font-size:13px;margin:0}
+.more-card .go{color:#1c5682;font-size:13px;font-weight:bold;display:inline-block;margin-top:10px}
+footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
+.footer-inner{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;font-size:13px}
+.footer-brand{color:white;font:bold 19px Georgia,serif}
+.footer-inner p{margin:5px 0 0;color:#aebfd0;font-size:12px}
+.footer-bottom{max-width:1240px;margin:23px auto 0;padding-top:17px;border-top:1px solid rgba(255,255,255,.13);color:#9eb0c3;font-size:11px}
+.footer-bottom a{color:var(--gold)}
+@media(max-width:640px){.more-grid{grid-template-columns:1fr}.field-row{grid-template-columns:1fr}main{padding:26px 17px 45px}.scorebar{top:47px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Space Travel Time Calculator",
+      "url": "https://theglobalsocialhub.com/space-travel-time-calculator.html",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any (web browser)",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Pick a destination — the Moon, Mars or the nearest star — choose how you travel, and see how long the trip takes at each speed, from walking to light speed.",
+      "publisher": { "@type": "Organization", "name": "Global Social Hub", "url": "https://theglobalsocialhub.com/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://theglobalsocialhub.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Interactive Tools", "item": "https://theglobalsocialhub.com/space-travel-time-calculator.html" },
+        { "@type": "ListItem", "position": 3, "name": "Space Travel Time Calculator" }
+      ]
+    }
+  ]
+}
+</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+    });
+  });
+</script>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="header-inner">
+    <div class="brand-row">
+      <a href="index.html" aria-label="Global Social Hub home"><div class="logo">GSH</div></a>
+      <div>
+        <div class="brand">Global Social <span class="brand-accent">Hub</span></div>
+        <div class="tagline">SPACE &middot; SCIENCE &middot; DISCOVERIES &middot; AI &amp; TECHNOLOGY &middot; WORLD NEWS</div>
+      </div>
+    </div>
+    <div class="header-label">Curiosity &middot; Context &middot; Discovery</div>
+  </div>
+</header>
+<div class="nav-wrap">
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="index.html#articles">Latest Stories</a>
+    <a href="about.html">About Us</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms.html">Terms &amp; Disclaimer</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div>
+
+<main>
+  <div class="crumb"><a href="index.html">Home</a> &rsaquo; Interactive Tools &rsaquo; Space Travel Time Calculator</div>
+  <span class="category">Interactive Tool</span>
+  <h1>Space Travel Time Calculator: How Long Would the Trip Take?</h1>
+  <div class="meta">By Global Social Hub &middot; December 8, 2026 &middot; Free interactive tool</div>
+  <p class="lede">The Moon feels close and Mars sounds like a weekend project — until you do the math at real speeds. Choose a destination, pick how you would travel, and see how long the journey actually takes, from a determined walk to the fastest machine humans have ever built.</p>
+
+  <div class="toolbox">
+    <h2>Try It: Plan Your Trip</h2>
+    <div class="field-row">
+      <div class="field">
+        <label for="dest">Destination</label>
+        <select id="dest">
+          <option value="moon">The Moon</option>
+          <option value="venus">Venus</option>
+          <option value="mars" selected>Mars</option>
+          <option value="jupiter">Jupiter</option>
+          <option value="saturn">Saturn</option>
+          <option value="neptune">Neptune</option>
+          <option value="voyager">Voyager 1 (where it is now)</option>
+          <option value="proxima">Proxima Centauri (nearest star)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="speed">Travel speed</label>
+        <select id="speed">
+          <option value="walk">Walking — 3 mph (5 km/h)</option>
+          <option value="car">Family car — 62 mph (100 km/h)</option>
+          <option value="jet" selected>Passenger jet — 560 mph (900 km/h)</option>
+          <option value="iss">Space station orbital speed — 17,100 mph (27,600 km/h)</option>
+          <option value="parker">Parker Solar Probe at its fastest — 430,000 mph (692,000 km/h)</option>
+          <option value="light">Light speed — 186,282 miles per second</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn btn-gold" id="calcTrip" type="button">Calculate Travel Time</button>
+    <div class="result-banner" id="tripResult" style="display:none">
+      <div class="rb-label" id="tripRoute"></div>
+      <div class="rb-big" id="tripTime"></div>
+      <p id="tripNote"></p>
+    </div>
+    <p class="hint">Distances are typical averages — the planets move, so the real gap between Earth and its neighbors changes every day.</p>
+  </div>
+
+  <div class="article-body">
+  <h2>The distances are the hard part</h2>
+  <p>Space travel times surprise everyone the first time they see them, because the distances involved defeat everyday intuition. The Moon, which looks close enough to touch on a clear night, is about 238,900 miles (384,400 km) away — roughly thirty Earths lined up in a row. Apollo astronauts, riding the most powerful rocket of their era, still needed about three days to get there. Mars, the next world out, averages some 140 million miles (225 million km) from Earth, and that figure swings wildly: at its closest, Mars can be under 35 million miles away, and at its farthest, more than 200 million miles, on the other side of the Sun.</p>
+  <p>That swing is why real Mars missions do not simply point and go. Space agencies wait for launch windows, which open roughly every 26 months, when Earth and Mars line up for an efficient curved journey of about seven months. This calculator uses straight-line averages so you can compare speeds fairly — a jet flying to Mars is impossible for a dozen reasons, starting with the absence of air, but the arithmetic shows what the speed itself would mean.</p>
+  <h2>The speeds, from your feet to the limit of physics</h2>
+  <p>At the slow end, a steady walk at 3 mph would take nearly nine years just to reach the Moon — and that assumes a bridge, a spacesuit and no sleep. A passenger jet cruising at 560 mph cuts the Moon trip to about 18 days, which is why the Apollo crews, traveling far faster, did it in three. The International Space Station circles Earth at about 17,100 mph, a speed that would cross to the Moon in roughly 14 hours — although the station itself is built for orbit, not for the journey.</p>
+  <p>The fastest object humans have ever made is NASA's Parker Solar Probe, which grazed the Sun in December 2024 at about 430,000 mph (692,000 km/h) — fast enough to cross the Atlantic in under half a minute, yet still just 0.064 percent of the speed of light. Even at that pace, the probe's speed would need more than 6,500 years to reach Proxima Centauri, the nearest star. Light itself makes the trip in 4.25 years, which is why astronomers describe the star as 4.25 light-years away. Nothing with mass can match light, so those 4.25 years are a hard floor set by physics, not engineering.</p>
+  <h2>What about Voyager 1?</h2>
+  <p>One destination in the list above is not a planet but a machine. Voyager 1, launched in 1977, is the most distant human-made object, roughly 15.5 billion miles (25 billion km) from Earth as of late 2026 and still receding at about 38,000 mph. Its radio signals, traveling at light speed, now take more than 23 hours to reach us. Catching up with it, even at the Parker Solar Probe's record pace, would take over four years of flying — a neat measure of how far a head start of nearly five decades can take you.</p>
+  <h2>Frequently asked questions</h2>
+  <h3>How long does it really take to get to Mars?</h3>
+  <p>Real spacecraft take about seven months, traveling a curved path of several hundred million miles timed to meet Mars as it moves. The straight-line figure in this tool — about 28 years by jet, or 9 months at space-station speed — shows why rockets need both high speed and good timing.</p>
+  <h3>Why does the tool use average distances?</h3>
+  <p>Planets orbit at different rates, so the distance between Earth and Mars (or Venus, or Jupiter) changes constantly. Averages keep the comparisons honest and simple. For the outer planets, the averages used here are close to each planet's average distance from the Sun, a standard approximation for back-of-the-envelope trip planning.</p>
+  <h3>Could a plane actually fly to the Moon?</h3>
+  <p>No. Jets need air for their engines and wings, and there is none a few miles up, let alone in space. The jet figures are a thought experiment — a way to feel the distance at a speed everyone has experienced.</p>
+  <h3>What is the fastest anyone has ever traveled?</h3>
+  <p>The Apollo 10 crew holds the record for humans: 24,816 mph (39,897 km/h) on their return from the Moon in 1969. Machines have gone far faster — the Parker Solar Probe's 430,000 mph is the current mark.</p>
+  </div>
+<h2 style="font:bold 21px Georgia,serif;color:var(--navy);margin:36px 0 4px">Try Another Tool</h2><div class="more-grid">
+<a class="more-card" href="age-on-other-planets.html"><span class="category">Interactive Tool</span><h3>Your Age &amp; Weight on Other Planets</h3><p>Birthdays come at very different rates around the solar system. Find your age in Jupiter years and your weight on the Moon.</p><span class="go">Open the tool &rarr;</span></a>
+<a class="more-card" href="space-science-quiz.html"><span class="category">Interactive Tool</span><h3>Space &amp; Science Quiz</h3><p>Ten questions on planets, pioneers and ancient discoveries, with instant answers. How many can you get right?</p><span class="go">Open the tool &rarr;</span></a>
+</div>
+</main>
+<script>
+var DEST = {
+  moon:    {name:'The Moon', km:384400, note:'Apollo 8 reached the Moon in about 69 hours in 1968 — still the only world humans have visited.'},
+  venus:   {name:'Venus', km:108000000, note:'Venus swings between about 26 million and 160 million miles from Earth; this uses a typical mid-range figure.'},
+  mars:    {name:'Mars', km:225000000, note:'Real Mars missions take about 7 months, timed for launch windows that open every 26 months.'},
+  jupiter: {name:'Jupiter', km:778000000, note:'NASA\'s Juno spacecraft took almost 5 years to reach Jupiter, swinging past Earth for a gravity assist on the way.'},
+  saturn:  {name:'Saturn', km:1434000000, note:'Cassini took 7 years to reach Saturn — and then spent 13 more years exploring it.'},
+  neptune: {name:'Neptune', km:4495000000, note:'Voyager 2 is the only spacecraft to visit Neptune, arriving in 1989 after a 12-year journey.'},
+  voyager: {name:'Voyager 1', km:25000000000, note:'Voyager 1 left in 1977 and is still going. Its radio signals take over 23 hours to reach Earth.'},
+  proxima: {name:'Proxima Centauri', km:40170000000000, note:'The nearest star beyond the Sun. Even light needs 4.25 years — everything else is measured in millennia.'}
+};
+var SPEEDS = {
+  walk:   {name:'on foot', kmh:5},
+  car:    {name:'by car', kmh:100},
+  jet:    {name:'by passenger jet', kmh:900},
+  iss:    {name:'at space-station speed', kmh:27600},
+  parker: {name:'at the Parker Solar Probe\'s record speed', kmh:692000},
+  light:  {name:'at light speed', kmh:1079252848.8}
+};
+function friendlyTime(hours){
+  if(hours < 48) return {big: hours.toFixed(1).replace(/\.0$/,'') + ' hours', small:''};
+  var days = hours / 24;
+  if(days < 730) return {big: Math.round(days).toLocaleString('en-US') + ' days', small: 'about ' + (days/30.44).toFixed(1) + ' months, or ' + (days/365.25).toFixed(2) + ' years'};
+  var years = days / 365.25;
+  var ytxt = years >= 1000 ? Math.round(years).toLocaleString('en-US') : (years < 10 ? String(parseFloat(years.toFixed(2))) : years.toFixed(1).replace(/\.0$/,''));
+  return {big: ytxt + ' years', small: 'about ' + Math.round(days).toLocaleString('en-US') + ' days of nonstop travel'};
+}
+document.getElementById('calcTrip').addEventListener('click', function(){
+  var d = DEST[document.getElementById('dest').value];
+  var s = SPEEDS[document.getElementById('speed').value];
+  var hours = d.km / s.kmh;
+  var t = friendlyTime(hours);
+  document.getElementById('tripRoute').textContent = 'Earth to ' + d.name + ' ' + s.name;
+  document.getElementById('tripTime').textContent = t.big;
+  document.getElementById('tripNote').textContent = (t.small ? t.small.charAt(0).toUpperCase() + t.small.slice(1) + '. ' : '') + d.note;
+  document.getElementById('tripResult').style.display = 'block';
+});
+</script>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">GLOBAL SOCIAL HUB</div>
+      <p>Curiosity &middot; Context &middot; Credible Sources</p>
+    </div>
+    <div>
+      <strong>Explore the world with us.</strong>
+      <p>Space &middot; Science &middot; AI &middot; Technology &middot; World News</p>
+    </div>
+    <div>&copy; <span id="year"></span> Global Social Hub</div>
+  </div>
+  <div class="footer-bottom">
+    Informative stories and links to original sources.<br><br>
+    <a href="about.html">About Us</a> &nbsp;&middot;&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms &amp; Disclaimer</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a>
+    <br><br>
+    Follow our Facebook page: <a href="https://www.facebook.com/profile.php?id=61590741833588" target="_blank" rel="noopener noreferrer">Global Social Hub</a> &mdash; daily space, science and AI videos.
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
