@@ -2,7 +2,7 @@
 """Swap the AI & TECHNOLOGY email-card banner image on GSH articles.
 
 Replaces the old Unsplash banner URL with the self-hosted banner
-(images/email-banner-ai-technology.jpg) in every article file where
+(images/email-banner-ai-technology.webp) in every article file where
 the old URL appears. The old URL is used only for this category
 banner, so a plain URL replacement is exact and safe. Idempotent.
 """
@@ -11,7 +11,7 @@ import sys
 
 ARTICLES_DIR = "articles"
 OLD = "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=85"
-NEW = "https://theglobalsocialhub.com/images/email-banner-ai-technology.jpg"
+NEW = "https://theglobalsocialhub.com/images/email-banner-ai-technology.webp"
 
 
 def main():

@@ -57,7 +57,7 @@ CATEGORIES = {
         ],
     },
     "AI & TECHNOLOGY": {
-        "img": "https://theglobalsocialhub.com/images/email-banner-ai-technology.jpg",
+        "img": "https://theglobalsocialhub.com/images/email-banner-ai-technology.webp",
         "files": [
             "how-ai-chatbots-work.html",
             "how-gps-works.html",

@@ -193,7 +193,7 @@ def build_feed(items):
                   {"href": FEED_URL, "rel": "self", "type": "application/rss+xml"})
     ET.SubElement(ch, "lastBuildDate").text = format_datetime(datetime.now(timezone.utc))
     img = ET.SubElement(ch, "image")
-    ET.SubElement(img, "url").text = SITE + "/home-banner.jpg"
+    ET.SubElement(img, "url").text = SITE + "/home-banner.webp"
     ET.SubElement(img, "title").text = CHANNEL_TITLE
     ET.SubElement(img, "link").text = SITE + "/"
 
