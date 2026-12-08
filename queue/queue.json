@@ -128,11 +128,12 @@
     "image": "https://theglobalsocialhub.com/euclid-quasar-hook.jpg",
     "image_alt": "Webb's First Deep Field: thousands of galaxies in a patch of sky the size of a grain of sand held at arm's length",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 3 of the Dec 7 batch)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 3 of the Dec 7 batch).",
+    "published_on": "2026-12-08"
   },
   {
     "date": "2026-12-08",
@@ -144,11 +145,12 @@
     "image": "https://theglobalsocialhub.com/arbosat-hook.jpg",
     "image_alt": "The International Space Station in orbit above Earth, photographed from the space shuttle Atlantis",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 4 of the Dec 7 batch, approved via the Ok option card)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 4 of the Dec 7 batch, approved via the Ok option card).",
+    "published_on": "2026-12-08"
   },
   {
     "date": "2026-12-09",
