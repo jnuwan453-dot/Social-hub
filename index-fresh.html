@@ -1,0 +1,2693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Global Social Hub | Space, Science, AI & World News</title>
+
+<meta name="description" content="Global Social Hub explores space, science, discoveries, artificial intelligence, technology and world news through clear, informative stories and trusted sources.">
+<meta name="theme-color" content="#101d30">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Global Social Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Global Social Hub | Space, Science, AI & World News">
+<meta property="og:description" content="Explore the latest stories in space, science, AI, technology and world news.">
+<meta property="og:url" content="https://theglobalsocialhub.com/">
+<meta property="og:image" content="https://theglobalsocialhub.com/home-banner.jpg">
+<meta name="twitter:image" content="https://theglobalsocialhub.com/home-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="canonical" href="https://theglobalsocialhub.com/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<style>
+:root {
+  --navy:#101d30;
+  --navy2:#172d49;
+  --blue:#24547e;
+  --red:#d94b52;
+  --gold:#e9b85d;
+  --paper:#f4f6f9;
+  --white:#ffffff;
+  --ink:#172436;
+  --muted:#68788c;
+  --line:#e3e9f0;
+  --shadow:0 5px 22px rgba(16,29,48,.07);
+  --shadow-hover:0 12px 30px rgba(16,29,48,.13);
+  --radius:13px;
+}
+
+* { box-sizing:border-box; }
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:80px;
+}
+
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.65;
+}
+
+a { color:inherit; text-decoration:none; }
+button,input,select { font:inherit; }
+img { max-width:100%; }
+
+.topline {
+  height:4px;
+  background:linear-gradient(90deg,var(--red),var(--gold),#3679a7);
+}
+
+/* HEADER */
+
+header {
+  background:var(--navy);
+  color:white;
+}
+
+.header-inner {
+  max-width:1240px;
+  margin:auto;
+  padding:27px 24px 23px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.brand-row {
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo {
+  width:55px;
+  height:55px;
+  flex:0 0 55px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  background:var(--red);
+  color:white;
+  font:bold 19px Georgia,serif;
+  box-shadow:0 5px 16px #0003;
+}
+
+.brand {
+  font:bold clamp(27px,4vw,39px)/1.1 Georgia,serif;
+  letter-spacing:-.5px;
+}
+
+.brand-accent { color:var(--gold); }
+
+.tagline {
+  margin-top:7px;
+  color:#bdcbd9;
+  font-size:11px;
+  letter-spacing:1.2px;
+}
+
+.header-label {
+  color:#d7e2ed;
+  font-size:12px;
+  letter-spacing:1px;
+  text-align:right;
+  text-transform:uppercase;
+}
+
+/* NAVIGATION */
+
+.nav-wrap {
+  background:var(--navy2);
+  border-top:1px solid #ffffff16;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 3px 12px #101d3020;
+}
+
+nav {
+  max-width:1240px;
+  margin:auto;
+  padding:0 18px;
+  display:flex;
+  align-items:center;
+  gap:4px;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+
+nav::-webkit-scrollbar { display:none; }
+
+nav a {
+  display:inline-block;
+  white-space:nowrap;
+  padding:15px 13px;
+  color:#e6edf5;
+  font-size:13px;
+  font-weight:600;
+  border-bottom:3px solid transparent;
+  transition:.2s;
+}
+
+nav a:hover,
+nav a.active {
+  color:white;
+  border-bottom-color:var(--gold);
+  background:#ffffff0b;
+}
+
+/* MAIN */
+
+main {
+  max-width:1240px;
+  margin:auto;
+  padding:30px 24px 55px;
+}
+
+/* HERO */
+
+.hero {
+  min-height:370px;
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  overflow:hidden;
+  border-radius:18px;
+  margin-bottom:35px;
+  background:var(--navy);
+  box-shadow:var(--shadow);
+}
+
+.hero-copy {
+  padding:clamp(28px,5vw,58px);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  position:relative;
+  z-index:2;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.hero h1 {
+  color:white;
+  font:bold clamp(34px,5vw,53px)/1.1 Georgia,serif;
+  margin:15px 0;
+  max-width:620px;
+}
+
+.hero p {
+  color:#d0dce8;
+  font-size:15px;
+  max-width:550px;
+  margin:0;
+}
+
+.hero-btn {
+  display:inline-flex;
+  align-items:center;
+  align-self:flex-start;
+  background:var(--gold);
+  color:var(--navy);
+  padding:12px 19px;
+  margin-top:24px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:bold;
+  transition:.2s;
+}
+
+.hero-btn:hover {
+  background:white;
+  transform:translateY(-2px);
+}
+
+.hero-art {
+  min-height:370px;
+  position:relative;
+  background:
+    linear-gradient(90deg,#101d3040,transparent),
+    url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=90")
+    center/cover no-repeat;
+}
+
+.hero-art:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,#101d3040,transparent 70%);
+}
+
+/* EDITORIAL INTRO */
+
+.editorial-strip {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:15px 19px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:10px;
+  margin-bottom:32px;
+  box-shadow:var(--shadow);
+}
+
+.editorial-strip strong {
+  color:var(--navy);
+  font-size:13px;
+}
+
+.editorial-strip span {
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:15px;
+  margin:32px 0 19px;
+  padding-bottom:13px;
+  border-bottom:2px solid var(--line);
+}
+
+.section-heading h2 {
+  font:bold 29px Georgia,serif;
+  margin:0;
+  color:var(--navy);
+}
+
+.section-heading p {
+  margin:4px 0 0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+#story-count {
+  white-space:nowrap;
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* SEARCH AND FILTER */
+
+.toolbar {
+  display:flex;
+  flex-wrap:wrap;
+  gap:11px;
+  margin:20px 0 23px;
+}
+
+.toolbar input,
+.toolbar select {
+  background:white;
+  color:var(--ink);
+  border:1px solid #d5dee8;
+  border-radius:8px;
+  padding:13px 15px;
+  font-size:15px;
+  font-weight:500;
+  color:#172436;
+}
+
+.toolbar input::placeholder {
+  color:#52657b;
+  opacity:1;
+}
+
+.toolbar input {
+  flex:1;
+  min-width:220px;
+}
+
+.toolbar select { min-width:190px; }
+
+.toolbar input:focus,
+.toolbar select:focus {
+  outline:3px solid #24547e20;
+  border-color:var(--blue);
+}
+
+/* STORY GRID */
+
+.story-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:21px;
+}
+
+.story-card {
+  min-width:0;
+  overflow:hidden;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  display:flex;
+  flex-direction:column;
+  box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+
+.story-card:hover {
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-hover);
+}
+
+.story-image {
+  aspect-ratio:2/1;
+  overflow:hidden;
+  background:#dce6f0;
+  position:relative;
+}
+
+.story-image img {
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  transition:transform .4s;
+}
+
+.story-card:hover .story-image img {
+  transform:scale(1.045);
+}
+
+.image-fallback {
+  height:100%;
+  width:100%;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(135deg,var(--navy2),var(--blue));
+  color:white;
+  font-size:40px;
+}
+
+.story-content {
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+
+.category {
+  display:inline-block;
+  align-self:flex-start;
+  color:#a52d35;
+  background:#fff0ef;
+  padding:5px 9px;
+  border-radius:4px;
+  font-size:10px;
+  font-weight:bold;
+  letter-spacing:.7px;
+  text-transform:uppercase;
+}
+
+.story-card h3 {
+  color:var(--navy);
+  font:bold 21px/1.28 Georgia,serif;
+  margin:13px 0 9px;
+}
+
+.story-card p {
+  color:#59697c;
+  font-size:13.5px;
+  line-height:1.65;
+  margin:0 0 15px;
+}
+
+.story-meta {
+  margin-top:auto;
+  padding-top:13px;
+  border-top:1px solid #edf0f4;
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.5;
+}
+
+.updated-time {
+  display:block;
+  color:#718096;
+  font-size:11px;
+  font-weight:600;
+  margin-top:5px;
+}
+
+.read-link {
+  display:inline-block;
+  align-self:flex-start;
+  margin-top:14px;
+  color:#1c5682;
+  font-size:13px;
+  font-weight:bold;
+}
+
+.read-link:hover { color:var(--red); }
+
+/* NO RESULTS */
+
+.no-results {
+  display:none;
+  grid-column:1/-1;
+  background:white;
+  padding:30px;
+  text-align:center;
+  border:1px dashed #cbd5e1;
+  border-radius:10px;
+  color:var(--muted);
+}
+
+/* EDITORIAL NOTE */
+
+.notice {
+  color:var(--muted);
+  font-size:12px;
+  margin-top:20px;
+  padding:13px 16px;
+  background:#edf2f7;
+  border-left:3px solid var(--blue);
+  border-radius:4px;
+}
+
+/* ABOUT */
+
+.about {
+  margin-top:43px;
+  padding:30px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:13px;
+  box-shadow:var(--shadow);
+}
+
+.about h2 {
+  margin:0 0 13px;
+  font:bold 27px Georgia,serif;
+  color:var(--navy);
+}
+
+.about p {
+  color:#58677a;
+  font-size:14px;
+  max-width:900px;
+}
+
+/* FOOTER */
+
+footer {
+  background:var(--navy);
+  color:#d9e4f0;
+  padding:34px 24px;
+}
+
+.footer-inner {
+  max-width:1240px;
+  margin:auto;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:18px;
+  font-size:13px;
+}
+
+.footer-brand {
+  color:white;
+  font:bold 19px Georgia,serif;
+}
+
+.footer-inner p {
+  margin:5px 0 0;
+  color:#aebfd0;
+  font-size:12px;
+}
+
+.footer-bottom {
+  max-width:1240px;
+  margin:23px auto 0;
+  padding-top:17px;
+  border-top:1px solid #ffffff20;
+  color:#9eb0c3;
+  font-size:11px;
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline:3px solid var(--gold);
+  outline-offset:3px;
+}
+
+@media(prefers-reduced-motion:reduce) {
+  ,::before,*::after {
+    scroll-behavior:auto!important;
+    transition:none!important;
+  }
+}
+
+/* TABLET */
+
+@media(max-width:900px) {
+  .hero {
+    grid-template-columns:1fr  .8fr;
+  }
+
+  .hero-art { min-height:340px; }
+
+  .story-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .header-label { display:flex; align-items:center; font-size:0; }
+  .header-label .fb-follow { font-size:0; padding:0; width:40px; height:40px; flex:0 0 auto; border-radius:50%; justify-content:center; }
+  .header-label .fb-follow svg { width:19px; height:19px; }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+  .header-inner {
+    padding:20px 15px;
+  }
+
+  .logo {
+    width:46px;
+    height:46px;
+    flex-basis:46px;
+    font-size:22px;
+  }
+
+  .tagline {
+    font-size:9px;
+    letter-spacing:.7px;
+  }
+
+  nav { padding:0 8px; }
+
+  nav a {
+    padding:13px 10px;
+    font-size:12px;
+  }
+
+  main {
+    padding:19px 14px 38px;
+  }
+
+  .hero {
+    grid-template-columns:1fr;
+    border-radius:13px;
+  }
+
+  .hero-copy {
+    padding:29px 23px;
+  }
+
+  .hero h1 { font-size:36px; }
+
+  .hero p { font-size:14px; }
+
+  .hero-art {
+    min-height:190px;
+    background-position:center 45%;
+  }
+
+  .editorial-strip {
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .section-heading {
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .section-heading h2 { font-size:26px; }
+
+  .toolbar {
+    flex-direction:column;
+  }
+
+  .toolbar input,
+  .toolbar select {
+    width:100%;
+    min-width:0;
+  }
+
+  .story-grid {
+    grid-template-columns:1fr;
+    gap:17px;
+  }
+
+  .story-image {
+    aspect-ratio:2/1;
+  }
+
+  .story-content { padding:18px; }
+
+  .about { padding:22px; }
+
+  footer { padding:28px 17px; }
+  }
+
+/* ===== PROFESSIONAL UPGRADE 2026-11-26 ===== */
+
+/* Latest headlines ticker */
+.ticker { background:var(--navy); border-top:1px solid rgba(255,255,255,.08); }
+.ticker[hidden] { display:none; }
+.ticker-inner { max-width:1240px; margin:auto; padding:9px 24px; display:flex; align-items:center; gap:13px; }
+.ticker-label { flex:0 0 auto; background:var(--red); color:#fff; font-size:10px; font-weight:bold; letter-spacing:1.4px; padding:4px 9px; border-radius:4px; text-transform:uppercase; display:inline-flex; align-items:center; }
+.ticker-label i { width:7px; height:7px; border-radius:50%; background:#fff; margin-right:6px; animation:tblink 1.6s infinite; }
+@keyframes tblink { 0%,100% { opacity:1; } 50% { opacity:.25; } }
+.ticker-text { color:#e7eef6; font-size:13.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; transition:opacity .35s; }
+.ticker-text:hover { color:var(--gold); }
+.ticker-text.fade { opacity:0; }
+
+/* Hero date line + stat chips */
+.hero-meta { margin-top:20px; color:#9fb4c9; font-size:12.5px; letter-spacing:.4px; }
+.hero-meta strong { color:var(--gold); }
+.hero-stats { display:flex; flex-wrap:wrap; gap:9px; margin-top:18px; }
+.stat-chip { border:1px solid rgba(255,255,255,.18); background:rgba(255,255,255,.05); color:#e7eef6; font-size:11.5px; font-weight:600; letter-spacing:.5px; padding:7px 12px; border-radius:999px; }
+
+/* Sources strip */
+.sources-strip { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; padding:13px 19px; margin:-14px 0 6px; background:var(--navy); border-radius:10px; color:#bdcbd9; font-size:12.5px; box-shadow:var(--shadow); }
+.sources-strip .src-label { color:var(--gold); font-weight:bold; letter-spacing:1px; font-size:11px; text-transform:uppercase; }
+.sources-strip strong { color:#fff; font-weight:600; }
+
+/* Section heading gold accent */
+.section-heading h2::after { content:""; display:block; width:54px; height:3px; background:var(--gold); border-radius:2px; margin-top:8px; }
+
+/* Category chip colours */
+.story-card[data-category="Space"] .category { color:#1c5682; background:#e8f1f9; }
+.story-card[data-category="Science"] .category { color:#0d6e5f; background:#e6f5f1; }
+.story-card[data-category="Discoveries"] .category { color:#7a4fa3; background:#f2eafa; }
+.story-card[data-category="AI & Technology"] .category { color:#a52d35; background:#fff0ef; }
+.story-card[data-category="World News"] .category { color:#8a6d1d; background:#fdf6e0; }
+
+/* Card summary clamp */
+.story-card p { display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+
+/* Featured first live story */
+@media (min-width:761px) {
+  .story-grid > .live-news-card:first-child { grid-column:span 2; }
+  .story-grid > .live-news-card:first-child .story-image { height:300px; min-height:300px; }
+  .story-grid > .live-news-card:first-child h3 { font-size:26px; }
+}
+
+/* Back to top */
+#to-top { position:fixed; right:22px; bottom:22px; width:46px; height:46px; border:none; border-radius:50%; background:var(--navy); color:var(--gold); font-size:19px; line-height:1; cursor:pointer; box-shadow:0 8px 22px rgba(16,29,48,.28); opacity:0; pointer-events:none; transform:translateY(8px); transition:.25s; z-index:60; }
+#to-top.show { opacity:1; pointer-events:auto; transform:none; }
+#to-top:hover { background:var(--navy2); }
+
+/* Accessibility */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid rgba(233,184,93,.55); outline-offset:2px; }
+.footer-bottom a:hover { text-decoration:underline; }
+
+@media (max-width:760px) {
+  .ticker-inner { padding:9px 16px; }
+  .sources-strip { margin-top:-8px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .ticker-label i { animation:none; }
+  html { scroll-behavior:auto; }
+}
+
+/* Facebook follow (2026-11-26) */
+@media (min-width:901px) {
+  .header-label { display:flex; flex-direction:column; align-items:flex-end; gap:11px; }
+}
+.fb-follow { display:inline-flex; align-items:center; gap:7px; background:#1877f2; color:#fff; font-size:12px; font-weight:bold; letter-spacing:.3px; text-transform:none; padding:8px 14px; border-radius:999px; transition:.2s; box-shadow:0 4px 14px rgba(24,119,242,.35); }
+.fb-follow:hover { background:#1464cc; transform:translateY(-1px); }
+.fb-follow svg { flex:0 0 auto; }
+.nav-fb { color:#8ec2ff !important; }
+#facebook-feed { scroll-margin-top:64px; }
+
+/* Featured Articles (Phase 2) */
+.feature-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:21px; }
+.feature-card { min-width:0; overflow:hidden; background:white; border:1px solid var(--line); border-radius:var(--radius); display:flex; flex-direction:column; box-shadow:var(--shadow); transition:transform .22s,box-shadow .22s; }
+.feature-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-hover); }
+.feature-card .story-image { height:190px; min-height:190px; }
+.feature-card .category { display:inline-block; align-self:flex-start; padding:5px 9px; border-radius:4px; font-size:10px; font-weight:bold; letter-spacing:.7px; text-transform:uppercase; }
+.feature-card[data-category="Space"] .category { color:#1c5682; background:#e8f1f9; }
+.feature-card[data-category="Science"] .category { color:#0d6e5f; background:#e6f5f1; }
+.feature-card[data-category="Discoveries"] .category { color:#7a4fa3; background:#f2eafa; }
+.feature-card[data-category="AI & Technology"] .category { color:#a52d35; background:#fff0ef; }
+.feature-card[data-category="World News"] .category { color:#8a6d1d; background:#fdf6e0; }
+.feature-card h3 { color:var(--navy); font:bold 20px/1.28 Georgia,serif; margin:13px 0 9px; }
+.feature-card p { color:#59697c; font-size:13.5px; line-height:1.65; margin:0 0 15px; }
+@media (max-width:900px) { .feature-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:600px) { .feature-grid { grid-template-columns:1fr; } }
+
+/* Facebook Page feed (FBFEED) — cards are generated by fb_feed.py
+   between the FBFEED:START / FBFEED:END markers in the section below.
+   Class names are deliberately NOT story-card / feature-card so the
+   homepage search/filter JS and the news automation never touch them. */
+.fb-feed-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:21px; }
+.fb-card { min-width:0; overflow:hidden; background:white; border:1px solid var(--line); border-radius:var(--radius); display:flex; flex-direction:column; box-shadow:var(--shadow); transition:transform .22s,box-shadow .22s; }
+.fb-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-hover); }
+.fb-thumb { aspect-ratio:16/9; overflow:hidden; background:#dce6f0; position:relative; }
+.fb-thumb img { width:100%; height:100%; display:block; object-fit:cover; transition:transform .4s; }
+.fb-card:hover .fb-thumb img { transform:scale(1.045); }
+.fb-badge { display:inline-block; padding:5px 9px; border-radius:4px; font-size:10px; font-weight:bold; letter-spacing:.7px; text-transform:uppercase; color:#fff; background:var(--blue); }
+.fb-thumb .fb-badge { position:absolute; top:10px; left:10px; box-shadow:0 3px 10px rgba(16,29,48,.35); }
+.fb-badge-post { background:var(--blue); }
+.fb-badge-reel { background:#1877f2; }
+.fb-badge-video { background:var(--navy); }
+.fb-body { padding:16px 18px 18px; display:flex; flex-direction:column; flex:1; }
+.fb-caption { color:#59697c; font-size:13.5px; line-height:1.6; margin:0 0 13px; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+.fb-caption-lg { font:17px/1.55 Georgia,serif; color:var(--navy); }
+.fb-meta { margin-top:auto; padding-top:11px; border-top:1px solid #edf0f4; color:var(--muted); font-size:11px; }
+.fb-card-text .fb-body { padding-top:18px; }
+.fb-card-text .fb-badge { align-self:flex-start; margin-bottom:12px; }
+.fb-feed-note { color:var(--muted); font-size:12px; margin-top:16px; }
+@media (max-width:900px) { .fb-feed-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:600px) { .fb-feed-grid { grid-template-columns:1fr; } }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P5NH506GM0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P5NH506GM0');
+</script>
+<meta property="og:site_name" content="Global Social Hub">
+<meta name="twitter:title" content="Global Social Hub | Space, Science, AI &amp; World News">
+<meta name="twitter:description" content="Explore the latest stories in space, science, AI, technology and world news.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Global Social Hub",
+  "url": "https://theglobalsocialhub.com/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Global Social Hub",
+    "url": "https://theglobalsocialhub.com/"
+  }
+}
+</script>
+<style>
+/* ===== Mobile premium pass — 2026-11-30 ===== */
+@media (max-width:700px){
+  .tagline{font-size:10px}
+  footer a{display:inline-block;padding:6px 2px}
+  footer a[href*="facebook.com"]{background:#1877f2;color:#fff!important;font-weight:700;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(24,119,242,.35)}
+  .read-link{padding-top:9px;padding-bottom:9px}
+  .story-image{aspect-ratio:2/1;height:auto}
+  .feature-card .story-image{height:170px;min-height:170px}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+</style>
+
+<style>
+/* ===== Redesign 2026-12-01: curated homepage, category rows, resources strip ===== */
+.feature-card .story-image{aspect-ratio:2/1;height:auto;min-height:0}
+.hero-stories{display:grid;grid-template-columns:2fr 1fr;gap:21px;margin-top:26px}
+.hero-main{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:340px;display:flex;align-items:flex-end;text-decoration:none}
+.hero-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-main .hero-overlay{position:relative;background:linear-gradient(transparent,rgba(10,18,32,.88) 55%);padding:64px 26px 22px;width:100%}
+.hero-tag{display:inline-block;background:var(--red);color:#fff;font-size:10.5px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;padding:5px 10px;border-radius:4px;margin-bottom:10px}
+.hero-main h2{color:#fff;font:bold 30px/1.22 Georgia,serif;margin:0 0 8px}
+.hero-main p{color:#cfdce9;font-size:14.5px;line-height:1.55;margin:0 0 10px;max-width:60ch}
+.hero-meta-line{color:#9fb4c9;font-size:12.5px}
+.hero-side{display:flex;flex-direction:column;gap:21px}
+.hero-mini{flex:1;background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;text-decoration:none}
+.hero-mini .story-image{aspect-ratio:2/1;overflow:hidden}
+.hero-mini img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-mini .mini-body{padding:13px 16px 15px}
+.hero-mini h3{color:var(--navy);font:bold 16.5px/1.3 Georgia,serif;margin:6px 0 6px}
+.hero-mini .story-meta{font-size:12px}
+.nl-band{background:linear-gradient(120deg,var(--navy),var(--navy2));border-radius:var(--radius);padding:26px 28px;margin:34px 0 6px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;box-shadow:var(--shadow)}
+.nl-band h2{color:#fff;font:bold 21px Georgia,serif;margin:0 0 5px}
+.nl-band p{color:#b9c9da;font-size:13.5px;margin:0;max-width:52ch}
+.nl-form{display:flex;gap:9px;flex-wrap:wrap}
+.nl-form input{padding:12px 15px;border-radius:999px;border:1px solid #35507a;background:#0c1626;color:#fff;min-width:240px;font-size:14px}
+.nl-form button{padding:12px 22px;border-radius:999px;border:none;background:var(--gold);color:#231a05;font-weight:bold;font-size:14px;cursor:pointer}
+.cat-row-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.view-all{font-size:13px;font-weight:bold;color:var(--blue);text-decoration:none;white-space:nowrap}
+.view-all:hover{text-decoration:underline}
+.res-strip{display:flex;flex-wrap:wrap;gap:9px}
+.res-chip{display:inline-flex;align-items:center;gap:8px;background:white;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:13px;color:var(--ink);text-decoration:none;box-shadow:var(--shadow)}
+.res-chip:hover{border-color:var(--blue)}
+.res-chip .res-tag{font-size:10px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:#8a6d1d;background:#fdf6e0;padding:3px 7px;border-radius:4px}
+.headlines-note{color:var(--muted);font-size:13px;margin-top:-6px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.home-banner{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin:26px 0 4px}
+.home-banner img{width:100%;height:auto;display:block}
+.hb-labels{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:linear-gradient(transparent,rgba(10,18,32,.82) 45%)}
+.hb-labels a{color:#fff;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;text-align:center;padding:26px 4px 11px}
+.hb-labels a:hover{color:var(--gold)}
+@media (max-width:600px){.hb-labels a{font-size:9.5px;padding:18px 2px 8px}}
+.crumb a{color:var(--blue);text-decoration:none}
+.page-hero{padding:38px 0 6px}
+.page-hero h1{font:bold 36px/1.15 Georgia,serif;color:var(--navy);margin:0 0 10px}
+.page-hero p{color:#43536a;font-size:16px;line-height:1.65;max-width:72ch;margin:0}
+.pillar-tag{display:inline-block;background:var(--gold);color:#231a05;font-size:10.5px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;padding:5px 10px;border-radius:4px;margin-bottom:10px}
+.prose{max-width:76ch;color:#2c3a4a;font-size:15.5px;line-height:1.75}
+.prose h2{color:var(--navy);font:bold 23px Georgia,serif;margin:28px 0 8px}
+.prose a{color:var(--blue)}
+@media (max-width:900px){.hero-stories{grid-template-columns:1fr}.hero-main{min-height:280px}.hero-main h2{font-size:24px}}
+</style>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+    });
+  });
+</script>
+</head>
+
+<body>
+
+<div class="topline"></div>
+
+<header id="home">
+
+  <div class="header-inner">
+
+    <div class="brand-row">
+
+      <div class="logo">GSH</div>
+
+      <div>
+        <div class="brand">
+          Global Social <span class="brand-accent">Hub</span>
+        </div>
+
+        <div class="tagline">
+          SPACE · SCIENCE · DISCOVERIES · AI & TECHNOLOGY · WORLD NEWS
+        </div>
+      </div>
+
+    </div>
+
+    <div class="header-label">
+      Curiosity · Context · Discovery
+      <a class="fb-follow" href="https://www.facebook.com/profile.php?id=61590741833588" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook (Global Social Hub)"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>Follow on Facebook</a>
+    </div>
+
+  </div>
+
+</header>
+
+<div class="nav-wrap">
+
+  <nav aria-label="Main navigation">
+    <a class="active" href="./">Home</a>
+    <a href="space.html">Space</a>
+    <a href="science.html">Science</a>
+    <a href="discoveries.html">Discoveries</a>
+    <a href="ai-technology.html">AI &amp; Technology</a>
+    <a href="world-news.html">World News</a>
+    <a href="#facebook-feed" class="nav-fb"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>Facebook</a>
+    <a href="#about">About</a>
+  </nav>
+
+</div>
+
+<div class="ticker" id="ticker" hidden>
+  <div class="ticker-inner">
+    <span class="ticker-label"><i></i>Latest</span>
+    <a class="ticker-text" id="ticker-text" href="#" target="_blank" rel="noopener noreferrer">Loading the latest headlines...</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="hero">
+
+    <div class="hero-copy">
+
+      <div class="eyebrow">Explore · Understand · Discover</div>
+
+      <h1>Big Ideas. New Discoveries. A World of Knowledge.</h1>
+
+      <p>
+        Explore the latest developments in space, science,
+        artificial intelligence and technology, alongside
+        important stories shaping our world.
+      </p>
+
+      <div class="hero-meta"><strong id="today-date"></strong> &middot; Stories updated every 6 hours</div>
+
+      <a class="hero-btn" href="#articles">
+        Explore Latest Stories →
+      </a>
+
+      <div class="hero-stats">
+        <span class="stat-chip">Trusted Sources</span>
+        <span class="stat-chip">Updated Every 6 Hours</span>
+        <span class="stat-chip">Space &middot; Science &middot; AI &middot; World News</span>
+      </div>
+
+    </div>
+
+    <div class="hero-art" role="img" aria-label="Deep space and distant galaxies"></div>
+
+  
+    <div class="hero-stories">
+      <a class="hero-main" href="articles/europa-clipper-jupiter-mission.html">
+        <img src="https://images-assets.nasa.gov/image/PIA19048/PIA19048~orig.jpg" alt="Europa Clipper: The Long Voyage to an Ocean Moon">
+        <span class="hero-overlay">
+          <span class="hero-tag">Top Story · Space</span>
+          <h2>Europa Clipper: The Long Voyage to an Ocean Moon</h2>
+          <p>NASA&#x27;s Europa Clipper is on a 1.8-billion-mile journey to Jupiter&#x27;s moon Europa, where a global ocean hides beneath the ice. In December 2026 it swings past Earth one…</p>
+          <span class="hero-meta-line">Global Social Hub · November 26, 2026 · 4 min read</span>
+        </span>
+      </a>
+      <div class="hero-side">
+        <a class="hero-mini" href="articles/bepicolombo-mercury-orbit.html">
+          <span class="story-image"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg/1280px-Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg" alt="Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury" loading="lazy"></span>
+          <span class="mini-body"><span class="category">Space</span><h3>Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury</h3><span class="story-meta">November 29, 2026 · 5 min read</span></span>
+        </a>
+        <a class="hero-mini" href="articles/dinosaur-blood-heme-fossil.html">
+          <span class="story-image"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/FMNH_SUE_Trex.jpg/1280px-FMNH_SUE_Trex.jpg" alt="Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone" loading="lazy"></span>
+          <span class="mini-body"><span class="category">Discoveries</span><h3>Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone</h3><span class="story-meta">November 29, 2026 · 5 min read</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="editorial-strip">
+    <strong>GLOBAL SOCIAL HUB — YOUR WINDOW TO A CHANGING WORLD</strong>
+    <span>Science · Technology · Discovery · World</span>
+  </div>
+
+  <div class="sources-strip">
+    <span class="src-label">Our Sources</span>
+    <span>Stories from <strong>NASA</strong> &middot; <strong>ESA</strong> &middot; <strong>ScienceDaily</strong> &middot; <strong>TechCrunch</strong> &middot; <strong>Phys.org</strong> &mdash; every story links to the original publisher.</span>
+  </div>
+
+
+  <div class="home-banner">
+    <img src="home-banner.jpg" alt="Inside Global Social Hub: Europa, a quantum computer, Göbekli Tepe, a rocket launch and Earth at night">
+    <div class="hb-labels">
+      <a href="space.html">Space</a>
+      <a href="science.html">Science</a>
+      <a href="discoveries.html">Discoveries</a>
+      <a href="ai-technology.html">AI &amp; Tech</a>
+      <a href="world-news.html">World News</a>
+    </div>
+  </div>
+  <section id="latest">
+    <div class="section-heading">
+      <div>
+        <h2>Latest Articles</h2>
+        <p>Our newest original explainers — researched from the original sources.</p>
+      </div>
+    </div>
+    <div class="nl-band">
+      <div>
+        <h2>New stories, in your inbox</h2>
+        <p>Join the list and we will email you when new explainers are published. No spam, ever — just the stories.</p>
+      </div>
+      <style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1795166");</style>
+    <style type="text/css">
+    /* LOADER */
+    .ml-form-embedSubmitLoad {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+    }
+
+    .g-recaptcha {
+    transform: scale(1);
+    -webkit-transform: scale(1);
+    transform-origin: 0 0;
+    -webkit-transform-origin: 0 0;
+    height: ;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      border: 0;
+    }
+
+    .ml-form-embedSubmitLoad:after {
+      content: " ";
+      display: block;
+      width: 11px;
+      height: 11px;
+      margin: 1px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+    border-color: #ffffff #ffffff #ffffff transparent;
+    animation: ml-form-embedSubmitLoad 1.2s linear infinite;
+    }
+    @keyframes ml-form-embedSubmitLoad {
+      0% {
+      transform: rotate(0deg);
+      }
+      100% {
+      transform: rotate(360deg);
+      }
+    }
+      #mlb2-49333038.ml-form-embedContainer {
+        box-sizing: border-box;
+        display: table;
+        margin: 0 auto;
+        position: static;
+        width: 100% !important;
+      }
+      #mlb2-49333038.ml-form-embedContainer h4,
+      #mlb2-49333038.ml-form-embedContainer p,
+      #mlb2-49333038.ml-form-embedContainer span,
+      #mlb2-49333038.ml-form-embedContainer button {
+        text-transform: none !important;
+        letter-spacing: normal !important;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper {
+        background-color: #f6f6f6;
+
+        border-width: 0px;
+        border-color: transparent;
+        border-radius: 4px;
+        border-style: solid;
+        box-sizing: border-box;
+        display: inline-block !important;
+        margin: 0;
+        padding: 0;
+        position: relative;
+              }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper.embedPopup,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper.embedDefault { width: 400px; }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper.embedForm { max-width: 400px; width: 100%; }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-align-left { text-align: left; }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-align-center { text-align: center; }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-align-default { display: table-cell !important; vertical-align: middle !important; text-align: center !important; }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-align-right { text-align: right; }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedHeader img {
+        border-top-left-radius: 4px;
+        border-top-right-radius: 4px;
+        height: auto;
+        margin: 0 auto !important;
+        max-width: 100%;
+        width: undefinedpx;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody {
+        padding: 20px 20px 0 20px;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody.ml-form-embedBodyHorizontal {
+        padding-bottom: 0;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent {
+        text-align: left;
+        margin: 0 0 20px 0;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent h4,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4 {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 30px;
+        font-weight: 400;
+        margin: 0 0 10px 0;
+        text-align: left;
+        word-break: break-word;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        margin: 0 0 10px 0;
+        text-align: left;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ul,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ul,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol {
+        list-style-type: lower-alpha;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol ol,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol ol {
+        list-style-type: lower-roman;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p a,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p a {
+        color: #000000;
+        text-decoration: underline;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group {
+        text-align: left!important;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group label {
+        margin-bottom: 5px;
+        color: #333333;
+        font-size: 14px;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-weight: bold; font-style: normal; text-decoration: none;;
+        display: inline-block;
+        line-height: 20px;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p:last-child,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p:last-child {
+        margin: 0;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody form {
+        margin: 0;
+        width: 100%;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow {
+        margin: 0 0 20px 0;
+        width: 100%;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow {
+        float: left;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent.horozintalForm {
+        margin: 0;
+        padding: 0 0 20px 0;
+        width: 100%;
+        height: auto;
+        float: left;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow {
+        margin: 0 0 10px 0;
+        width: 100%;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-last-item {
+        margin: 0;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-formfieldHorizintal {
+        margin: 0;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        height: auto;
+        line-height: 21px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 10px 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-webkit-input-placeholder,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow input::-webkit-input-placeholder { color: #333333; }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-moz-placeholder,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow input::-moz-placeholder { color: #333333; }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-ms-input-placeholder,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow input:-ms-input-placeholder { color: #333333; }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-moz-placeholder,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow input:-moz-placeholder { color: #333333; }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow textarea, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow textarea {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        height: auto;
+        line-height: 21px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+          border-color: #cccccc!important;
+          background-color: #ffffff!important;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input.custom-control-input[type="checkbox"]{
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+        border-radius: 4px!important;
+      }
+
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::after {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23fff' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3e%3c/svg%3e");
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow .custom-radio .custom-control-input:checked~.custom-control-label::after {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e");
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow .custom-radio .custom-control-input:checked~.custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::before  {
+          border-color: #000000!important;
+          background-color: #000000!important;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow .custom-radio .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-horizontalRow .custom-radio .custom-control-label::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::after {
+           top: 2px;
+           box-sizing: border-box;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+           top: 0px!important;
+           box-sizing: border-box!important;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+        top: 0px!important;
+           box-sizing: border-box!important;
+      }
+
+       #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after {
+            top: 0px!important;
+            box-sizing: border-box!important;
+            position: absolute;
+            left: -1.5rem;
+            display: block;
+            width: 1rem;
+            height: 1rem;
+            content: "";
+       }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before {
+        top: 0px!important;
+        box-sizing: border-box!important;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::before {
+          position: absolute;
+          top: 4px;
+          left: -1.5rem;
+          display: block;
+          width: 16px;
+          height: 16px;
+          pointer-events: none;
+          content: "";
+          background-color: #ffffff;
+          border: #adb5bd solid 1px;
+          border-radius: 50%;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::after {
+          position: absolute;
+          top: 2px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+          position: absolute;
+          top: 4px;
+          left: -1.5rem;
+          display: block;
+          width: 16px;
+          height: 16px;
+          pointer-events: none;
+          content: "";
+          background-color: #ffffff;
+          border: #adb5bd solid 1px;
+          border-radius: 50%;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after {
+          position: absolute;
+          top: 0px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+          position: absolute;
+          top: 0px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-radio .custom-control-label::after {
+          background: no-repeat 50%/50% 50%;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-checkbox .custom-control-label::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+          background: no-repeat 50%/50% 50%;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-control, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-control {
+        position: relative;
+        display: block;
+        min-height: 1.5rem;
+        padding-left: 1.5rem;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input {
+          position: absolute;
+          z-index: -1;
+          opacity: 0;
+          box-sizing: border-box;
+          padding: 0;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label {
+          color: #000000;
+          font-size: 12px!important;
+          font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+          line-height: 22px;
+          margin-bottom: 0;
+          position: relative;
+          vertical-align: top;
+          font-style: normal;
+          font-weight: 700;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-select, #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-select {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        line-height: 20px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 28px 10px 12px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+        height: auto;
+        display: inline-block;
+        vertical-align: middle;
+        background: url('https://assets.mlcdn.com/ml/images/default/dropdown.svg') no-repeat right .75rem center/8px 10px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+      }
+
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow {
+        height: auto;
+        width: 100%;
+        float: left;
+      }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal { width: 70%; float: left; }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal { width: 30%; float: left; }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal.labelsOn { padding-top: 25px;  }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .horizontal-fields { box-sizing: border-box; float: left; padding-right: 10px;  }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input {
+        background-color: #ffffff;
+        color: #333333;
+        border-color: #cccccc;
+        border-radius: 4px;
+        border-style: solid;
+        border-width: 1px;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 10px;
+        width: 100%;
+        box-sizing: border-box;
+        overflow-y: initial;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button {
+        background-color: #000000 !important;
+        border-color: #000000;
+        border-style: solid;
+        border-width: 1px;
+        border-radius: 4px;
+        box-shadow: none;
+        color: #ffffff !important;
+        cursor: pointer;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        font-weight: 700;
+        line-height: 20px;
+        margin: 0 !important;
+        padding: 10px !important;
+        width: 100%;
+        height: auto;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button:hover {
+        background-color: #333333 !important;
+        border-color: #333333 !important;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type="checkbox"] {
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description {
+        color: #000000;
+        display: block;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        text-align: left;
+        margin-bottom: 0;
+        position: relative;
+        vertical-align: top;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label {
+        font-weight: normal;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        display: block;
+        min-height: 24px;
+        padding-left: 24px;
+
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label a {
+        color: #000000;
+        text-decoration: underline;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p {
+        color: #000000 !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+        font-size: 12px !important;
+        font-weight: normal !important;
+        line-height: 18px !important;
+        padding: 0 !important;
+        margin: 0 5px 0 0 !important;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p:last-child {
+        margin: 0;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit {
+        margin: 0 0 20px 0;
+        float: left;
+        width: 100%;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button {
+        background-color: #000000 !important;
+        border: none !important;
+        border-radius: 4px !important;
+        box-shadow: none !important;
+        color: #ffffff !important;
+        cursor: pointer;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 700 !important;
+        line-height: 21px !important;
+        height: auto;
+        padding: 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.loading {
+        display: none;
+      }
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover {
+        background-color: #333333 !important;
+      }
+      .ml-subscribe-close {
+        width: 30px;
+        height: 30px;
+        background: url('https://assets.mlcdn.com/ml/images/default/modal_close.png') no-repeat;
+        background-size: 30px;
+        cursor: pointer;
+        margin-top: -10px;
+        margin-right: -10px;
+        position: absolute;
+        top: 0;
+        right: 0;
+      }
+      .ml-error input, .ml-error textarea, .ml-error select {
+        border-color: red!important;
+      }
+
+      .ml-error .custom-checkbox-radio-list {
+        border: 1px solid red !important;
+        border-radius: 4px;
+        padding: 10px;
+      }
+
+      .ml-error .label-description,
+      .ml-error .label-description p,
+      .ml-error .label-description p a,
+      .ml-error label:first-child {
+        color: #ff0000 !important;
+      }
+
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p:first-letter {
+        color: #ff0000 !important;
+      }
+            @media only screen and (max-width: 400px){
+
+        .ml-form-embedWrapper.embedDefault, .ml-form-embedWrapper.embedPopup { width: 100%!important; }
+        .ml-form-formContent.horozintalForm { float: left!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow { height: auto!important; width: 100%!important; float: left!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal { width: 100%!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal > div { padding-right: 0px!important; padding-bottom: 10px; }
+        .ml-form-formContent.horozintalForm .ml-button-horizontal { width: 100%!important; }
+        .ml-form-formContent.horozintalForm .ml-button-horizontal.labelsOn { padding-top: 0px!important; }
+
+      }
+    </style>
+
+<!-- Google sign-in (added alongside the MailerLite form — the form below is unchanged) -->
+<div class="g-signin" style="margin:0 0 14px">
+  <div id="g-signin-button"></div>
+  <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
+  <p style="font-size:12px;color:#8fa8c4;margin:8px 0 0">One click with Google, then confirm in your inbox. Signing up is only for these story emails — every article stays free to read, no account needed.</p>
+</div>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+  // ===== PER-CARD CONFIG — only "offer" changes per card (see table) =====
+  var GSIGNIN_CONFIG = {
+    offer: "gsh-newsletter", // gsh-newsletter | gsh-article | ts-newsletter | ts-cheatsheet
+    workerUrl: "https://google-signin.jnuwan453.workers.dev",
+    clientId: "367389729294-ogot1lvg46e4isv2p57vdggahvqhuahi.apps.googleusercontent.com" // public value
+  };
+  // =======================================================================
+
+  function gSigninShowMsg(text) {
+    var m = document.getElementById("g-signin-msg");
+    m.textContent = text;
+    m.style.display = "block";
+  }
+
+  function gSigninOnCredential(response) {
+    // Google has verified the reader and handed us a signed ID token.
+    // The Worker verifies it again server-side, stores a pending record,
+    // and emails the reader a confirmation link from THIS site's domain.
+    gSigninShowMsg("Almost done — sending your confirmation email…");
+    fetch(GSIGNIN_CONFIG.workerUrl + "/google-signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id_token: response.credential, offer: GSIGNIN_CONFIG.offer })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.ok) {
+          gSigninShowMsg("Check your inbox and click the confirmation link to finish joining. (Nothing is subscribed until you click it.)");
+        } else {
+          gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+        }
+      })
+      .catch(function () {
+        gSigninShowMsg("The Google button hit a problem — please use the email form below instead.");
+      });
+  }
+
+  window.addEventListener("load", function () {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+      // Google's script was blocked or failed to load: point at the form
+      // below, which remains the working signup path.
+      gSigninShowMsg("Please use the email form below to join.");
+      return;
+    }
+    google.accounts.id.initialize({
+      client_id: GSIGNIN_CONFIG.clientId,
+      callback: gSigninOnCredential,
+      ux_mode: "popup"
+    });
+    google.accounts.id.renderButton(document.getElementById("g-signin-button"), {
+      type: "standard",
+      theme: "filled_blue",
+      size: "large",
+      text: "continue_with",
+      shape: "pill",
+      logo_alignment: "left"
+    });
+  });
+</script>
+<!-- /Google sign-in -->
+    <div id="mlb2-49333038" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49333038">
+      <div class="ml-form-align-center ">
+        <div class="ml-form-embedWrapper embedForm">
+
+          <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/subscribe" data-code="" method="post" target="_blank">
+              <div class="ml-form-formContent">
+
+                  <div class="ml-form-fieldRow ml-last-item">
+                    <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+
+                      <!-- input -->
+                      <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Email" autocomplete="email">
+                      <!-- /input -->
+
+                    </div>
+                  </div>
+
+              </div>
+
+<div class="ml-form-recaptcha ml-validate-required" style="float: left;">
+                <style type="text/css">
+  .ml-form-recaptcha {
+    margin-bottom: 20px;
+  }
+
+  .ml-form-recaptcha.ml-error iframe {
+    border: solid 1px #ff0000;
+  }
+
+  @media screen and (max-width: 480px) {
+    .ml-form-recaptcha {
+      width: 220px!important
+    }
+    .g-recaptcha {
+      transform: scale(0.78);
+      -webkit-transform: scale(0.78);
+      transform-origin: 0 0;
+    }
+  }
+</style>
+  <script src="https://www.google.com/recaptcha/api.js"></script>
+  <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+</div>
+
+              <input type="hidden" name="ml-submit" value="1">
+
+              <div class="ml-form-embedSubmit">
+
+                  <button type="submit" class="primary">Join free</button>
+
+                <button disabled="disabled" style="display: none;" type="button" class="loading">
+                  <div class="ml-form-embedSubmitLoad"></div>
+                  <span class="sr-only">Loading...</span>
+                </button>
+              </div>
+
+              <input type="hidden" name="anticsrf" value="true">
+            </form>
+          </div>
+
+          <div class="ml-form-successBody row-success" style="display: none">
+
+            <div class="ml-form-successContent">
+
+                <h4>Thank you!</h4>
+
+                  <p>You have successfully joined our subscriber list.</p>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <script>
+    function ml_webform_success_49333038() {
+      var $ = ml_jQuery || jQuery;
+      $('.ml-subscribe-form-49333038 .row-success').show();
+      $('.ml-subscribe-form-49333038 .row-form').hide();
+    }
+      </script>
+
+      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+        <script>
+            fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/takel")
+        </script>
+
+    <style type="text/css">
+      /* GSH dark-band fit — overrides for the MailerLite embed */
+      #mlb2-49333038.ml-form-embedContainer{display:block;margin:0;width:100%!important}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-align-center{text-align:left}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper{background-color:transparent!important;border:none!important;display:block!important;width:100%!important;max-width:430px!important}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody{padding:0!important}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent{margin:0 0 14px 0}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input{border-radius:999px!important;padding:12px 16px!important;font-size:14px!important}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-recaptcha{margin-bottom:14px}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit{margin:0}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button{background:var(--gold)!important;color:#231a05!important;border-radius:999px!important;padding:12px!important;font-size:14px!important}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover{background:#e6b93f!important}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4{color:#fff!important;font-size:22px!important}
+      #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p{color:#b9c9da!important}
+    </style>
+
+    </div>
+    <div class="feature-grid">
+
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://theglobalsocialhub.com/gaia-hook.jpg" alt="ESA's Gaia all-sky map of the Milky Way from Data Release 4, the galactic plane glowing across a dark sky" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>Gaia's Final Treasure Map: 2.8 Billion Stars and 23 Sleeping Black Holes</h3>
+          <p>ESA's Gaia mission released its biggest star map yet — 2.8 billion objects, 23 newly found dormant black holes and thousands of possible planets. Inside DR4.</p>
+          <div class="story-meta">Global Social Hub &middot; December 7, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/gaia-data-release-4-star-map.html">Read Article &rarr;</a>
+        </div>
+      </article>
+
+
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://theglobalsocialhub.com/bennu-hook.jpg" alt="Asteroid Bennu, a rubble-covered, spinning-top-shaped asteroid photographed by NASA's OSIRIS-REx spacecraft" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>Life's Key Bond, Made Without Life: The Message in Asteroid Bennu's Dust</h3>
+          <p>Scientists found phosphoesters — the bond that links DNA and powers cells — formed without life in dust from asteroid Bennu. What the Nature study actually shows.</p>
+          <div class="story-meta">Global Social Hub &middot; December 7, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/asteroid-bennu-phosphoesters.html">Read Article &rarr;</a>
+        </div>
+      </article>
+
+
+      <article class="feature-card" data-category="World News">
+        <div class="story-image">
+          <img src="https://theglobalsocialhub.com/renewables-hook.jpg" alt="Climate monitoring and weather measurements" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">World News</span>
+          <h3>The Year Clean Energy Passed Coal</h3>
+          <p>For the first time in history, renewables generated more of the world's electricity than coal — 33.8% to 33.0%. Inside the record year, and the grid challenge that comes next.</p>
+          <div class="story-meta">Global Social Hub &middot; December 4, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/renewable-energy-passes-coal.html">Read Article &rarr;</a>
+        </div>
+      </article>
+
+
+      <article class="feature-card" data-category="AI & Technology">
+        <div class="story-image">
+          <img src="https://theglobalsocialhub.com/starmind-hook.jpg" alt="A train of Starlink satellites streaking across the night sky over New Mexico shortly after launch" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">AI & Technology</span>
+          <h3>AI Data Centers in Space: The Plan for a Million Satellites</h3>
+          <p>The FCC has authorized SpaceX to put up to one million AI data-center satellites in orbit. Why data centers are heading to space — and why a million is such a startling number.</p>
+          <div class="story-meta">Global Social Hub &middot; December 3, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/ai-data-centers-in-space-starmind.html">Read Article &rarr;</a>
+        </div>
+      </article>
+
+
+      <article class="feature-card" data-category="Discoveries">
+        <div class="story-image">
+          <img src="https://theglobalsocialhub.com/homo-erectus-hook.jpg" alt="Fossil skull of Homo erectus (Java Man)" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Discoveries</span>
+          <h3>The Teeth That Rewrote the Story of Homo Erectus</h3>
+          <p>Nine teeth from two caves in southern China say Homo erectus survived 216,000 years longer than we thought — in tropical rainforest. And one tooth belongs to no one we know.</p>
+          <div class="story-meta">Global Social Hub &middot; December 2, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/homo-erectus-teeth-china-discovery.html">Read Article &rarr;</a>
+        </div>
+      </article>
+
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light</h3>
+          <p>Splitting carbon dioxide used to take furnace heat. Rice University scientists just did it with visible light, a copper antenna and an &#x27;oxygen sponge&#x27; — turning a pollutant into a product.</p>
+          <div class="story-meta">Global Social Hub &middot; December 1, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/turning-carbon-dioxide-into-fuel-with-light.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A Nuclear Spaceship to Mars: NASA&#x27;s SR-1 Freedom Explained" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>A Nuclear Spaceship to Mars: NASA&#x27;s SR-1 Freedom Explained</h3>
+          <p>NASA is building the first spacecraft that will ride a nuclear fission reactor to another planet. SR-1 Freedom launches for Mars in 2028 — and its design just took a leap forward.</p>
+          <div class="story-meta">Global Social Hub &middot; November 30, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/nuclear-spaceship-mars-sr1-freedom.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Dimorphos.jpg/1280px-Dimorphos.jpg" alt="We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage." loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage.</h3>
+          <p>In 2022, NASA&#x27;s DART slammed into the asteroid Dimorphos at 13,645 mph. Now ESA&#x27;s Hera has arrived to inspect the damage — a stadium-sized crater, a tumbling asteroid, and hundreds of mystery boulders.</p>
+          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/hera-dart-crater-dimorphos.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Artemis_I_Launch_%28NHQ202211160011%29.jpg/1280px-Artemis_I_Launch_%28NHQ202211160011%29.jpg" alt="Back to the Moon: NASA&#x27;s Artemis Program Explained" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>Back to the Moon: NASA&#x27;s Artemis Program Explained</h3>
+          <p>Apollo was a visit. Artemis is a move-in. NASA&#x27;s plan to return astronauts to the Moon — and stay there.</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/artemis-back-to-the-moon.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="CRISPR Explained: Editing the Code of Life" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>CRISPR Explained: Editing the Code of Life</h3>
+          <p>CRISPR lets scientists rewrite DNA letter by letter — and in 2025 it became a treatment built for a single patient, baby KJ. How gene editing works, what it has…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/crispr-gene-editing-explained.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jellyfish_tentacles_over_a_catshark.jpg/1280px-Jellyfish_tentacles_over_a_catshark.jpg" alt="The Deep Ocean: Earth&#x27;s Last Great Frontier" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>The Deep Ocean: Earth&#x27;s Last Great Frontier</h3>
+          <p>Below 650 feet, the ocean is pitch black, near freezing and crushed by pressure — yet full of life. In March 2025 a colossal squid was filmed alive there for the…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/deep-ocean-explained.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>Space</h2></div>
+      <a class="view-all" href="space.html">View all Space &rarr;</a>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A Nuclear Spaceship to Mars: NASA&#x27;s SR-1 Freedom Explained" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>A Nuclear Spaceship to Mars: NASA&#x27;s SR-1 Freedom Explained</h3>
+          <p>NASA is building the first spacecraft that will ride a nuclear fission reactor to another planet. SR-1 Freedom launches for Mars in 2028 — and its design just took a leap forward.</p>
+          <div class="story-meta">Global Social Hub &middot; November 30, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/nuclear-spaceship-mars-sr1-freedom.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg/1280px-Mercury%27s_sunlit_north_viewed_by_M-CAM_1_ESA505326.jpg" alt="Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury</h3>
+          <p>After eight years and nine flybys, Europe and Japan&#x27;s BepiColombo is only the second spacecraft ever to orbit Mercury — and its arrival came with a software glitch, a safe mode, and a happy ending.</p>
+          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/bepicolombo-mercury-orbit.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Dimorphos.jpg/1280px-Dimorphos.jpg" alt="We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage." loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage.</h3>
+          <p>In 2022, NASA&#x27;s DART slammed into the asteroid Dimorphos at 13,645 mph. Now ESA&#x27;s Hera has arrived to inspect the damage — a stadium-sized crater, a tumbling asteroid, and hundreds of mystery boulders.</p>
+          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/hera-dart-crater-dimorphos.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Space">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Artemis_I_Launch_%28NHQ202211160011%29.jpg/1280px-Artemis_I_Launch_%28NHQ202211160011%29.jpg" alt="Back to the Moon: NASA&#x27;s Artemis Program Explained" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Space</span>
+          <h3>Back to the Moon: NASA&#x27;s Artemis Program Explained</h3>
+          <p>Apollo was a visit. Artemis is a move-in. NASA&#x27;s plan to return astronauts to the Moon — and stay there.</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/artemis-back-to-the-moon.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>Science</h2></div>
+      <a class="view-all" href="science.html">View all Science &rarr;</a>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light</h3>
+          <p>Splitting carbon dioxide used to take furnace heat. Rice University scientists just did it with visible light, a copper antenna and an &#x27;oxygen sponge&#x27; — turning a pollutant into a product.</p>
+          <div class="story-meta">Global Social Hub &middot; December 1, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/turning-carbon-dioxide-into-fuel-with-light.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="CRISPR Explained: Editing the Code of Life" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>CRISPR Explained: Editing the Code of Life</h3>
+          <p>CRISPR lets scientists rewrite DNA letter by letter — and in 2025 it became a treatment built for a single patient, baby KJ. How gene editing works, what it has…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/crispr-gene-editing-explained.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jellyfish_tentacles_over_a_catshark.jpg/1280px-Jellyfish_tentacles_over_a_catshark.jpg" alt="The Deep Ocean: Earth&#x27;s Last Great Frontier" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>The Deep Ocean: Earth&#x27;s Last Great Frontier</h3>
+          <p>Below 650 feet, the ocean is pitch black, near freezing and crushed by pressure — yet full of life. In March 2025 a colossal squid was filmed alive there for the…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/deep-ocean-explained.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Science">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="The Human Brain: 86 Billion Neurons at Work" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Science</span>
+          <h3>The Human Brain: 86 Billion Neurons at Work</h3>
+          <p>The human brain holds about 86 billion neurons — a number scientists only settled in 2009. How the brain is built, how much energy it burns, and how a 2025 blood test…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/human-brain-86-billion-neurons.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>Discoveries</h2></div>
+      <a class="view-all" href="discoveries.html">View all Discoveries &rarr;</a>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" data-category="Discoveries">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/FMNH_SUE_Trex.jpg/1280px-FMNH_SUE_Trex.jpg" alt="Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Discoveries</span>
+          <h3>Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone</h3>
+          <p>Scientists have detected heme — the molecule at the heart of blood — inside a 115-million-year-old dinosaur bone. The fossil survived mine blasts and a museum fire to tell its story.</p>
+          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/dinosaur-blood-heme-fossil.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Discoveries">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg" alt="Göbekli Tepe: The Temple Older Than the Pyramids" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Discoveries</span>
+          <h3>Göbekli Tepe: The Temple Older Than the Pyramids</h3>
+          <p>On a hill in southeastern Türkiye stand stone circles raised about 11,500 years ago — some 6,000 years before Stonehenge, by hunter-gatherers who had not yet invented…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/gobekli-tepe-oldest-temple.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Discoveries">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="K2-18b: A Distant World and the Search for Life" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Discoveries</span>
+          <h3>K2-18b: A Distant World and the Search for Life</h3>
+          <p>124 light-years away, the exoplanet K2-18b sits in its star&#x27;s habitable zone. In 2025 a Cambridge team reported possible hints of a gas linked to life — a claim other…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/k2-18b-search-for-life.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="Discoveries">
+        <div class="story-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Final_land_excursion_to_Isla_Bartolome_and_the_lava_beds_on_the_E_coast_of_Isla_San_Salvador_-_Lava_Heron_%2816071293583%29.jpg/1280px-Final_land_excursion_to_Isla_Bartolome_and_the_lava_beds_on_the_E_coast_of_Isla_San_Salvador_-_Lava_Heron_%2816071293583%29.jpg" alt="New to Science: Species Discovered in 2025" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">Discoveries</span>
+          <h3>New to Science: Species Discovered in 2025</h3>
+          <p>A fuzzy flower called the woolly devil, a fish named after Darth Vader, a heron hiding in plain sight: the California Academy of Sciences alone described 72 new…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/new-species-discovered-2025.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>AI &amp; Technology</h2></div>
+      <a class="view-all" href="ai-technology.html">View all AI &amp; Technology &rarr;</a>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" data-category="AI &amp; Technology">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="How AI Chatbots Work: Inside the Machine That Talks" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">AI &amp; Technology</span>
+          <h3>How AI Chatbots Work: Inside the Machine That Talks</h3>
+          <p>Chatbots like ChatGPT feel like they understand you — but inside, a large language model is doing something simpler and stranger: predicting one token at a time. How…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/how-ai-chatbots-work.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="AI &amp; Technology">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="How GPS Works: The Satellites That Guide Your Day" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">AI &amp; Technology</span>
+          <h3>How GPS Works: The Satellites That Guide Your Day</h3>
+          <p>Your phone finds itself by timing radio signals from atomic clocks 12,550 miles overhead — a system so precise it must correct for Einstein&#x27;s relativity. How GPS…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/how-gps-works.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="AI &amp; Technology">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="How Starlink Works: Internet From Orbit" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">AI &amp; Technology</span>
+          <h3>How Starlink Works: Internet From Orbit</h3>
+          <p>Starlink&#x27;s trick is altitude: thousands of satellites just 340 miles up, close enough for fast, low-lag internet — and, since 2025, a signal that reaches ordinary…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/how-starlink-works.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="AI &amp; Technology">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Robots Report for Work: The Machines Joining the Workforce" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">AI &amp; Technology</span>
+          <h3>Robots Report for Work: The Machines Joining the Workforce</h3>
+          <p>Four million robots already work in the world&#x27;s factories. Now humanoid machines are applying for warehouse jobs.</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/robots-report-for-work.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="cat-row">
+    <div class="section-heading cat-row-head">
+      <div><h2>World News</h2></div>
+      <a class="view-all" href="world-news.html">View all World News &rarr;</a>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" data-category="World News">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Fusion Energy&#x27;s Record Run: Power Like the Sun" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">World News</span>
+          <h3>Fusion Energy&#x27;s Record Run: Power Like the Sun</h3>
+          <p>In April 2025, a laser facility in California produced a record 8.6 megajoules of fusion energy. With ITER rising in France and nearly $10 billion of private money in…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/fusion-energy-record-year.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="World News">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="The Great Chip Race: Why Nations Are Building Factories" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">World News</span>
+          <h3>The Great Chip Race: Why Nations Are Building Factories</h3>
+          <p>Semiconductors run everything from phones to fighter jets — and most of the advanced ones come from one island. Why the U.S., Europe, Japan and India are spending…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/global-chip-factories-race.html">Read Article &rarr;</a>
+        </div>
+      </article>
+      <article class="feature-card" data-category="World News">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="The New Space Race: Why Everyone Wants the Moon&#x27;s South Pole" loading="lazy">
+        </div>
+        <div class="story-content">
+          <span class="category">World News</span>
+          <h3>The New Space Race: Why Everyone Wants the Moon&#x27;s South Pole</h3>
+          <p>The United States, China and India are all racing to the same frozen corner of the Moon. The prize is water ice hidden in craters that never see sunlight — and the…</p>
+          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 4 min read</div>
+          <a class="read-link" href="articles/moon-south-pole-space-race.html">Read Article &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="headlines">
+    <div class="section-heading">
+      <div>
+        <h2>Latest Headlines</h2>
+        <p class="headlines-note">Science headlines from established news sources, gathered automatically — follow the link to read the original reporting.</p>
+      </div>
+    </div>
+    <div class="story-grid" id="story-grid"></div>
+  </section>
+
+  <section id="resources">
+    <div class="section-heading">
+      <div>
+        <h2>Trusted Resources</h2>
+        <p>Go deeper with the agencies, institutes and publications we follow — these links leave Global Social Hub.</p>
+      </div>
+    </div>
+    <div class="res-strip">
+      <a class="res-chip" href="https://science.nasa.gov/" target="_blank" rel="noopener noreferrer">How Scientists Explore Distant Worlds <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.nationalacademies.org/" target="_blank" rel="noopener noreferrer">How Scientific Discoveries Are Tested <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://astrobiology.nasa.gov/" target="_blank" rel="noopener noreferrer">Inside the Search for New Forms of Life <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://news.un.org/" target="_blank" rel="noopener noreferrer">Understanding Global Events Through Reliable Sources <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.nasa.gov/missions/" target="_blank" rel="noopener noreferrer">Why Space Missions Need Careful Planning <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://climate.nasa.gov/" target="_blank" rel="noopener noreferrer">What Climate Measurements Tell Us <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://science.nasa.gov/universe/" target="_blank" rel="noopener noreferrer">How New Telescopes Expand Our View <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.reuters.com/fact-check/" target="_blank" rel="noopener noreferrer">Five Ways to Check a News Report <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener noreferrer">How Artificial Intelligence Is Changing Everyday Life <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.nist.gov/artificial-intelligence" target="_blank" rel="noopener noreferrer">Can AI Be Trusted? Understanding AI Safety <span class="res-tag">External resource</span></a>
+      <a class="res-chip" href="https://www.weforum.org/agenda/archive/future-of-work/" target="_blank" rel="noopener noreferrer">Will AI Change the Future of Human Jobs? <span class="res-tag">External resource</span></a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+
+    <h2>About Global Social Hub</h2>
+
+    <p>
+      Global Social Hub helps curious readers explore space,
+      science, discoveries, artificial intelligence and world
+      events through clear, accessible explainers and links
+      to established information sources.
+    </p>
+
+    <p>
+      Our goal is to make complex subjects easier to understand,
+      provide useful context and encourage readers to check original sources.
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="footer-inner">
+
+    <div>
+      <div class="footer-brand">GLOBAL SOCIAL HUB</div>
+      <p>Curiosity · Context · Credible Sources</p>
+    </div>
+
+    <div>
+      <strong>Explore the world with us.</strong>
+      <p>Space · Science · AI · Technology · World News</p>
+    </div>
+
+    <div>
+      © <span id="year"></span> Global Social Hub
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    Informative stories and links to original sources.<br><br>
+    <a href="about.html" style="color:#e9b85d">About Us</a> &nbsp;·&nbsp; <a href="how-we-research.html" style="color:#e9b85d">How We Research</a> &nbsp;·&nbsp; <a href="corrections.html" style="color:#e9b85d">Corrections</a> &nbsp;·&nbsp; <a href="privacy-policy.html" style="color:#e9b85d">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html" style="color:#e9b85d">Terms &amp; Disclaimer</a> &nbsp;·&nbsp; <a href="contact.html" style="color:#e9b85d">Contact</a>
+    <br><br>
+    Follow our Facebook page: <a href="https://www.facebook.com/profile.php?id=61590741833588" target="_blank" rel="noopener noreferrer" style="color:#e9b85d;font-weight:bold">Global Social Hub</a> &mdash; daily space, science and AI videos.
+  </div>
+
+</footer>
+
+<button id="to-top" aria-label="Back to top" title="Back to top">&uarr;</button>
+<script>
+
+/* ELEMENTS */
+
+const storyGrid = document.getElementById('story-grid');
+
+
+/* IMAGE FALLBACK */
+
+function setupImageFallback(img) {
+  img.addEventListener('error', function() {
+    const imageBox = img.parentElement;
+
+    if (!imageBox) return;
+
+    imageBox.innerHTML = '';
+
+    const fallback = document.createElement('div');
+    fallback.className = 'image-fallback';
+    fallback.textContent = '🔭';
+
+    imageBox.appendChild(fallback);
+  }, { once:true });
+}
+
+
+/* STATIC IMAGE FALLBACKS */
+
+document.querySelectorAll('.story-image img').forEach(img => {
+  setupImageFallback(img);
+});
+
+
+/* FOOTER YEAR */
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+
+/* CREATE LIVE NEWS CARD */
+
+function createLiveNewsCard(story) {
+  const article = document.createElement('article');
+  article.className = 'story-card live-news-card';
+  article.dataset.category = story.category || 'Science';
+
+
+  /* IMAGE */
+
+  const imageBox = document.createElement('div');
+  imageBox.className = 'story-image';
+
+  if (
+    story.image &&
+    /^https?:\/\//i.test(story.image)
+  ) {
+    const img = document.createElement('img');
+
+    img.src = story.image;
+    img.alt = story.title || 'Science news image';
+    img.loading = 'lazy';
+
+    setupImageFallback(img);
+    imageBox.appendChild(img);
+
+  } else {
+    const fallback = document.createElement('div');
+
+    fallback.className = 'image-fallback';
+    fallback.textContent = '🔭';
+
+    imageBox.appendChild(fallback);
+  }
+
+
+  /* CONTENT */
+
+  const content = document.createElement('div');
+  content.className = 'story-content';
+
+  const category = document.createElement('span');
+  category.className = 'category';
+  category.textContent = story.category || 'Science';
+
+  const title = document.createElement('h3');
+  title.textContent = story.title || 'Science News';
+
+  const summary = document.createElement('p');
+
+  const cleanSummary =
+    (story.summary || '').replace(/\s+/g,' ').trim();
+
+  summary.textContent =
+    cleanSummary.length > 230
+      ? cleanSummary.slice(0,227).replace(/\s+\S*$/,'') + '…'
+      : cleanSummary;
+
+
+  /* SOURCE AND PUBLICATION DATE */
+
+  const meta = document.createElement('div');
+  meta.className = 'story-meta';
+
+  const publishedDate = story.published
+    ? new Date(story.published)
+    : null;
+
+  const validDate =
+    publishedDate &&
+    !Number.isNaN(publishedDate.getTime());
+
+  meta.textContent =
+    (story.source || 'News Source') +
+    (
+      validDate
+        ? ' · ' + publishedDate.toLocaleDateString('en-US', {
+            year:'numeric',
+            month:'short',
+            day:'numeric',
+            timeZone:'UTC'
+          })
+        : ''
+    );
+
+
+  /* ORIGINAL STORY LINK */
+
+  const link = document.createElement('a');
+
+  link.className = 'read-link';
+  link.href = story.url || '#';
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.textContent = 'Read Original Story ↗️';
+
+
+  content.append(
+    category,
+    title,
+    summary,
+    meta,
+    link
+  );
+
+  article.append(
+    imageBox,
+    content
+  );
+
+  return article;
+}
+
+
+/* LOAD LIVE NEWS FROM news.json */
+
+async function loadLiveNews() {
+  try {
+    const response = await fetch('./news.json', {
+      cache:'no-store'
+    });
+
+    if (!response.ok) {
+      throw new Error(
+        'News file could not load: ' + response.status
+      );
+    }
+
+    const stories = await response.json();
+
+    if (!Array.isArray(stories)) {
+      throw new Error('News data format is invalid');
+    }
+
+
+    /* REMOVE OLD LIVE NEWS CARDS */
+
+    document.querySelectorAll('.live-news-card').forEach(card => {
+      card.remove();
+    });
+
+
+    /* VALIDATE NEWS DATA */
+
+    const validStories = stories.filter(story =>
+      story &&
+      typeof story === 'object'
+    );
+
+
+    /* INSERT NEWS BEFORE STATIC STORIES */
+
+    validStories.slice().reverse().forEach(story => {
+      const article = createLiveNewsCard(story);
+
+      storyGrid.insertBefore(
+        article,
+        storyGrid.firstElementChild
+      );
+    });
+
+
+
+    try { fillTicker(validStories); } catch (tickerError) {}
+
+    console.log(
+      'Live news successfully loaded:',
+      validStories.length
+    );
+
+  } catch (error) {
+    console.error(
+      'Live news loading failed:',
+      error
+    );
+
+  }
+}
+
+
+/* INITIALIZE */
+
+loadLiveNews();
+
+
+/* TODAY'S DATE IN HERO */
+
+(function() {
+  const el = document.getElementById('today-date');
+  if (el) {
+    el.textContent = new Date().toLocaleDateString('en-US', {
+      weekday:'long', year:'numeric', month:'long', day:'numeric'
+    });
+  }
+})();
+
+
+/* LATEST HEADLINES TICKER */
+
+let tickerStories = [];
+let tickerIndex = 0;
+let tickerTimer = null;
+
+function showTickerItem() {
+  const link = document.getElementById('ticker-text');
+  if (!link || !tickerStories.length) return;
+  const story = tickerStories[tickerIndex % tickerStories.length];
+  link.classList.add('fade');
+  setTimeout(function() {
+    link.textContent = story.title || '';
+    link.href = story.url || '#';
+    link.classList.remove('fade');
+  }, 360);
+  tickerIndex++;
+}
+
+function fillTicker(stories) {
+  const bar = document.getElementById('ticker');
+  if (!bar || !Array.isArray(stories)) return;
+
+  tickerStories = stories
+    .filter(story => story && story.title)
+    .slice(0, 8);
+
+  if (!tickerStories.length) return;
+
+  bar.hidden = false;
+
+  const link = document.getElementById('ticker-text');
+  link.textContent = tickerStories[0].title;
+  link.href = tickerStories[0].url || '#';
+  tickerIndex = 1;
+
+  const reducedMotion = window.matchMedia(
+    '(prefers-reduced-motion: reduce)'
+  ).matches;
+
+  if (!reducedMotion && tickerStories.length > 1) {
+    tickerTimer = setInterval(showTickerItem, 5000);
+    bar.addEventListener('mouseenter', function() {
+      clearInterval(tickerTimer);
+    });
+    bar.addEventListener('mouseleave', function() {
+      clearInterval(tickerTimer);
+      tickerTimer = setInterval(showTickerItem, 5000);
+    });
+  }
+}
+
+
+/* BACK TO TOP */
+
+(function() {
+  const btn = document.getElementById('to-top');
+  if (!btn) return;
+  window.addEventListener('scroll', function() {
+    btn.classList.toggle('show', window.scrollY > 600);
+  }, { passive:true });
+  btn.addEventListener('click', function() {
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+
+</script>
+
+<div class="fbm-overlay" id="facebook-feed" hidden role="dialog" aria-modal="true" aria-label="Latest from our Facebook Page">
+  <div class="fbm-box">
+    <button type="button" class="fbm-close" id="fbm-close" aria-label="Close">&times;</button>
+<div class="section-heading">
+      <div>
+        <h2>Latest from our Facebook Page</h2>
+        <p>Our newest posts and reels — straight from the Global Social Hub Facebook Page.</p>
+      </div>
+      <a class="fb-follow" href="https://www.facebook.com/TheGlobalSocialHub1" target="_blank" rel="noopener noreferrer" aria-label="Follow Global Social Hub on Facebook"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>Follow on Facebook</a>
+    </div>
+
+    <div class="fb-feed-grid">
+      <!-- FBFEED:START -->
+      <a class="fb-card fb-card-text" href="https://facebook.com/61590741833588/posts/pfbid02cvjmcePmxapFLQBzReixthBuA8aBNg4z2kedKQ892FjG7vBvYicSusq2Fi9GXzsbl/" target="_blank" rel="noopener">
+        <div class="fb-body">
+          <span class="fb-badge fb-badge-photo">Photo</span>
+          <p class="fb-caption fb-caption-lg">🧬 In 2025, doctors built a gene-editing treatment for exactly one patient — a baby — and designed it for his exact mutation in about six…</p>
+          <div class="fb-meta">Global Social Hub &middot; Dec 6, 2026 &middot; View on Facebook ↗</div>
+        </div>
+      </a>
+      <a class="fb-card fb-card-text" href="https://facebook.com/61590741833588/posts/pfbid02RzLWLan4u6GbLQqprdGJbfEwUTHrwHFrcCNZGw5HXY57MWPhPQHKGdqPcakbK4xNl/" target="_blank" rel="noopener">
+        <div class="fb-body">
+          <span class="fb-badge fb-badge-photo">Photo</span>
+          <p class="fb-caption fb-caption-lg">🦖 Scientists have found the chemical fingerprint of blood inside a dinosaur bone that is 115 million years old — no mosquito in amber…</p>
+          <div class="fb-meta">Global Social Hub &middot; Dec 6, 2026 &middot; View on Facebook ↗</div>
+        </div>
+      </a>
+      <a class="fb-card fb-card-text" href="https://facebook.com/61590741833588/posts/pfbid02rQFCxwH1NYyZNvPWBjHK8SKAhpPxL2Bsh4yk6RrjPwYX1FNgmVX6RuiJ54W29BEEl/" target="_blank" rel="noopener">
+        <div class="fb-body">
+          <span class="fb-badge fb-badge-photo">Photo</span>
+          <p class="fb-caption fb-caption-lg">☄️ In 2022, humanity punched an asteroid. Now a spacecraft has gone back to inspect the damage — and one whole face of the asteroid is…</p>
+          <div class="fb-meta">Global Social Hub &middot; Dec 5, 2026 &middot; View on Facebook ↗</div>
+        </div>
+      </a>
+      <a class="fb-card fb-card-text" href="https://facebook.com/61590741833588/posts/pfbid0y4deES4uDSdXEnx2nqbGf561L9YXbNffFBPPY8L7sQHqJgFDYmUMxBbVgcN5gc8rl/" target="_blank" rel="noopener">
+        <div class="fb-body">
+          <span class="fb-badge fb-badge-photo">Photo</span>
+          <p class="fb-caption fb-caption-lg">☀️ It took eight years, nine planetary flybys and 6.2 billion miles just to slow down enough to stop at Mercury — and at the final moment…</p>
+          <div class="fb-meta">Global Social Hub &middot; Dec 5, 2026 &middot; View on Facebook ↗</div>
+        </div>
+      </a>
+      <a class="fb-card fb-card-text" href="https://facebook.com/61590741833588/posts/pfbid0239Q8iahC5ZiRxeX83BiEADD83vQeAE6TrAhk8yYvPYNhHAgCNoj3iHnFgkP2zspVl/" target="_blank" rel="noopener">
+        <div class="fb-body">
+          <span class="fb-badge fb-badge-photo">Photo</span>
+          <p class="fb-caption fb-caption-lg">🛰️ Yesterday, a spacecraft the size of a basketball court swung past Earth one last time — stealing a final boost of speed for one of the…</p>
+          <div class="fb-meta">Global Social Hub &middot; Dec 4, 2026 &middot; View on Facebook ↗</div>
+        </div>
+      </a>
+      <a class="fb-card fb-card-text" href="https://facebook.com/61590741833588/posts/pfbid02WQepM1W1wb1FAYy4QMkXN3Km6epV4cn99KKcuUXBCSz7VxgUSsDP4mfkXtaZEwYVl/" target="_blank" rel="noopener">
+        <div class="fb-body">
+          <span class="fb-badge fb-badge-photo">Photo</span>
+          <p class="fb-caption fb-caption-lg">🌵 This fuzzy little wildflower hid in plain sight in a Texas national park — and turned out to be an entirely new genus, the first found in…</p>
+          <div class="fb-meta">Global Social Hub &middot; Dec 4, 2026 &middot; View on Facebook ↗</div>
+        </div>
+      </a>
+      <a class="fb-card fb-card-text" href="https://facebook.com/61590741833588/posts/pfbid02mna7iCRPwLdBGCodsQjwnE7G9ejErVbV3aEyr8jSgWhcQ1PeBGrxUqoWPPzs1p9Ul/" target="_blank" rel="noopener">
+        <div class="fb-body">
+          <span class="fb-badge fb-badge-photo">Photo</span>
+          <p class="fb-caption fb-caption-lg">It&#x27;s done. Europa Clipper has left Earth for the last time. Yesterday&#x27;s slingshot went ahead as planned: the spacecraft swept about 2,000…</p>
+          <div class="fb-meta">Global Social Hub &middot; Dec 4, 2026 &middot; View on Facebook ↗</div>
+        </div>
+      </a>
+      <a class="fb-card fb-card-text" href="https://facebook.com/61590741833588/posts/pfbid02JdS9X7sx4c8sjmKJtYaNgGc8J6gP7VAy6xXLzYpTfJxqAdKEJPyiXggPFs5TyW2sl/" target="_blank" rel="noopener">
+        <div class="fb-body">
+          <span class="fb-badge fb-badge-photo">Photo</span>
+          <p class="fb-caption fb-caption-lg">Happening right now: a 12,800-pound spacecraft is skimming past Earth, closer than your GPS satellites. At 3:14 p.m. ET, Europa Clipper is…</p>
+          <div class="fb-meta">Global Social Hub &middot; Dec 4, 2026 &middot; View on Facebook ↗</div>
+        </div>
+      </a>
+      <!-- FBFEED:END -->
+    </div>
+
+    <p class="fb-feed-note">Updated automatically every 6 hours. Click any card to view the post or reel on Facebook — no account needed to look.</p>
+  </div>
+</div>
+<style>
+.fbm-overlay{position:fixed;inset:0;z-index:9999;background:rgba(3,8,20,.74);backdrop-filter:blur(3px);display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:34px 14px}
+.fbm-overlay[hidden]{display:none}
+.fbm-box{position:relative;background:#081426;border:1px solid rgba(142,194,255,.25);border-radius:18px;max-width:1120px;width:100%;padding:30px 30px 22px;box-shadow:0 30px 80px rgba(0,0,0,.55);animation:fbm-in .22s ease-out}
+@keyframes fbm-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fbm-close{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:24px;line-height:1;cursor:pointer;z-index:2}
+.fbm-close:hover{background:#1877f2}
+@media (max-width:600px){.fbm-overlay{padding:16px 8px}.fbm-box{padding:22px 16px 16px}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('facebook-feed');
+  if(!modal) return;
+  var closeBtn=document.getElementById('fbm-close');
+  function open(e){ if(e) e.preventDefault(); modal.hidden=false; document.body.style.overflow='hidden'; if(closeBtn) closeBtn.focus(); }
+  function close(){ modal.hidden=true; document.body.style.overflow=''; }
+  var triggers=document.querySelectorAll('a.fb-follow, a.nav-fb');
+  for(var i=0;i<triggers.length;i++){
+    if(modal.contains(triggers[i])) continue;
+    triggers[i].addEventListener('click', open);
+  }
+  if(closeBtn) closeBtn.addEventListener('click', close);
+  modal.addEventListener('click', function(e){ if(e.target===modal) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && !modal.hidden) close(); });
+})();
+</script>
+</body>
+</html>
