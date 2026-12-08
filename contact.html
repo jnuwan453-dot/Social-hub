@@ -136,8 +136,10 @@ form button:hover{background:var(--blue)}
       <li><strong>Copyright</strong> — you are a publisher and have a question about a story credit or link.</li>
       <li><strong>Advertising &amp; partnerships</strong> — working with Global Social Hub.</li>
     </ul>
-    <form action="https://formsubmit.co/jnuwan453@gmail.com" method="post">
+    <form id="contactForm" method="post">
       <input type="hidden" name="_subject" value="New message from Global Social Hub contact form">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label for="name">Your name</label>
       <input id="name" name="name" type="text" required>
       <label for="email">Your email</label>
@@ -147,7 +149,14 @@ form button:hover{background:var(--blue)}
       <label for="message">Message</label>
       <textarea id="message" name="message" rows="6" required></textarea>
       <button type="submit">Send Message</button>
+      <noscript><p>Please enable JavaScript to send this form, or reach us through our Facebook page instead.</p></noscript>
     </form>
+    <script>
+      // Form endpoint is assembled in the browser so the destination address
+      // never appears as plain text in the page source (spam-scraper protection).
+      document.getElementById('contactForm').action =
+        'https://formsubmit.co/' + 'moc.liamg@354nawunj'.split('').reverse().join('');
+    </script>
   </div>
 </main>
 <footer>
