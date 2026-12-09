@@ -162,11 +162,12 @@
     "image": "https://theglobalsocialhub.com/wallaby-hook.webp",
     "image_alt": "Two agile wallabies standing in grassland in northern Australia",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 5 of the Dec 7 batch, approved via the Ok option card)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 5 of the Dec 7 batch, approved via the Ok option card).",
+    "published_on": "2026-12-09"
   },
   {
     "date": "2026-12-09",
@@ -178,11 +179,12 @@
     "image": "https://theglobalsocialhub.com/betapic-hook.webp",
     "image_alt": "Hubble's view of the edge-on debris disk around the young star Beta Pictoris",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 6 of the Dec 7 batch, approved via the Ok option card)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 6 of the Dec 7 batch, approved via the Ok option card).",
+    "published_on": "2026-12-09"
   },
   {
     "date": "2026-12-10",
