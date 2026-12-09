@@ -196,11 +196,12 @@
     "image": "https://theglobalsocialhub.com/china-rocks-hook.webp",
     "image_alt": "A sample of banded Acasta gneiss from Canada, at 4.03 billion years the oldest confirmed rock on Earth",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 7 of the Dec 7 batch, approved via the Ok option card)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 7 of the Dec 7 batch, approved via the Ok option card).",
+    "published_on": "2026-12-10"
   },
   {
     "date": "2026-12-10",
@@ -212,11 +213,12 @@
     "image": "https://theglobalsocialhub.com/flip-hook.webp",
     "image_alt": "Webb's NIRCam image of the exoplanet 51 Eridani b, a young Jupiter orbiting a star 96 light-years away",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 8 of the Dec 7 batch, approved via the Ok option card)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 8 of the Dec 7 batch, approved via the Ok option card).",
+    "published_on": "2026-12-10"
   },
   {
     "date": "2026-12-11",
