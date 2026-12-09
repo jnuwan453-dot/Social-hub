@@ -6,6 +6,10 @@ article's CATEGORY and reads as an offer from the whole site, not just
 the article. Each banner uses the category page's own "Start here" hero
 image (already hosted/credited on the site) plus a category chip.
 
+- Banner images must be hosted on the site itself. Hotlinked Wikimedia
+  URLs rate-limit (HTTP 429) and trip the guardian check; the Discoveries
+  banner was moved on-site 2026-12-09 (images/email-banner-discoveries.webp,
+  a wide crop of the category page's Göbekli Tepe hero photo).
 - Targets articles/*.html that already contain the "gsh-email-card".
 - Inserts the banner immediately inside the top of the card div.
 - Idempotent: pages already containing "gsh-email-card-banner" are skipped.
@@ -46,7 +50,7 @@ CATEGORIES = {
         ],
     },
     "DISCOVERIES": {
-        "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+        "img": "https://theglobalsocialhub.com/images/email-banner-discoveries.webp",
         "files": [
             "dinosaur-blood-heme-fossil.html",
             "gobekli-tepe-oldest-temple.html",
