@@ -264,11 +264,12 @@
     "image": "https://theglobalsocialhub.com/turkana-hook.webp",
     "image_alt": "South Island, a volcanic island in Lake Turkana, Kenya, inside the East African Rift",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 11 of the Dec 7 batch, approved via the Ok option card)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 11 of the Dec 7 batch, approved via the Ok option card).",
+    "published_on": "2026-12-12"
   },
   {
     "date": "2026-12-12",
@@ -280,11 +281,12 @@
     "image": "https://theglobalsocialhub.com/quantum-hook.webp",
     "image_alt": "IBM's Quantum System One — the kind of machine a future attack like this would need, at far larger scale",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 12 of the Dec 7 batch, approved via the Ok option card)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 12 of the Dec 7 batch, approved via the Ok option card).",
+    "published_on": "2026-12-12"
   },
   {
     "date": "2026-12-13",
