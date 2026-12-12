@@ -298,11 +298,12 @@
     "image": "https://theglobalsocialhub.com/battery-hook.webp",
     "image_alt": "A pallet stacked with scrap lead-acid car batteries awaiting recycling",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 13 of the Dec 7 batch, approved via the Ok option card). | Body REBUILT 2026-12-06 after the wording audit found the renewables article body in this file; rebuilt from UNITAR primary source + 4 others (926 words), shown in chat and re-approved by Nuwan via the Ok card; Key Facts tonnes -> metric tons (values unchanged)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 13 of the Dec 7 batch, approved via the Ok option card). | Body REBUILT 2026-12-06 after the wording audit found the renewables article body in this file; rebuilt from UNITAR primary source + 4 others (926 words), shown in chat and re-approved by Nuwan via the Ok card; Key Facts tonnes -> metric tons (values unchanged).",
+    "published_on": "2026-12-13"
   },
   {
     "date": "2026-12-13",
@@ -314,10 +315,11 @@
     "image": "https://theglobalsocialhub.com/m74-hook.webp",
     "image_alt": "The Phantom Galaxy M74, a grand-design spiral seen face-on, in a Webb NIRCam and MIRI image",
     "read_time": 4,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-06",
-    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 14 of the Dec 7 batch, approved via the Ok option card)."
+    "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 14 of the Dec 7 batch, approved via the Ok option card).",
+    "published_on": "2026-12-13"
   }
 ]
