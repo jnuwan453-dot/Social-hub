@@ -321,5 +321,37 @@
     "approved_on": "2026-12-06",
     "approval_note": "Reviewed and OK'd by Nuwan in chat on 2026-12-06 (Article 14 of the Dec 7 batch, approved via the Ok option card).",
     "published_on": "2026-12-13"
+  },
+  {
+    "date": "2026-12-14",
+    "display_date": "December 14, 2026",
+    "file": "neutron-stars-46-minute-meeting-psr-j0653.html",
+    "title": "Two Dead Stars Meet for 46 Minutes, Then Part for 79 Days",
+    "card_category": "Science",
+    "card_text": "China's FAST telescope found two neutron stars on the most stretched orbit ever measured — a 46-minute close pass, then 79 days apart.",
+    "image": "https://theglobalsocialhub.com/neutron-hook.webp",
+    "image_alt": "Illustration of two glowing neutron stars whipping past each other on an extremely elongated orbit",
+    "read_time": 5,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-13",
+    "approval_note": "Reviewed full text + hook in chat and OK'd by Nuwan 2026-12-13 ~20:34 Asia/Colombo for Dec 14 04:30 publish."
+  },
+  {
+    "date": "2026-12-14",
+    "display_date": "December 14, 2026",
+    "file": "oldest-elephant-butchery-ethiopia-2-6-million-years.html",
+    "title": "They Butchered a 22,000-Pound Elephant 2.6 Million Years Ago",
+    "card_category": "Discoveries",
+    "card_text": "Stone tools around a giant elephant in Ethiopia are the oldest known evidence of elephant butchery — 800,000 years older than the previous record.",
+    "image": "https://theglobalsocialhub.com/elephant-hook.webp",
+    "image_alt": "Illustration of a giant extinct elephant on an ancient Ethiopian lakeshore with early hominins holding stone tools",
+    "read_time": 5,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-13",
+    "approval_note": "Reviewed full text + hook in chat and OK'd by Nuwan 2026-12-13 ~20:34 Asia/Colombo for Dec 14 04:30 publish."
   }
 ]
