@@ -1,5 +1,50 @@
 [
   {
+    "title": "Geminid Meteors over MAGIC Telescopes",
+    "summary": "What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System.",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic_Rosadzinski_6000.jpg?w=1024&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-13T05:05:00+00:00"
+  },
+  {
+    "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+    "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+    "image": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
+    "source": "ScienceDaily",
+    "category": "Science",
+    "published": "2026-12-13T02:00:44+00:00"
+  },
+  {
+    "title": "Disinformation is delaying climate action. How can universities help fight back?",
+    "summary": "Last month's COP31 conference will be remembered for its dismaying 13th-hour breakdown, leaving nations with no new overarching political pact to combat climate change.",
+    "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2020/pollution.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-13T01:30:03+00:00"
+  },
+  {
+    "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+    "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+    "image": "https://www.sciencedaily.com/images/1920/newborn-mouse-ovary-3d-reconstruction.webp",
+    "source": "ScienceDaily",
+    "category": "Science",
+    "published": "2026-12-13T00:55:40+00:00"
+  },
+  {
+    "title": "Doppelgänger frogs reveal separate evolutionary origins",
+    "summary": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized branch of evolutionary history and shows how much biodiversity can be overlooked when different animal groups look nearly identical. The study was published in the Biological Journal of the Linnean Society in November 2026.",
+    "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/look-alike-doppelgnger.jpg",
+    "source": "Phys.org",
+    "category": "Discoveries",
+    "published": "2026-12-13T00:30:01+00:00"
+  },
+  {
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety",
     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -9,15 +54,6 @@
     "published": "2026-12-12T18:00:00+00:00"
   },
   {
-    "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
-    "summary": "The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger.",
-    "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-human-relative.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-12T17:30:01+00:00"
-  },
-  {
     "title": "OpenAI reportedly sees major revenue slowdown",
     "summary": "OpenAI reportedly missed most of its revenue targets in November",
     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
@@ -25,15 +61,6 @@
     "source": "TechCrunch",
     "category": "AI & Technology",
     "published": "2026-12-12T17:27:55+00:00"
-  },
-  {
-    "title": "Scientists build a river in a campus building to study how waterways evolve",
-    "summary": "Inside a lab in Blessey Hall at Tulane University, water churns and spills over the banks of an indoor river. A computer-controlled system simulates floods, and precision mapping instruments measure how the water moves as the river winds through a basin of sand.",
-    "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/photograph-of-a-meande.jpg",
-    "source": "Phys.org",
-    "category": "AI & Technology",
-    "published": "2026-12-12T16:00:01+00:00"
   },
   {
     "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
@@ -106,32 +133,5 @@
     "source": "NASA",
     "category": "Science",
     "published": "2026-12-11T17:04:24+00:00"
-  },
-  {
-    "title": "Aircraft Motion – Newton’s first law",
-    "summary": "Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the…",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-11T17:03:30+00:00"
-  },
-  {
-    "title": "Aircraft Translations",
-    "summary": "Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension.",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-11T17:03:11+00:00"
-  },
-  {
-    "title": "Earth may owe its existence to giant magnetic storms on dying stars",
-    "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-    "image": "https://www.sciencedaily.com/images/1920/massive-solar-eruptions-red-star.webp",
-    "source": "ScienceDaily",
-    "category": "Space",
-    "published": "2026-12-11T11:19:31+00:00"
   }
 ]
