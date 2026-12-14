@@ -435,5 +435,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 17 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-17",
+    "display_date": "December 17, 2026",
+    "file": "cooling-overtakes-heating-iea-2026.html",
+    "title": "Cooling Just Passed Heating: A First in Energy History",
+    "card_category": "World News",
+    "card_text": "For the first time in history, keeping buildings cool takes more energy than warming them, the IEA found in November 2026. What flipped, why grids feel it first, and what comes next.",
+    "image": "https://theglobalsocialhub.com/cooling-hook.webp",
+    "image_alt": "City rooftops at dusk covered with air-conditioning units and solar panels, with the words Cooling Just Passed Heating",
+    "read_time": 7,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 17 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
   }
 ]
