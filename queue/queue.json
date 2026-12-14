@@ -451,5 +451,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 17 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-18",
+    "display_date": "December 18, 2026",
+    "file": "roman-telescope-first-images-l2.html",
+    "title": "Roman Opened Its Eyes: 300 Million Stars in One Mosaic",
+    "card_category": "Space",
+    "card_text": "NASA's Roman telescope released its first seven views on Dec. 7, then reached its orbit a million miles from Earth a day later. Inside the 10-gigapixel debut — and what it means for dark energy, dark matter and distant planets.",
+    "image": "https://theglobalsocialhub.com/roman-hook.webp",
+    "image_alt": "NASA Roman space telescope above a field of galaxies and nebula, with the words Roman Opened Its Eyes",
+    "read_time": 8,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 18 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
   }
 ]
