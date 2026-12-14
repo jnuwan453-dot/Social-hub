@@ -403,5 +403,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 16 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-16",
+    "display_date": "December 16, 2026",
+    "file": "ai-names-unknown-molecules-iceberg.html",
+    "title": "The AI That Names Unknown Molecules",
+    "card_category": "AI & Technology",
+    "card_text": "Most small molecules in your body have never been identified. A new MIT-led AI, ICEBERG 2.0, imagines how a molecule shatters — and puts the right name in its top 10 up to 92 percent of the time.",
+    "image": "https://theglobalsocialhub.com/iceberg-hook.webp",
+    "image_alt": "A glowing molecule shattering into fragments in front of spectral peaks, with the words AI Names Unknown Molecules",
+    "read_time": 7,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 16 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
   }
 ]
