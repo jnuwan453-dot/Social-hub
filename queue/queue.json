@@ -371,5 +371,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Nuwan reviewed hero + title in chat, said Ok, then chose Dec 15 publish 2026-12-14 ~06:36 Asia/Colombo. First Weekly Digest; fills Dec 15 slot 1 of 2."
+  },
+  {
+    "date": "2026-12-15",
+    "display_date": "December 15, 2026",
+    "file": "lemon-shaped-pulsar-planet-psr-j2322-2650b.html",
+    "title": "A Lemon-Shaped Planet With Diamond Rain: Webb Found a World That Shouldn't Exist",
+    "card_category": "Space",
+    "card_text": "Webb found a Jupiter-mass planet squeezed into a lemon shape by a pulsar, with soot clouds, possible diamond rain, and an atmosphere no formation theory can explain.",
+    "image": "https://theglobalsocialhub.com/lemon-planet-hook.webp",
+    "image_alt": "Illustration of a lemon-shaped planet stretched by a pulsar, with glowing soot clouds",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Dec 15 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:15 Asia/Colombo."
   }
 ]
