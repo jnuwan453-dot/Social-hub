@@ -1,5 +1,104 @@
 [
   {
+    "title": "Wings of the Seagull Nebula",
+    "summary": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula.",
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg?w=1024&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-14T05:05:00+00:00"
+  },
+  {
+    "title": "Record Heat in California’s Coastal Waters",
+    "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs",
+    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&h=682&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-14T05:01:00+00:00"
+  },
+  {
+    "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+    "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+    "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/arctic-saw-record-gree-1.jpg",
+    "source": "Phys.org",
+    "category": "Discoveries",
+    "published": "2026-12-13T23:30:01+00:00"
+  },
+  {
+    "title": "Scientists capture the first moments of electron motion in liquids",
+    "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second. The breakthrough offers a new way to investigate the earliest stages of chemical and biological processes, which often begin with electrons in motion.",
+    "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg",
+    "source": "Phys.org",
+    "category": "Discoveries",
+    "published": "2026-12-13T22:40:02+00:00"
+  },
+  {
+    "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+    "summary": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman's LMC observation, seen for the first time Monday in a new image, showcases how the mission will unveil the dynamic universe.",
+    "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-roman-captures-o.jpg",
+    "source": "Phys.org",
+    "category": "Space",
+    "published": "2026-12-13T22:00:04+00:00"
+  },
+  {
+    "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+    "summary": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
+    "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-images-from-nasa.jpg",
+    "source": "Phys.org",
+    "category": "Space",
+    "published": "2026-12-13T22:00:01+00:00"
+  },
+  {
+    "title": "Claude users’ biggest request is AI safety",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-12-13T19:33:17+00:00"
+  },
+  {
+    "title": "Climate management practices—why financial markets practically never reward them",
+    "summary": "Ever since the climate emergency became a reality—and even more so since the signing of the Paris Agreement in 2015—businesses have been stepping up their climate commitments: targets for reducing greenhouse gas (GHG) emissions, environmental certifications, internal carbon pricing… These initiatives aim to contribute to the global goal of mitigating global warming, but they require resources and must also be integrated into companies' financial strategies.",
+    "url": "https://phys.org/news/2026-12-climate-financial-reward.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-palais-brongniart.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-13T19:00:01+00:00"
+  },
+  {
+    "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+    "summary": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.",
+    "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/improved-multiyear-mar.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-13T18:40:01+00:00"
+  },
+  {
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "summary": "NASA Administrator Jared Isaacman, right, President Kassym-Jomart Tokayev of the Republic of Kazakhstan, center left, and Zhaslan Madiyev, Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development of…",
+    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004.jpg",
+    "source": "NASA",
+    "category": "AI & Technology",
+    "published": "2026-12-13T16:59:26+00:00"
+  },
+  {
+    "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+    "summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+    "image": "https://www.sciencedaily.com/images/1920/roman-large-magellanic-cloud.webp",
+    "source": "ScienceDaily",
+    "category": "Space",
+    "published": "2026-12-13T12:28:40+00:00"
+  },
+  {
     "title": "Geminid Meteors over MAGIC Telescopes",
     "summary": "What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System.",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
@@ -18,15 +117,6 @@
     "published": "2026-12-13T02:00:44+00:00"
   },
   {
-    "title": "Disinformation is delaying climate action. How can universities help fight back?",
-    "summary": "Last month's COP31 conference will be remembered for its dismaying 13th-hour breakdown, leaving nations with no new overarching political pact to combat climate change.",
-    "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2020/pollution.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-13T01:30:03+00:00"
-  },
-  {
     "title": "A forgotten part of the female body may hold clues to infertility and cancer",
     "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs.",
     "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
@@ -36,15 +126,6 @@
     "published": "2026-12-13T00:55:40+00:00"
   },
   {
-    "title": "Doppelgänger frogs reveal separate evolutionary origins",
-    "summary": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized branch of evolutionary history and shows how much biodiversity can be overlooked when different animal groups look nearly identical. The study was published in the Biological Journal of the Linnean Society in November 2026.",
-    "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/look-alike-doppelgnger.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-13T00:30:01+00:00"
-  },
-  {
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety",
     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -52,86 +133,5 @@
     "source": "TechCrunch",
     "category": "AI & Technology",
     "published": "2026-12-12T18:00:00+00:00"
-  },
-  {
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "summary": "OpenAI reportedly missed most of its revenue targets in November",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-12T17:27:55+00:00"
-  },
-  {
-    "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-    "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-    "image": "https://www.sciencedaily.com/images/1920/roman-fornax-a.webp",
-    "source": "ScienceDaily",
-    "category": "Space",
-    "published": "2026-12-12T13:10:49+00:00"
-  },
-  {
-    "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-    "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-    "image": "https://www.sciencedaily.com/images/1920/roman-carina-nebula-complex.webp",
-    "source": "ScienceDaily",
-    "category": "Space",
-    "published": "2026-12-12T12:54:50+00:00"
-  },
-  {
-    "title": "Phaethon's Brood",
-    "summary": "Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower.",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1024&h=694&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-12T05:05:00+00:00"
-  },
-  {
-    "title": "Historical Wind Tunnel Gallery",
-    "summary": "Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-11T19:22:28+00:00"
-  },
-  {
-    "title": "Basic Object Motion",
-    "summary": "Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Translation and Rotation Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one…",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-11T17:05:34+00:00"
-  },
-  {
-    "title": "Motion of Free Falling Object",
-    "summary": "Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the…",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-11T17:04:57+00:00"
-  },
-  {
-    "title": "Free Fall without Air Resistance",
-    "summary": "Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force…",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-11T17:04:40+00:00"
-  },
-  {
-    "title": "Falling Object with Air Resistance",
-    "summary": "Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces.",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-    "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
-    "source": "NASA",
-    "category": "Science",
-    "published": "2026-12-11T17:04:24+00:00"
   }
 ]
