@@ -366,11 +366,12 @@
     "image": "https://theglobalsocialhub.com/weekly-digest-hook.webp",
     "image_alt": "This Week in Space & Science weekly digest cover with a spiral galaxy and glowing quasar",
     "read_time": 6,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
-    "approval_note": "Nuwan reviewed hero + title in chat, said Ok, then chose Dec 15 publish 2026-12-14 ~06:36 Asia/Colombo. First Weekly Digest; fills Dec 15 slot 1 of 2."
+    "approval_note": "Nuwan reviewed hero + title in chat, said Ok, then chose Dec 15 publish 2026-12-14 ~06:36 Asia/Colombo. First Weekly Digest; fills Dec 15 slot 1 of 2.",
+    "published_on": "2026-12-15"
   },
   {
     "date": "2026-12-15",
@@ -382,11 +383,12 @@
     "image": "https://theglobalsocialhub.com/lemon-planet-hook.webp",
     "image_alt": "Illustration of a lemon-shaped planet stretched by a pulsar, with glowing soot clouds",
     "read_time": 6,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
-    "approval_note": "Dec 15 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:15 Asia/Colombo."
+    "approval_note": "Dec 15 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:15 Asia/Colombo.",
+    "published_on": "2026-12-15"
   },
   {
     "date": "2026-12-16",
