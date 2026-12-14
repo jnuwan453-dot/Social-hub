@@ -355,5 +355,21 @@
     "approved_on": "2026-12-13",
     "approval_note": "Reviewed full text + hook in chat and OK'd by Nuwan 2026-12-13 ~20:34 Asia/Colombo for Dec 14 04:30 publish.",
     "published_on": "2026-12-14"
+  },
+  {
+    "date": "2026-12-15",
+    "display_date": "December 15, 2026",
+    "file": "this-week-in-space-science-dec-7-13-2026.html",
+    "title": "This Week in Space & Science: 5 Stories That Changed What We Know (Dec 7–13, 2026)",
+    "card_category": "Science",
+    "card_text": "Euclid's most distant quasar, life's key bond in Bennu dust, an AI crack in quantum-proof encryption, $32 billion of lost battery metals, and a galaxy that doubled in size — the week's five biggest stories, explained.",
+    "image": "https://theglobalsocialhub.com/weekly-digest-hook.webp",
+    "image_alt": "This Week in Space & Science weekly digest cover with a spiral galaxy and glowing quasar",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-14",
+    "approval_note": "Nuwan reviewed hero + title in chat, said Ok, then chose Dec 15 publish 2026-12-14 ~06:36 Asia/Colombo. First Weekly Digest; fills Dec 15 slot 1 of 2."
   }
 ]
