@@ -400,11 +400,12 @@
     "image": "https://theglobalsocialhub.com/cartagena-skulls-hook.webp",
     "image_alt": "Roman amphitheater ruins in Cartagena, Spain, at sunset, with the words 390 Skulls Under the Arena",
     "read_time": 8,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
-    "approval_note": "Dec 16 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
+    "approval_note": "Dec 16 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo.",
+    "published_on": "2026-12-16"
   },
   {
     "date": "2026-12-16",
@@ -416,11 +417,12 @@
     "image": "https://theglobalsocialhub.com/iceberg-hook.webp",
     "image_alt": "A glowing molecule shattering into fragments in front of spectral peaks, with the words AI Names Unknown Molecules",
     "read_time": 7,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
-    "approval_note": "Dec 16 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
+    "approval_note": "Dec 16 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo.",
+    "published_on": "2026-12-16"
   },
   {
     "date": "2026-12-17",

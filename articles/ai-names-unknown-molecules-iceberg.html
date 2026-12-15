@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The AI That Names Unknown Molecules | Global Social Hub</title>
+<meta name="description" content="Most small molecules in your body have never been identified. A new MIT-led AI, ICEBERG 2.0, imagines how a molecule shatters — and puts the right name in its top 10 up to 92 percent of the time.">
+<meta name="theme-color" content="#101d30">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Nuwan Janaka">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The AI That Names Unknown Molecules | Global Social Hub">
+<meta property="og:description" content="Most small molecules in your body have never been identified. A new MIT-led AI, ICEBERG 2.0, imagines how a molecule shatters — and puts the right name in its top 10 up to 92 percent of the time.">
+<meta property="og:url" content="https://theglobalsocialhub.com/articles/ai-names-unknown-molecules-iceberg.html">
+<meta property="og:image" content="https://theglobalsocialhub.com/iceberg-hook.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://theglobalsocialhub.com/articles/ai-names-unknown-molecules-iceberg.html">
+<link rel="alternate" type="application/rss+xml" title="Global Social Hub" href="https://theglobalsocialhub.com/feed.xml">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+:root{--navy:#101d30;--navy2:#172d49;--blue:#24547e;--red:#d94b52;--gold:#e9b85d;--paper:#f4f6f9;--ink:#172436;--muted:#68788c;--line:#e3e9f0;--shadow:0 5px 22px rgba(16,29,48,.07);--radius:13px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.topline{height:4px;background:linear-gradient(90deg,var(--red),var(--gold),#3679a7)}
+header{background:var(--navy);color:white}
+.header-inner{max-width:1240px;margin:auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand-row{display:flex;align-items:center;gap:15px}
+.logo{width:50px;height:50px;flex:0 0 50px;border-radius:12px;display:grid;place-items:center;background:var(--red);color:white;font:bold 17px Georgia,serif}
+.brand{font:bold clamp(24px,3.5vw,33px)/1.1 Georgia,serif}
+.brand-accent{color:var(--gold)}
+.tagline{margin-top:5px;color:#bdcbd9;font-size:10.5px;letter-spacing:1.2px}
+.nav-wrap{background:var(--navy2);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(16,29,48,.25)}
+nav{max-width:1240px;margin:auto;padding:0 24px;display:flex;gap:4px;overflow-x:auto}
+nav a{color:#d7e2ed;font-size:13.5px;font-weight:600;padding:13px 12px;border-bottom:3px solid transparent;white-space:nowrap}
+nav a:hover{color:white;border-bottom-color:var(--gold)}
+main{max-width:860px;margin:auto;padding:34px 24px 55px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--blue);font-weight:600}
+.category{display:inline-block;padding:5px 10px;border-radius:4px;font-size:10.5px;font-weight:bold;letter-spacing:.7px;text-transform:uppercase}
+.cat-Space{color:#1c5682;background:#e8f1f9}
+.cat-Science{color:#0d6e5f;background:#e6f5f1}
+.cat-Discoveries{color:#7a4fa3;background:#f2eafa}
+.cat-AITech{color:#a52d35;background:#fff0ef}
+.cat-World{color:#8a6d1d;background:#fdf6e0}
+h1{font:bold clamp(29px,4.6vw,42px)/1.18 Georgia,serif;color:var(--navy);margin:14px 0 12px}
+.meta{color:var(--muted);font-size:13px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.hero-img{width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:14px;box-shadow:var(--shadow);margin-bottom:8px}
+.img-cap{color:var(--muted);font-size:12px;margin-bottom:26px}
+.article-body p{font-size:16.5px;color:#2c3e52;margin:0 0 18px}
+.article-body h2{font:bold 17px Georgia,serif;color:var(--navy);margin:30px 0 12px}
+.keyfacts{background:white;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:20px 24px;margin:26px 0;box-shadow:var(--shadow)}
+.keyfacts h2{font:bold 17px Georgia,serif;color:var(--navy);margin:0 0 10px}
+.keyfacts ul{margin:0;padding-left:20px}
+.keyfacts li{margin:6px 0;font-size:14.5px}
+.sources{background:#eef3f8;border-radius:10px;padding:18px 24px;margin:30px 0}
+.sources h2{font:bold 16px Georgia,serif;color:var(--navy);margin:0 0 8px}
+.sources a{color:var(--blue);font-weight:600;text-decoration:underline}
+.sources li{margin:5px 0;font-size:14px}
+.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.more-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);transition:transform .2s}
+.more-card:hover{transform:translateY(-3px)}
+.more-card h3{font:bold 17px/1.3 Georgia,serif;color:var(--navy);margin:9px 0 7px}
+.more-card p{color:#59697c;font-size:13px;margin:0}
+.more-card .go{color:#1c5682;font-size:13px;font-weight:bold;display:inline-block;margin-top:10px}
+footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
+.footer-inner{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;font-size:13px}
+.footer-brand{color:white;font:bold 19px Georgia,serif}
+.footer-inner p{margin:5px 0 0;color:#aebfd0;font-size:12px}
+.footer-bottom{max-width:1240px;margin:23px auto 0;padding-top:17px;border-top:1px solid rgba(255,255,255,.13);color:#9eb0c3;font-size:11px}
+.footer-bottom a{color:var(--gold)}
+@media(max-width:640px){.more-grid{grid-template-columns:1fr}main{padding:26px 17px 45px}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P5NH506GM0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P5NH506GM0');
+</script>
+<meta property="og:site_name" content="Global Social Hub">
+<meta name="twitter:title" content="The AI That Names Unknown Molecules | Global Social Hub">
+<meta name="twitter:description" content="Most small molecules in your body have never been identified. A new MIT-led AI, ICEBERG 2.0, imagines how a molecule shatters — and puts the right name in its top 10 up to 92 percent of the time.">
+<meta name="twitter:image" content="https://theglobalsocialhub.com/iceberg-hook.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "The AI That Names Unknown Molecules",
+  "image": [
+    "https://theglobalsocialhub.com/iceberg-hook.webp"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Nuwan Janaka",
+    "url": "https://theglobalsocialhub.com/author.html",
+    "jobTitle": "Founder & Editor"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Global Social Hub",
+    "url": "https://theglobalsocialhub.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://theglobalsocialhub.com/favicon-192.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://theglobalsocialhub.com/articles/ai-names-unknown-molecules-iceberg.html"
+  },
+  "articleSection": "AI & Technology",
+  "description": "Most small molecules in your body have never been identified. A new MIT-led AI, ICEBERG 2.0, imagines how a molecule shatters — and puts the right name in its top 10 up to 92 percent of the time.",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-14"
+}
+</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+    });
+  });
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does ICEBERG 2.0 identify a molecule on its own?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It ranks candidate structures by simulating how each would fragment. Scientists still confirm the answer with a pure standard or other measurements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the NIST'20 benchmark, the correct structure was its first pick 40 percent of the time and in its top 10 up to 92 percent of the time. On the harder MassSpecGym benchmark, it ranked the correct structure first 42 percent of the time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the \"dark metabolome\"?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The large share of small molecules measured in biological samples that match nothing in reference libraries, so they remain unidentified."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can it find pollutants?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the paper it identified carbendazim, a breakdown product of the pesticide thiophanate methyl, accumulating in dark water \u2014 later confirmed with a lab standard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the model open?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The authors describe ICEBERG as open source and readily accessible to the research community, so other labs can build it into their own identification pipelines."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="header-inner">
+    <div class="brand-row">
+      <div class="logo">GSH</div>
+      <div>
+        <div class="brand">Global Social <span class="brand-accent">Hub</span></div>
+        <div class="tagline">SPACE &middot; SCIENCE &middot; DISCOVERIES &middot; AI &amp; TECHNOLOGY &middot; WORLD NEWS</div>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="nav-wrap">
+  <nav aria-label="Main navigation">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#articles">Latest Stories</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</div>
+<main>
+  <div class="crumb"><a href="../index.html">Home</a> &rsaquo; Articles &rsaquo; AI &amp; Technology</div>
+  <span class="category cat-AITech">AI &amp; Technology</span>
+  <h1>The AI That Names Unknown Molecules</h1>
+  <div class="meta">By <a href="../author.html" style="color:var(--blue);font-weight:600">Nuwan Janaka</a> &middot; Founder &amp; Editor &middot; December 16, 2026 &middot; 7 min read</div>
+  <img class="hero-img" src="https://theglobalsocialhub.com/iceberg-hook.webp" alt="A glowing molecule shattering into fragments in front of spectral peaks, with the words AI Names Unknown Molecules">
+  <div class="img-cap">A molecule breaks apart inside a mass spectrometer. ICEBERG 2.0 predicts that break-up for thousands of candidate molecules, then ranks which one matches the real fragments. Image: Global Social Hub illustration.</div>
+  <div class="keyfacts">
+    <h2>Key Facts</h2>
+    <ul>
+      <li><strong>The problem:</strong> most small molecules measured in the human body have no match in reference libraries — scientists call this unmapped territory the "dark metabolome."</li>
+      <li><strong>The tool:</strong> ICEBERG 2.0, an MIT-led AI published in Nature Methods on December 9, 2026, simulates how a molecule shatters in a mass spectrometer.</li>
+      <li><strong>The score:</strong> on the NIST'20 benchmark it put the correct structure in its top 10 predictions up to 92 percent of the time, and ranked it first 40 percent of the time — up from 25 percent for the earlier version.</li>
+      <li><strong>The proof:</strong> it helped identify two molecules linked to depression and PTSD symptoms, and a pesticide breakdown product accumulating in dark water.</li>
+      <li><strong>The limit:</strong> it ranks candidates; it does not invent a structure from nothing. A human still has to confirm the answer.</li>
+    </ul>
+  </div>
+  <div class="article-body">
+<p>Here is a strange fact about your own body: most of the small molecules inside it have never been identified. They show up in blood tests as signals without names — chemicals made by your cells, your gut microbes, your food and your environment, measured precisely and understood barely at all. Chemists call this unmapped territory the "dark metabolome," and it is one of the biggest bottlenecks in modern biology and medicine.</p>
+<p>On December 9, 2026, an MIT-led team published a new artificial intelligence in the journal <em>Nature Methods</em> that takes a serious swing at that darkness. It is called ICEBERG 2.0, and its trick is simple to state and hard to do: instead of looking a mystery molecule up in a library, it imagines how each candidate molecule would shatter — then checks which imagined shattering matches the real one.</p>
+
+<h2>What happened</h2>
+<p>To see why this matters, you first need to know how scientists normally identify an unknown molecule. The workhorse instrument is tandem mass spectrometry. A sample — blood plasma, river water, a plant extract — is separated into its ingredients, and then each molecule is deliberately smashed into fragments. The instrument measures the mass and abundance of those fragments, producing a pattern called a spectrum. From that pattern, chemists try to work backward to the original structure.</p>
+<p>It is detective work with missing evidence. As senior author Connor Coley of MIT puts it, "We don't see everything, so we have to reconstruct everything in the sample as best we can." The usual shortcut is to compare the fragment pattern against reference libraries of known molecules. But most molecules are not in any library, instruments vary, and the data are messy. That is exactly why so much of the metabolome stays dark.</p>
+<p>ICEBERG — short for "Inferring Collision-induced-dissociation by Estimating Breakage Events and Reconstructing their Graphs" — attacks the problem from the other direction. Give it a candidate structure, and it predicts the fragment pattern that structure should produce. Do that for thousands of candidates, compare each prediction with the real measured spectrum, and the true molecule should rise to the top of the ranking. The model works in two stages: the first stage generates the most plausible ways the molecule could break apart, and the second predicts how strong each fragment's signal should be.</p>
+<p>The 2.0 version, led by MIT postdoc Runzhong Wang with colleagues at the Broad Institute of MIT and Harvard, Northeastern University, ETH Zurich and the University of California at Riverside, adds several upgrades. It now accounts for collision energy — how hard the molecules are smashed, which changes the fragment pattern a great deal. It pays more attention to small fragments that earlier versions overlooked. And its training was changed so it gets better at picking the right molecule out of a lineup of very similar ones.</p>
+<p>The results are the strongest yet reported for this task. On the NIST'20 benchmark, ICEBERG 2.0 ranked the correct structure first 40 percent of the time, up from about 25 percent for the previous version, and placed it in the top 10 up to 92 percent of the time. On a second, harder benchmark called MassSpecGym, designed to test molecules unlike anything in training, it ranked the correct structure first 42 percent of the time. MIT reports that the improvements also carried it past a state-of-the-art commercial method.</p>
+
+<h2>Why it matters</h2>
+<p>Benchmarks are one thing. The paper's real-world case studies are where the story gets interesting.</p>
+<p>First, the human body. The team applied ICEBERG to blood-plasma data from a study of post-traumatic stress disorder and depression in the Nurses' Health Study cohort. One unnamed signal was linked to fewer persistent PTSD symptoms. The researchers inferred its chemical formula, pulled 8,413 candidate structures with that formula from the PubChem database, and let ICEBERG rank them. Its top pick was hercynine, a relative of the antioxidant ergothioneine. The team then ordered a pure standard of hercynine and confirmed the match in the lab. A second signal, linked to more persistent symptoms, was narrowed to a short list from which the researchers selected a lipid called LPC 19:0 — again confirmed against a standard, and reported as a new biomarker of persistent PTSD symptoms. These are associations, not causes, and nobody is diagnosing anyone with this yet. But a signal that had no name now has one, and named molecules can be studied.</p>
+<p>Second, the environment. The team aged the widely used pesticide thiophanate methyl in water at 10 parts per billion — an environmentally realistic level — in simulated sunlight and in darkness, sampling over 70 days. An unknown breakdown product appeared in both, but behaved differently: it faded in the light and accumulated in the dark. From 4,790 candidate structures, ICEBERG ranked carbendazim first, and a lab standard confirmed it. Carbendazim is a known fungicide and pollutant, but it had not previously been detected as a breakdown product of thiophanate methyl in water this way. The pattern suggests it could build up where sunlight cannot reach — in sediments, in deeper water, and possibly in the body. That is the kind of invisible chemistry environmental scientists have been unable to track, now made visible.</p>
+<p>The team also showed the model sorting out look-alike products in pooled chemical reactions and pointing to where a plant, ashwagandha, modifies molecules along the pathway that makes its medicinal compounds. Different fields, same bottleneck, same tool.</p>
+<p>The deeper point is about what kind of AI this is. ICEBERG does not generate text or images. It has the physics and chemistry of fragmentation built into its design, which is why it can generalize to molecules it has never seen. As Wang says, that architecture "helps improve its accuracy and generalizability in this data-scarce regime" — and data scarcity, not computing power, is the real limit in most of experimental science.</p>
+
+<h2>What it cannot do — yet</h2>
+<p>The authors are unusually clear about the limits, and they matter. ICEBERG ranks candidates; it does not invent a structure from a spectrum alone. If the true molecule is not in the candidate list, it cannot be found — the output is a prioritized list of hypotheses, not a verdict. Ranking first 40 percent of the time also means the top pick is wrong more often than right, which is why the top-10 shortlist, checked by a human, is the practical product. Some molecules are true twins that fragmentation simply cannot tell apart. The model covers small molecules below 1,500 daltons made of 18 supported elements, and it was built for one common type of instrument data. Every identification in the paper was still confirmed the old-fashioned way: against a pure standard, or with other measurements such as NMR.</p>
+<p>Think of it less as an oracle and more as a tireless research assistant that reads 8,413 suspects and hands you a shortlist of ten, with reasons. In a field where confirming one molecule can mean buying or synthesizing a standard and waiting weeks, that shortlist is worth a great deal.</p>
+
+<h2>What's next</h2>
+<p>The team is already moving. A related model called GLACIER, presented at the 2026 Conference on Neural Information Processing Systems, applies the same principles with newer computer-vision architecture and is reported to be both more accurate and eight times faster. The researchers also want a confidence estimator, so the tool can tell scientists which identifications to trust and which to double-check first, and they aim to build it into end-to-end systems for environmental monitoring and drug development.</p>
+<p>"We still don't know what most small molecules are that form the majority of components inside the human body," Coley says. "The advances we've taken here are part of a bigger path to improve measurement science so we can map as many of these unknown small molecules as possible." If that map gets drawn, it will change how we find disease biomarkers, track pollutants and discover drugs — one named molecule at a time.</p>
+<p>So here is our question for you: if an AI could name every unknown chemical in your blood and your drinking water, what would you want it to look for first? Tell us in the comments on our Facebook page.</p>
+
+<h2>Frequently asked questions</h2>
+<p><strong>Does ICEBERG 2.0 identify a molecule on its own?</strong> No. It ranks candidate structures by simulating how each would fragment. Scientists still confirm the answer with a pure standard or other measurements.</p>
+<p><strong>How accurate is it?</strong> On the NIST'20 benchmark, the correct structure was its first pick 40 percent of the time and in its top 10 up to 92 percent of the time. On the harder MassSpecGym benchmark, it ranked the correct structure first 42 percent of the time.</p>
+<p><strong>What is the "dark metabolome"?</strong> The large share of small molecules measured in biological samples that match nothing in reference libraries, so they remain unidentified.</p>
+<p><strong>Can it find pollutants?</strong> In the paper it identified carbendazim, a breakdown product of the pesticide thiophanate methyl, accumulating in dark water — later confirmed with a lab standard.</p>
+<p><strong>Is the model open?</strong> The authors describe ICEBERG as open source and readily accessible to the research community, so other labs can build it into their own identification pipelines.</p>
+  </div>
+  <div class="sources">
+    <!-- GSH in-article email card (Global Social Hub Website Signup form, MailerLite) -->
+<div class="gsh-email-card" style="background:linear-gradient(135deg,#101623 0%,#16283f 60%,#3d0f16 130%);border:1px solid #2b3f5c;border-radius:16px;padding:26px 24px;margin:34px 0;color:#fff;box-shadow:0 12px 32px rgba(5,10,20,.35)">
+  <div class="gsh-email-card-banner" style="position:relative;margin-bottom:16px"><img src="https://theglobalsocialhub.com/images/email-banner-space.webp" alt="SPACE stories on Global Social Hub" style="width:100%;height:170px;object-fit:cover;border-radius:12px;display:block"></div>
+  <div style="color:#f0b429;font-weight:800;letter-spacing:.06em;font-size:13px;margin-bottom:8px">GLOBAL SOCIAL HUB</div>
+  <div style="font-size:23px;font-weight:800;line-height:1.25;margin-bottom:8px">The universe is stranger than you think.</div>
+  <p style="color:#b9c9da;font-size:15px;line-height:1.55;margin:0 0 16px">One short email when a new story lands — the cosmos, new discoveries and the tech shaping what comes next. No spam, ever.</p>
+  <p style="color:#8fa8c4;font-size:13px;line-height:1.5;margin:-6px 0 16px">Signing up is only for these story emails — every article on this site stays free to read, no account needed.</p>
+<div id="mlb2-49333038" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49333038">
+      <div class="ml-form-align-center ">
+        <div class="ml-form-embedWrapper embedForm">
+
+          <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/subscribe" data-code="" method="post" target="_blank">
+              <div class="ml-form-formContent">
+
+                  <div class="ml-form-fieldRow ml-last-item">
+                    <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+
+                      <!-- input -->
+                      <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Email" autocomplete="email">
+                      <!-- /input -->
+
+                    </div>
+                  </div>
+
+              </div>
+
+<div class="ml-form-recaptcha ml-validate-required" style="float: left;">
+                <style type="text/css">
+  .ml-form-recaptcha {
+    margin-bottom: 20px;
+  }
+
+  .ml-form-recaptcha.ml-error iframe {
+    border: solid 1px #ff0000;
+  }
+
+  @media screen and (max-width: 480px) {
+    .ml-form-recaptcha {
+      width: 220px!important
+    }
+    .g-recaptcha {
+      transform: scale(0.78);
+      -webkit-transform: scale(0.78);
+      transform-origin: 0 0;
+    }
+  }
+</style>
+  <script src="https://www.google.com/recaptcha/api.js"></script>
+  <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+</div>
+
+              <input type="hidden" name="ml-submit" value="1">
+
+              <div class="ml-form-embedSubmit">
+
+                  <button type="submit" class="primary">Join free</button>
+
+                <button disabled="disabled" style="display: none;" type="button" class="loading">
+                  <div class="ml-form-embedSubmitLoad"></div>
+                  <span class="sr-only">Loading...</span>
+                </button>
+              </div>
+
+              <input type="hidden" name="anticsrf" value="true">
+            </form>
+          </div>
+
+          <div class="ml-form-successBody row-success" style="display: none">
+
+            <div class="ml-form-successContent">
+
+                <p class="ml-success-title">Thank you!</p>
+
+                  <p>You have successfully joined our subscriber list.</p>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+<style type="text/css">
+  .gsh-email-card .ml-subscribe-form-49333038 .row-success{display:none}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer{display:block;margin:0;width:100%!important}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-align-center{text-align:left}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper{background-color:transparent!important;border:none!important;display:block!important;width:100%!important;max-width:430px!important}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody{padding:0!important}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent{margin:0 0 14px 0}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input{border-radius:999px!important;padding:12px 16px!important;font-size:14px!important;width:100%!important;box-sizing:border-box}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-recaptcha{margin-bottom:14px;float:none!important}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit{margin:0}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button{background:linear-gradient(90deg,#d4a017,#f0b429)!important;color:#231a05!important;border-radius:999px!important;padding:12px 22px!important;font-size:14px!important;font-weight:700!important;width:100%!important}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent .ml-success-title{color:#fff!important;font-size:22px!important}
+  .gsh-email-card #mlb2-49333038.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p{color:#b9c9da!important}
+</style>
+<script>
+    function ml_webform_success_49333038() {
+      var $ = ml_jQuery || jQuery;
+      $('.ml-subscribe-form-49333038 .row-success').show();
+      $('.ml-subscribe-form-49333038 .row-form').hide();
+    }
+      </script>
+
+      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+        <script>
+            fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/takel")
+        </script>
+
+<h2>Sources &amp; Further Reading</h2>
+    <ul>
+      <li>Wang, R. et al. — <a href="https://www.nature.com/articles/s41592-026-03376-4" target="_blank" rel="noopener noreferrer">Neural spectral prediction for structure annotation with tandem mass spectrometry, Nature Methods (December 9, 2026)</a></li>
+      <li>MIT Schwarzman College of Computing — <a href="https://computing.mit.edu/news/a-better-way-to-identify-unknown-molecules/" target="_blank" rel="noopener noreferrer">A better way to identify unknown molecules (December 10, 2026)</a></li>
+    </ul>
+  </div>
+  <h2 style="font:bold 22px Georgia,serif;color:var(--navy);margin:34px 0 4px">Related articles</h2>
+  <div class="more-grid">
+      <a class="more-card" href="robots-report-for-work.html">
+        <span class="category cat-AITech">AI &amp; Technology</span>
+        <h3>Robots Report for Work: The Machines Joining the Workforce</h3>
+        <p>More than 4 million industrial robots now work in factories and warehouses, and humanoids are clocking in for the first time. What this means for human jobs.</p>
+        <span class="go">Read Article &rarr;</span>
+      </a>
+      <a class="more-card" href="how-ai-chatbots-work.html">
+        <span class="category cat-AITech">AI &amp; Technology</span>
+        <h3>How AI Chatbots Work: Inside the Machine</h3>
+        <p>Chatbots like ChatGPT feel like they understand you — inside, a language model is predicting one token at a time. How tokens and training create conversation.</p>
+        <span class="go">Read Article &rarr;</span>
+      </a>
+      <a class="more-card" href="quantum-computing-explained.html">
+        <span class="category cat-AITech">AI &amp; Technology</span>
+        <h3>Quantum Computing Explained: Beyond Bits</h3>
+        <p>Quantum computers use qubits that can be 0 and 1 at once. Google's Willow and Microsoft's Majorana 1 made 2024–25 a turning point. What they can and cannot do.</p>
+        <span class="go">Read Article &rarr;</span>
+      </a>
+      <a class="more-card" href="kessler-syndrome-space-junk.html">
+        <span class="category cat-Space">Space</span>
+        <h3>Space Is Full: The Kessler Syndrome Explained</h3>
+        <p>Tens of thousands of dead satellites and fragments circle Earth at bullet speed. One collision could start a chain reaction.</p>
+        <span class="go">Read Article &rarr;</span>
+      </a>
+  </div>
+<p><a href="../ai-technology.html">More AI &amp; Technology stories &rarr;</a></p>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">GLOBAL SOCIAL HUB</div>
+      <p>Curiosity &middot; Context &middot; Credible Sources</p>
+    </div>
+    <div>
+      <strong>Explore the world with us.</strong>
+      <p>Space &middot; Science &middot; AI &middot; Technology &middot; World News</p>
+    </div>
+    <div>&copy; <span id="year"></span> Global Social Hub</div>
+  </div>
+  <div class="footer-bottom">
+    Informative stories and links to original sources.<br><br>
+    <a href="../about.html">About Us</a> &nbsp;&middot;&nbsp; <a href="../privacy-policy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="../terms.html">Terms &amp; Disclaimer</a> &nbsp;&middot;&nbsp; <a href="../contact.html">Contact</a>
+    <br><br>
+    Follow our Facebook page: <a href="https://www.facebook.com/profile.php?id=61590741833588" target="_blank" rel="noopener noreferrer">Global Social Hub</a> &mdash; daily space, science and AI videos.
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
