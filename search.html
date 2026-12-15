@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search | Global Social Hub</title>
+<meta name="description" content="Search Global Social Hub articles on space, science, discoveries, AI, technology and world news.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+:root{--navy:#101d30;--navy2:#172d49;--blue:#24547e;--red:#d94b52;--gold:#e9b85d;--paper:#f4f6f9;--ink:#172436;--muted:#68788c;--line:#e3e9f0;--radius:13px}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}.topline{height:4px;background:linear-gradient(90deg,var(--red),var(--gold),#3679a7)}
+header{background:var(--navy);color:#fff}.header-inner{max-width:1240px;margin:auto;padding:22px 24px}
+.brand{font:bold clamp(24px,3.5vw,33px)/1.1 Georgia,serif}.brand-accent{color:var(--gold)}
+.tagline{margin-top:5px;color:#bdcbd9;font-size:10.5px;letter-spacing:1.2px}
+.nav-wrap{background:var(--navy2)}nav{max-width:1240px;margin:auto;padding:0 24px;display:flex;gap:4px;overflow-x:auto}
+nav a{color:#d7e2ed;font-size:13.5px;font-weight:600;padding:13px 12px;white-space:nowrap}
+main{max-width:860px;margin:auto;padding:34px 24px 55px}
+h1{font:bold clamp(28px,4.4vw,40px)/1.18 Georgia,serif;color:var(--navy);margin:0 0 8px}
+.lede{color:var(--muted);margin:0 0 22px}
+.search-row{display:flex;gap:10px;flex-wrap:wrap}
+.search-row input{flex:1;min-width:220px;background:#fff;border:1px solid #d5dee8;border-radius:8px;padding:14px 16px;font-size:16px;color:var(--ink)}
+.search-row input:focus{outline:3px solid #24547e20;border-color:var(--blue)}
+.search-row button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:14px 22px;font-size:15px;font-weight:700;cursor:pointer}
+#status{color:var(--muted);font-size:13.5px;margin:16px 0 4px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:14px;box-shadow:0 5px 22px rgba(16,29,48,.07)}
+.result:hover{transform:translateY(-2px)}
+.cat{display:inline-block;padding:5px 10px;border-radius:4px;font-size:10.5px;font-weight:bold;letter-spacing:.7px;text-transform:uppercase;color:#1c5682;background:#e8f1f9}
+.result h2{font:bold 19px/1.3 Georgia,serif;color:var(--navy);margin:9px 0 6px}
+.result p{color:#59697c;font-size:14px;margin:0}
+footer{background:var(--navy);color:#d9e4f0;padding:34px 24px;font-size:13px}
+.footer-inner{max-width:1240px;margin:auto}
+@media(max-width:640px){main{padding:26px 17px 45px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="header-inner">
+  <div class="brand">Global Social <span class="brand-accent">Hub</span></div>
+  <div class="tagline">SPACE &middot; SCIENCE &middot; DISCOVERIES &middot; AI &amp; TECHNOLOGY &middot; WORLD NEWS</div>
+</div></header>
+<div class="nav-wrap"><nav aria-label="Main navigation">
+  <a href="index.html">Home</a><a href="space.html">Space</a><a href="science.html">Science</a>
+  <a href="discoveries.html">Discoveries</a><a href="ai-technology.html">AI &amp; Technology</a>
+  <a href="world-news.html">World News</a><a href="about.html">About</a>
+</nav></div>
+<main>
+  <h1>Search our articles</h1>
+  <p class="lede">Search every Global Social Hub story by topic — try &ldquo;black hole&rdquo;, &ldquo;Moon&rdquo; or &ldquo;chatbots&rdquo;.</p>
+  <form class="search-row" id="search-form" role="search">
+    <input type="search" id="q" name="q" placeholder="Search articles..." aria-label="Search articles" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  <p id="status" aria-live="polite"></p>
+  <div id="results"></div>
+</main>
+<footer><div class="footer-inner"><strong>GLOBAL SOCIAL HUB</strong><br>Curiosity &middot; Context &middot; Credible Sources</div></footer>
+<script>
+"use strict";
+function normalize(s){return (s||"").toLowerCase().replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();}
+function searchArticles(index, query){
+  var terms = normalize(query).split(" ").filter(Boolean);
+  if(!terms.length) return [];
+  var scored = [];
+  index.forEach(function(item){
+    var title = normalize(item.title), cat = normalize(item.category),
+        desc = normalize(item.description),
+        keys = normalize((item.keywords||[]).join(" ")),
+        heads = normalize((item.headings||[]).join(" "));
+    var hay = title+" "+cat+" "+desc+" "+keys+" "+heads, score = 0, ok = true;
+    terms.forEach(function(term){
+      if(hay.indexOf(term) === -1){ ok = false; return; }
+      if(title.indexOf(term) !== -1) score += 5;
+      if(keys.indexOf(term) !== -1) score += 3;
+      if(cat.indexOf(term) !== -1) score += 2;
+      if(heads.indexOf(term) !== -1) score += 2;
+      if(desc.indexOf(term) !== -1) score += 1;
+    });
+    if(ok) scored.push({item:item, score:score});
+  });
+  scored.sort(function(a,b){ return b.score - a.score || a.item.title.localeCompare(b.item.title); });
+  return scored.map(function(s){ return s.item; });
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { searchArticles: searchArticles, normalize: normalize };
+} else {
+  var input = document.getElementById("q"), status = document.getElementById("status"),
+      results = document.getElementById("results"), INDEX = [];
+  function esc(s){ var d=document.createElement("div"); d.textContent=s||""; return d.innerHTML; }
+  function run(){
+    var q = input.value.trim();
+    if(!q){ status.textContent = INDEX.length ? INDEX.length + " articles ready to search." : ""; results.innerHTML=""; return; }
+    var hits = searchArticles(INDEX, q);
+    status.textContent = hits.length ? hits.length + (hits.length===1?" article":" articles") + " found for \u201C" + q + "\u201D."
+                                      : "No articles found for \u201C" + q + "\u201D. Try a shorter word, like \u201CMoon\u201D or \u201Cocean\u201D.";
+    results.innerHTML = hits.map(function(h){
+      return '<a class="result" href="'+esc(h.url)+'"><span class="cat">'+esc(h.category)+'</span>'
+           + '<h2>'+esc(h.title)+'</h2><p>'+esc(h.description)+'</p></a>';
+    }).join("");
+  }
+  fetch("search-index.json").then(function(r){ return r.json(); }).then(function(data){
+    INDEX = data;
+    var q = new URLSearchParams(location.search).get("q");
+    if(q) input.value = q;
+    run();
+  }).catch(function(){
+    status.textContent = "Search could not load the article index. Please browse the categories above instead.";
+  });
+  input.addEventListener("input", run);
+  document.getElementById("search-form").addEventListener("submit", function(e){ e.preventDefault(); run(); });
+}
+</script>
+</body>
+</html>
