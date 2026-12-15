@@ -118,6 +118,38 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   "dateModified": "2026-11-26"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does my phone need four satellites, not three?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three satellites can narrow your position to two possible points, but that assumes your receiver's clock is perfect — and a phone clock is not. An error of one millionth of a second becomes a position error of about 1,000 feet. The fourth satellite provides the extra information needed to solve for that clock error at the same time as latitude, longitude and altitude. So every fix is really four answers at once: three for place, and one for time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is it, really?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under open sky, a GPS-enabled smartphone is typically accurate to within about 16 feet, according to GPS.gov. The newest GPS III satellites improve on the previous generation with roughly three times better accuracy and eight times better resistance to jamming, and their L1C civil signal is designed to work smoothly alongside Europe's Galileo and other systems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is relativity really involved?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and not as a curiosity. Because the satellites move fast and sit in weaker gravity, their clocks gain about 38 millionths of a second per day compared with clocks on the ground. Left uncorrected, that drift would throw positions off by roughly 6 miles a day. Engineers build the correction in, which is why the blue dot on your phone is also a daily, pocket-sized demonstration that relativity describes the real world."
+      }
+    }
+  ]
+}
+</script>
 <style>
 /* ===== Mobile premium pass — 2026-11-30 ===== */
 @media (max-width:700px){
