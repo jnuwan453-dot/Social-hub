@@ -6,7 +6,7 @@
     <description>Science, space and technology — explained in plain English.</description>
     <language>en-us</language>
     <ns0:link href="https://theglobalsocialhub.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 20:05:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:14:44 +0000</lastBuildDate>
     <image>
       <url>https://theglobalsocialhub.com/home-banner.webp</url>
       <title>Global Social Hub</title>
@@ -1107,7 +1107,8 @@
 &lt;p&gt;It is tempting to picture superposition as a machine trying every possible answer at the same time, but that is not quite what happens. A quantum calculation has to be arranged so that the paths leading toward wrong answers cancel one another out, while the paths leading toward useful answers reinforce one another. That careful choreography is why quantum computers are expected to excel at particular kinds of problems, such as modeling molecules, rather than at everything a laptop already does well. It also explains why simply adding qubits is not enough. Each added qubit brings more computing power, but it also brings more chances for heat, vibration or stray electromagnetic noise to disturb the calculation. The contest described above is therefore really two contests at once: building larger systems, and keeping those systems reliable long enough to finish meaningful work.&lt;/p&gt;
 &lt;h2&gt;Questions readers ask&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Does Willow's benchmark mean useful quantum computing has arrived?&lt;/strong&gt; No. As noted above, that benchmark was a contrived test rather than a practical task. Its importance lies in the separate error-correction result: larger grids of qubits produced fewer errors, which is the behavior a future large machine would need.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why do the two approaches matter?&lt;/strong&gt; Google's route spreads one dependable logical qubit across many physical qubits and corrects errors as they occur. Microsoft's route tries to make the qubit itself more resistant to local noise. Both aim at the same destination — a machine whose answers can be trusted — but they place the burden in different parts of the design.&lt;/p&gt;</ns1:encoded>
+&lt;p&gt;&lt;strong&gt;Why do the two approaches matter?&lt;/strong&gt; Google's route spreads one dependable logical qubit across many physical qubits and corrects errors as they occur. Microsoft's route tries to make the qubit itself more resistant to local noise. Both aim at the same destination — a machine whose answers can be trusted — but they place the burden in different parts of the design.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How cold are quantum processors kept?&lt;/strong&gt; Quantum processors are kept within a few hundredths of a degree of absolute zero — colder than deep space — to protect their fragile states.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://theglobalsocialhub.com/quantum-hook.webp" medium="image"/>
       <enclosure url="https://theglobalsocialhub.com/quantum-hook.webp" length="69256" type="image/webp"/>
     </item>
@@ -1211,7 +1212,8 @@
 &lt;p&gt;The one-light-day milestone is more than a record for the history books. It changes what operating Voyager 1 actually means. A question sent from Earth now needs a full day to arrive, and the answer needs another day to come back, so even the simplest exchange takes about two days. There is no possibility of reacting quickly if something unexpected happens aboard the spacecraft. Engineers must plan commands carefully, send them into the dark, and then wait to learn whether the spacecraft understood and carried them out. That delay also gives extra weight to the recent period in which Voyager 1 sent only a basic carrier signal. A carrier signal can show that a transmitter is alive, but it is not the same as receiving the rich science measurements the mission exists to return. Restoring useful data, as engineers managed after the computer fault in 2023 and 2024, is therefore the real measure of success.&lt;/p&gt;
 &lt;h2&gt;Questions readers ask&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Why were the cameras switched off?&lt;/strong&gt; To save power. With the nuclear power source losing about 4 watts every year, NASA has had to choose which instruments and heaters matter most, keeping the essentials running for as long as possible.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What happens when the power finally runs out?&lt;/strong&gt; Voyager 1 will stop answering, but it will keep traveling. The Golden Record will remain aboard, carrying greetings in 55 languages, music and images of Earth into interstellar space long after the spacecraft itself has fallen silent.&lt;/p&gt;</ns1:encoded>
+&lt;p&gt;&lt;strong&gt;What happens when the power finally runs out?&lt;/strong&gt; Voyager 1 will stop answering, but it will keep traveling. The Golden Record will remain aboard, carrying greetings in 55 languages, music and images of Earth into interstellar space long after the spacecraft itself has fallen silent.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;When did Voyager 1 become one full light-day from Earth?&lt;/strong&gt; On November 18, 2026, it became the first spacecraft one full light-day from Earth — its radio signal now takes a full 24 hours to reach us, one way.&lt;/p&gt;</ns1:encoded>
       <ns2:content url="https://theglobalsocialhub.com/voyager-hook.webp" medium="image"/>
       <enclosure url="https://theglobalsocialhub.com/voyager-hook.webp" length="141038" type="image/webp"/>
     </item>
