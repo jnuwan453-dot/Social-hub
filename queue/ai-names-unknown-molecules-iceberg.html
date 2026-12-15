@@ -127,6 +127,54 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
     });
   });
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does ICEBERG 2.0 identify a molecule on its own?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It ranks candidate structures by simulating how each would fragment. Scientists still confirm the answer with a pure standard or other measurements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the NIST'20 benchmark, the correct structure was its first pick 40 percent of the time and in its top 10 up to 92 percent of the time. On the harder MassSpecGym benchmark, it ranked the correct structure first 42 percent of the time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the \"dark metabolome\"?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The large share of small molecules measured in biological samples that match nothing in reference libraries, so they remain unidentified."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can it find pollutants?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the paper it identified carbendazim, a breakdown product of the pesticide thiophanate methyl, accumulating in dark water \u2014 later confirmed with a lab standard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the model open?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The authors describe ICEBERG as open source and readily accessible to the research community, so other labs can build it into their own identification pipelines."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="topline"></div>
@@ -319,7 +367,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       <li>MIT Schwarzman College of Computing — <a href="https://computing.mit.edu/news/a-better-way-to-identify-unknown-molecules/" target="_blank" rel="noopener noreferrer">A better way to identify unknown molecules (December 10, 2026)</a></li>
     </ul>
   </div>
-  <h2 style="font:bold 22px Georgia,serif;color:var(--navy);margin:34px 0 4px">More From Global Social Hub</h2>
+  <h2 style="font:bold 22px Georgia,serif;color:var(--navy);margin:34px 0 4px">Related articles</h2>
   <div class="more-grid">
       <a class="more-card" href="robots-report-for-work.html">
         <span class="category cat-AITech">AI &amp; Technology</span>
@@ -346,6 +394,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
         <span class="go">Read Article &rarr;</span>
       </a>
   </div>
+<p><a href="../ai-technology.html">More AI &amp; Technology stories &rarr;</a></p>
 </main>
 <footer>
   <div class="footer-inner">
