@@ -485,5 +485,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
     "approval_note": "Dec 18 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:17 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-19",
+    "display_date": "December 19, 2026",
+    "file": "what-is-a-black-hole.html",
+    "title": "What Is a Black Hole? The Point of No Return, Explained",
+    "card_category": "Space",
+    "card_text": "A black hole is where gravity wins completely: past its event horizon, nothing escapes, not even light. How they form, the ones we have photographed, and what falling in would really be like.",
+    "image": "https://theglobalsocialhub.com/black-hole-hook.webp",
+    "image_alt": "Illustration of a black hole with a glowing orange accretion disk bending light around its dark shadow, with the words What Is a Black Hole?",
+    "read_time": 7,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-15",
+    "approval_note": "Dec 19 FIRST article. First evergreen explainer. Nuwan reviewed hero + title in chat and said Ok, queue both, 2026-12-15 Asia/Colombo."
   }
 ]
