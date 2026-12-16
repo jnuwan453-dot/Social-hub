@@ -1,12 +1,75 @@
 [
   {
-    "title": "Clearest evidence yet of Milky Way's last 'galactic firework'",
-    "summary": "Around 11 billion years ago, the Milky Way experienced one of the most dramatic events in its history: a collision with another galaxy known as Gaia-Sausage-Enceladus. Now, a new study published in Monthly Notices of the Royal Astronomical Society has uncovered evidence that this ancient impact triggered a spectacular but short-lived burst of star formation at the heart of our galaxy.",
-    "url": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/clearest-evidence-yet-2.jpg",
+    "title": "Underground CO₂ storage models can miss mixing effects that skew predictions",
+    "summary": "If we succeed in capturing CO₂, what do we do with it? This is one of the big questions for the future of our planet's climate. Can CO₂ be stored safely underground over geological time scales? Many numerical models have been developed to address this question—but Marco De Paoli from TU Wien has shown that many of them can yield inaccurate results. They rely on simplifications and approximations that can significantly affect the outcome.",
+    "url": "https://phys.org/news/2026-12-underground-storage-effects-skew.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/co-storage-more-accura.jpg",
     "source": "Phys.org",
     "category": "Space",
-    "published": "2026-12-16T17:00:06+00:00"
+    "published": "2026-12-16T23:20:06+00:00"
+  },
+  {
+    "title": "Semiconductor technology heads into space aboard new European weather satellite",
+    "summary": "The European weather satellite Metop-SGB1 is set to launch in the coming days, carrying advanced semiconductor components developed and manufactured at Chalmers University of Technology. The technology will help collect vital data about Earth's atmosphere, contributing to more accurate weather forecasts and a better understanding of climate change.",
+    "url": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-semiconductor-tech.jpg",
+    "source": "Phys.org",
+    "category": "AI & Technology",
+    "published": "2026-12-16T23:10:02+00:00"
+  },
+  {
+    "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+    "summary": "D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
+    "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=1024&h=1002&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-16T23:03:19+00:00"
+  },
+  {
+    "title": "New alien animal species becomes established in New Caledonia at a rate of over one per month",
+    "summary": "A study led by scientists from UMR IMBE (IRD), UMR ISYEB and PatriNat (French National Museum of Natural History) traces the arrival of alien fauna in New Caledonia since the end of the 19th century. Published in NeoBiota, it is the first analysis of its kind for a French territory. It shows that the rate of introductions, which are almost always unintentional, keeps accelerating and assesses the effort needed to meet the target set by the Kunming-Montreal Global Biodiversity Framework.",
+    "url": "https://phys.org/news/2026-12-alien-animal-species-caledonia-month.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/biological-invasions-i.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-16T22:50:01+00:00"
+  },
+  {
+    "title": "How many gigantic sandworms exist in Dune? Seismology has an answer",
+    "summary": "Seismology, the study of how vibrations travel, can reveal tsunamis on Earth or interiors of distant planets—now a UCL-led team has used it to estimate the number of sandworms on a fictional planet.",
+    "url": "https://phys.org/news/2026-12-gigantic-sandworms-dune-seismology.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dune.jpg",
+    "source": "Phys.org",
+    "category": "Space",
+    "published": "2026-12-16T22:40:06+00:00"
+  },
+  {
+    "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+    "summary": "SVS Science Scientific Visualization NASA’s Roman Space Telescope SVS Home SVS Galleries SVS Search FAQ 4 min read NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel! HOT OFF THE PRESS..",
+    "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=1024&h=557&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-16T21:08:26+00:00"
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+    "source": "TechCrunch",
+    "category": "AI & Technology",
+    "published": "2026-12-16T20:40:00+00:00"
+  },
+  {
+    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+    "summary": "SVS Science Scientific Visualization EIC: BioSCape – Tracking SVS Home SVS Galleries SVS Search FAQ 1 min read EIC: BioSCape – Tracking Biodiversity Using NASA Satellites Show downloads Downloads EIC_BIOSCAPE_3MIN_V7_LowRes.mp4…",
+    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/bioscapes/BIOSCAPE_STILLImage.png?w=1024&h=288&fit=clip",
+    "source": "NASA",
+    "category": "Science",
+    "published": "2026-12-16T18:53:01+00:00"
   },
   {
     "title": "OSIRIS-APEX Sees Earth from a Distance",
@@ -18,33 +81,6 @@
     "published": "2026-12-16T16:45:01+00:00"
   },
   {
-    "title": "'Bioblitz' races to document the coast's hidden life",
-    "summary": "Standing calf-deep in surging tides, scientists working out of Stanford's Hopkins Marine Station collected more than 2,000 specimens representing species from marine algae to tiny worms, amphipods and other invertebrates during a weeklong \"bioblitz\" earlier this month. The field sampling event was part of the California Intertidal Biodiversity DNA Barcode Library Project, a large-scale effort to catalog the diversity of life along the state's 1,100 miles (1,770 kilometers) of coastline.",
-    "url": "https://phys.org/news/2026-12-bioblitz-document-coast-hidden-life.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bioblitz-races-to-docu.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-16T16:40:08+00:00"
-  },
-  {
-    "title": "Babylonian Erra Epic: 120 previously unknown lines discovered",
-    "summary": "Enrique Jiménez, an Assyriologist at Ludwig-Maximilians-Universität in Munich (LMU), has worked alongside Anmar A. Fadhil from the University of Baghdad to discover previously unknown parts of one of the most important literary works of ancient Mesopotamia—the Erra Epic, whose significance is surpassed only by the Epic of Gilgamesh.",
-    "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/babylonian-erra-epic-1.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-16T16:40:01+00:00"
-  },
-  {
-    "title": "How displaced youth navigate pathways to higher education amid uncertainty",
-    "summary": "Experts estimate that, today, over 120 million people worldwide are forcibly displaced by conflict, persecution and other humanitarian crises. For young people growing up in these circumstances, education can serve as a vital lifeline. Beyond academic knowledge, higher education can offer a safe and stable environment and provide a sense of purpose. This enables young people to develop skills and independence, thereby unlocking opportunities for them to build a better future despite the uncertainty surrounding their lives.",
-    "url": "https://phys.org/news/2026-12-displaced-youth-pathways-higher-uncertainty.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-displaced-youth-na.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-16T16:30:01+00:00"
-  },
-  {
     "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
     "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces.",
     "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
@@ -52,33 +88,6 @@
     "source": "NASA",
     "category": "Space",
     "published": "2026-12-16T16:00:54+00:00"
-  },
-  {
-    "title": "Bubble breakthrough: Solution to cold water pollution will help protect fish populations",
-    "summary": "A major engineering project involving UNSW's Water Research Laboratory could transform how Australia manages one of its most damaging—and least understood—river health problems.",
-    "url": "https://phys.org/news/2026-12-breakthrough-solution-cold-pollution-fish.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bubble-breakthrough-so.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-16T16:00:47+00:00"
-  },
-  {
-    "title": "Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet",
-    "summary": "Scientists have discovered a \"chimney\" of Antarctic water that rises in the Atlantic Ocean, releasing cold, nutrient-rich water.",
-    "url": "https://phys.org/news/2026-12-hidden-atlantic-chimney-deep-antarctic.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-discover-ch.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-16T16:00:43+00:00"
-  },
-  {
-    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images",
-    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-16T14:00:00+00:00"
   },
   {
     "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
@@ -124,14 +133,5 @@
     "source": "ScienceDaily",
     "category": "Space",
     "published": "2026-12-16T12:03:20+00:00"
-  },
-  {
-    "title": "LBN 777: the Baby Eagle Nebula",
-    "summary": "From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas.",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=763&h=1024&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-16T05:05:00+00:00"
   }
 ]
