@@ -434,11 +434,12 @@
     "image": "https://theglobalsocialhub.com/whirligig-hook.webp",
     "image_alt": "A glossy black whirligig beetle diving beneath a pond surface at dusk, with the words Gone in a Blink",
     "read_time": 7,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
-    "approval_note": "Dec 17 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
+    "approval_note": "Dec 17 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo.",
+    "published_on": "2026-12-17"
   },
   {
     "date": "2026-12-17",
@@ -450,11 +451,12 @@
     "image": "https://theglobalsocialhub.com/cooling-hook.webp",
     "image_alt": "City rooftops at dusk covered with air-conditioning units and solar panels, with the words Cooling Just Passed Heating",
     "read_time": 7,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
-    "approval_note": "Dec 17 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
+    "approval_note": "Dec 17 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo.",
+    "published_on": "2026-12-17"
   },
   {
     "date": "2026-12-18",
