@@ -1,21 +1,66 @@
 [
   {
-    "title": "Underground CO₂ storage models can miss mixing effects that skew predictions",
-    "summary": "If we succeed in capturing CO₂, what do we do with it? This is one of the big questions for the future of our planet's climate. Can CO₂ be stored safely underground over geological time scales? Many numerical models have been developed to address this question—but Marco De Paoli from TU Wien has shown that many of them can yield inaccurate results. They rely on simplifications and approximations that can significantly affect the outcome.",
-    "url": "https://phys.org/news/2026-12-underground-storage-effects-skew.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/co-storage-more-accura.jpg",
-    "source": "Phys.org",
+    "title": "Geminids Between Winter Walnut Trees",
+    "summary": "Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13.",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Gemiìnidas.jpeg?w=1024&fit=clip",
+    "source": "NASA",
     "category": "Space",
-    "published": "2026-12-16T23:20:06+00:00"
+    "published": "2026-12-17T05:05:00+00:00"
   },
   {
-    "title": "Semiconductor technology heads into space aboard new European weather satellite",
-    "summary": "The European weather satellite Metop-SGB1 is set to launch in the coming days, carrying advanced semiconductor components developed and manufactured at Chalmers University of Technology. The technology will help collect vital data about Earth's atmosphere, contributing to more accurate weather forecasts and a better understanding of climate change.",
-    "url": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-semiconductor-tech.jpg",
+    "title": "Terra’s Parting Shot",
+    "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere",
+    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&h=682&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-17T05:00:00+00:00"
+  },
+  {
+    "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+    "summary": "When you receive an RNA vaccine, the RNA is packaged in lipid nanoparticles (LNPs). The distribution of RNA among individual particles and its arrangement within them can influence how LNPs interact with cells and release their RNA. Even LNPs made with the same ingredients can differ in their internal structures and the amount of RNA they carry. The method used to mix RNA and lipids during preparation may contribute to these variations, making it an important factor in controlling the quality of RNA-loaded LNPs.",
+    "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/improving-the-consiste.jpg",
     "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-17T04:20:01+00:00"
+  },
+  {
+    "title": "What's killing Pacific Northwest's tree of life? Discovery helps explain the decline of yellow cedar",
+    "summary": "Indigenous people in the Pacific Northwest call it the Tree of Life. Economically, the yellow cedar is one of Canada's most prized lumber commodities, and for decades researchers have watched its decline without understanding why reduced snowpack caused by climate change was killing off this species of tree.",
+    "url": "https://phys.org/news/2026-12-pacific-northwest-tree-life-discovery.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/whats-killing-pacific-1.jpg",
+    "source": "Phys.org",
+    "category": "Discoveries",
+    "published": "2026-12-17T03:50:02+00:00"
+  },
+  {
+    "title": "AI helps map 180 million acres of Western Canada to test farming practices",
+    "summary": "At the University of Saskatchewan (USask), researchers at the Nutrien Digital Agriculture Centre are mapping 180 million acres (73 million hectares) of Western Canada in increments of just three meters (10 feet). They're capturing detailed information not only about where crops are grown but also about the soils, vegetation, water tables, weather patterns and surrounding ecosystems, including wildlife and plants, that influence agricultural productivity and sustainability.",
+    "url": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/seeding-resilience-in.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-17T03:20:02+00:00"
+  },
+  {
+    "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
+    "summary": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a new study revealed that they can link up directly or through an \"antenna bridge.\" In photosynthetic systems, antennas are light-harvesting structures consisting of pigments, such as chlorophyll, associated with proteins.",
+    "url": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-reveal-supr.jpg",
+    "source": "Phys.org",
+    "category": "Discoveries",
+    "published": "2026-12-17T03:00:01+00:00"
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI…",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+    "source": "TechCrunch",
     "category": "AI & Technology",
-    "published": "2026-12-16T23:10:02+00:00"
+    "published": "2026-12-17T00:21:58+00:00"
   },
   {
     "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
@@ -25,24 +70,6 @@
     "source": "NASA",
     "category": "Space",
     "published": "2026-12-16T23:03:19+00:00"
-  },
-  {
-    "title": "New alien animal species becomes established in New Caledonia at a rate of over one per month",
-    "summary": "A study led by scientists from UMR IMBE (IRD), UMR ISYEB and PatriNat (French National Museum of Natural History) traces the arrival of alien fauna in New Caledonia since the end of the 19th century. Published in NeoBiota, it is the first analysis of its kind for a French territory. It shows that the rate of introductions, which are almost always unintentional, keeps accelerating and assesses the effort needed to meet the target set by the Kunming-Montreal Global Biodiversity Framework.",
-    "url": "https://phys.org/news/2026-12-alien-animal-species-caledonia-month.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/biological-invasions-i.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-16T22:50:01+00:00"
-  },
-  {
-    "title": "How many gigantic sandworms exist in Dune? Seismology has an answer",
-    "summary": "Seismology, the study of how vibrations travel, can reveal tsunamis on Earth or interiors of distant planets—now a UCL-led team has used it to estimate the number of sandworms on a fictional planet.",
-    "url": "https://phys.org/news/2026-12-gigantic-sandworms-dune-seismology.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dune.jpg",
-    "source": "Phys.org",
-    "category": "Space",
-    "published": "2026-12-16T22:40:06+00:00"
   },
   {
     "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
@@ -99,15 +126,6 @@
     "published": "2026-12-16T13:16:11+00:00"
   },
   {
-    "title": "NASA’s Hubble Catches an Exploding Star",
-    "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-16T13:06:22+00:00"
-  },
-  {
     "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
     "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age.",
     "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
@@ -115,23 +133,5 @@
     "source": "ScienceDaily",
     "category": "Discoveries",
     "published": "2026-12-16T12:38:32+00:00"
-  },
-  {
-    "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-    "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-    "image": "https://www.sciencedaily.com/images/1920/carbonized-papyrus-scroll.webp",
-    "source": "ScienceDaily",
-    "category": "AI & Technology",
-    "published": "2026-12-16T12:15:43+00:00"
-  },
-  {
-    "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-    "summary": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-    "image": "https://www.sciencedaily.com/images/1920/hubble-galactic-bulge.webp",
-    "source": "ScienceDaily",
-    "category": "Space",
-    "published": "2026-12-16T12:03:20+00:00"
   }
 ]
