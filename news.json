@@ -1,5 +1,41 @@
 [
   {
+    "title": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
+    "summary": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray emission. But there are also inactive, nonaccreting or \"dormant\" black holes. These black holes are expected to outnumber the X-ray binary black holes, but far fewer have been found because they emit little to no light. Their presence can be inferred only from the gravitational tug they exert on their companions.",
+    "url": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/heaviest-known-sleepin.jpg",
+    "source": "Phys.org",
+    "category": "Space",
+    "published": "2026-12-17T12:40:04+00:00"
+  },
+  {
+    "title": "Could coral mucus be the secret to protecting reefs?",
+    "summary": "Hawaiʻi's coral reefs face growing threats from warming oceans, pollution and disease. Understanding how corals naturally protect themselves could help scientists better understand their health and resilience.",
+    "url": "https://phys.org/news/2026-12-coral-mucus-secret-reefs.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-coral-mucus-be-t.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-17T12:20:01+00:00"
+  },
+  {
+    "title": "The NIMO series makes AI more accessible in materials development",
+    "summary": "A research team from NIMS has expanded the NIMO software series, which was developed in Japan and supports materials development from experimental planning to execution. In addition to conventional numerical data–based exploration, NIMO now uses a large language model (LLM) to propose which candidate experimental conditions to test next based on research objectives, past experimental results and text-based evaluations.",
+    "url": "https://phys.org/news/2026-12-nimo-series-ai-accessible-materials.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-nimo-series-makes.jpg",
+    "source": "Phys.org",
+    "category": "AI & Technology",
+    "published": "2026-12-17T12:10:01+00:00"
+  },
+  {
+    "title": "Scientists warn coral reefs on brink of new bleaching event",
+    "summary": "The world's fragile coral reefs are expected to suffer another damaging bleaching event as climate change and El Niño collide to drive ocean temperatures skyward, scientists warned Thursday. The global bleaching episode is predicted to affect more than 90% of tropical coral reefs off Australia and across Asia and Africa during the next six months.",
+    "url": "https://phys.org/news/2026-12-scientists-coral-reefs-brink-event.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/major-global-coral-ble.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-17T10:21:11+00:00"
+  },
+  {
     "title": "Geminids Between Winter Walnut Trees",
     "summary": "Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13.",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
@@ -16,42 +52,6 @@
     "source": "NASA",
     "category": "Space",
     "published": "2026-12-17T05:00:00+00:00"
-  },
-  {
-    "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
-    "summary": "When you receive an RNA vaccine, the RNA is packaged in lipid nanoparticles (LNPs). The distribution of RNA among individual particles and its arrangement within them can influence how LNPs interact with cells and release their RNA. Even LNPs made with the same ingredients can differ in their internal structures and the amount of RNA they carry. The method used to mix RNA and lipids during preparation may contribute to these variations, making it an important factor in controlling the quality of RNA-loaded LNPs.",
-    "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/improving-the-consiste.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-17T04:20:01+00:00"
-  },
-  {
-    "title": "What's killing Pacific Northwest's tree of life? Discovery helps explain the decline of yellow cedar",
-    "summary": "Indigenous people in the Pacific Northwest call it the Tree of Life. Economically, the yellow cedar is one of Canada's most prized lumber commodities, and for decades researchers have watched its decline without understanding why reduced snowpack caused by climate change was killing off this species of tree.",
-    "url": "https://phys.org/news/2026-12-pacific-northwest-tree-life-discovery.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/whats-killing-pacific-1.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-17T03:50:02+00:00"
-  },
-  {
-    "title": "AI helps map 180 million acres of Western Canada to test farming practices",
-    "summary": "At the University of Saskatchewan (USask), researchers at the Nutrien Digital Agriculture Centre are mapping 180 million acres (73 million hectares) of Western Canada in increments of just three meters (10 feet). They're capturing detailed information not only about where crops are grown but also about the soils, vegetation, water tables, weather patterns and surrounding ecosystems, including wildlife and plants, that influence agricultural productivity and sustainability.",
-    "url": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/seeding-resilience-in.jpg",
-    "source": "Phys.org",
-    "category": "Science",
-    "published": "2026-12-17T03:20:02+00:00"
-  },
-  {
-    "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
-    "summary": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a new study revealed that they can link up directly or through an \"antenna bridge.\" In photosynthetic systems, antennas are light-harvesting structures consisting of pigments, such as chlorophyll, associated with proteins.",
-    "url": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-reveal-supr.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-17T03:00:01+00:00"
   },
   {
     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
