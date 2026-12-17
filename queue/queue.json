@@ -505,5 +505,73 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-15",
     "approval_note": "Dec 19 FIRST article. First evergreen explainer. Nuwan reviewed hero + title in chat and said Ok, queue both, 2026-12-15 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-19",
+    "display_date": "December 19, 2026",
+    "file": "west-tokamak-39-minute-plasma-record.html",
+    "title": "39 Minutes of Artificial Sun: France's Fusion Machine Just Broke a World Record",
+    "card_category": "Science",
+    "card_text": "France's WEST tokamak held a plasma near 72 million °F for 38 minutes 42 seconds — a world record for energy injected into a fusion plasma.",
+    "image": "https://theglobalsocialhub.com/west-tokamak-hook.webp",
+    "image_alt": "Illustration of a glowing orange plasma ring inside a tokamak fusion reactor chamber, with the words 39 Minutes of Artificial Sun",
+    "read_time": 5,
+    "status": "queued",
+    "approved": false
+  },
+  {
+    "date": "2026-12-20",
+    "display_date": "December 20, 2026",
+    "file": "webb-orion-possible-exomoons-young-worlds.html",
+    "title": "Webb May Have Found the First Moons Beyond Our Solar System",
+    "card_category": "Space",
+    "card_text": "Webb spotted three possible exomoons around a young world in Orion, plus planets that flare like stars. The candidates are unconfirmed — here is the evidence.",
+    "image": "https://theglobalsocialhub.com/webb-exomoons-hook.webp",
+    "image_alt": "Illustration of a young giant planet with three small moons silhouetted against the glowing gas clouds of the Orion Nebula, with the words First Moons Beyond Our Solar System?",
+    "read_time": 5,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-17",
+    "approval_note": "Dec 20 article (slot kept as is). Nuwan reviewed hero + title in chat and said Ok 2026-12-17 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-20",
+    "display_date": "December 20, 2026",
+    "file": "dubai-solar-battery-record-low-price.html",
+    "title": "Solar Power After Sunset for 2.5 Cents: Dubai Just Set a World Record",
+    "card_category": "World News",
+    "card_text": "Dubai picked Masdar for 3.2 GW of solar plus 9.6 GWh of batteries at a record-low 2.485 cents per kWh. Why storage changes the solar story.",
+    "image": "https://theglobalsocialhub.com/dubai-solar-hook.webp",
+    "image_alt": "Aerial view of a vast desert solar farm at golden sunset with rows of battery storage containers and the distant Dubai skyline, with the words Solar After Sunset: 2.5 cents",
+    "read_time": 5,
+    "status": "queued",
+    "approved": false
+  },
+  {
+    "date": "2026-12-21",
+    "display_date": "December 21, 2026",
+    "file": "kodiak-driverless-ikea-trucks-texas.html",
+    "title": "Nobody in the Cab: IKEA Freight Now Rolls Driverless Across Texas",
+    "card_category": "AI & Technology",
+    "card_text": "Kodiak AI now hauls IKEA freight driverless between Dallas and Houston at night, with no one in the cab. How the Texas run works — and its honest limits.",
+    "image": "https://theglobalsocialhub.com/kodiak-truck-hook.webp",
+    "image_alt": "Illustration of a generic semi truck with an empty cab driving on a Texas interstate at night, headlights on, with the words Nobody in the Cab",
+    "read_time": 5,
+    "status": "queued",
+    "approved": false
+  },
+  {
+    "date": "2026-12-21",
+    "display_date": "December 21, 2026",
+    "file": "neanderthal-hand-abauntz-cave-spain.html",
+    "title": "Six Bone Fragments, One Neanderthal Hand: A 46,000-Year-Old First for Northern Spain",
+    "card_category": "Discoveries",
+    "card_text": "Six bone fragments from a Spanish cave are the hand of a 46,000-year-old Neanderthal man — the first direct fossil evidence of Neanderthals in Navarre.",
+    "image": "https://theglobalsocialhub.com/neanderthal-hand-hook.webp",
+    "image_alt": "Illustration of an archaeologist in blue gloves holding small ancient Neanderthal hand bones over an excavation tray in a cave, with the words A 46,000-Year-Old Hand",
+    "read_time": 5,
+    "status": "queued",
+    "approved": false
   }
 ]
