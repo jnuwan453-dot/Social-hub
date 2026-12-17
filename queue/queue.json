@@ -468,11 +468,12 @@
     "image": "https://theglobalsocialhub.com/roman-hook.webp",
     "image_alt": "NASA Roman space telescope above a field of galaxies and nebula, with the words Roman Opened Its Eyes",
     "read_time": 8,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
-    "approval_note": "Dec 18 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo."
+    "approval_note": "Dec 18 FIRST article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:16 Asia/Colombo.",
+    "published_on": "2026-12-18"
   },
   {
     "date": "2026-12-18",
@@ -484,11 +485,12 @@
     "image": "https://theglobalsocialhub.com/iceage-dna-hook.webp",
     "image_alt": "An Ice Age woman in fur clothing at a rock shelter above a frozen valley, with the words Siberia in Her DNA",
     "read_time": 6,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-14",
-    "approval_note": "Dec 18 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:17 Asia/Colombo."
+    "approval_note": "Dec 18 SECOND article. Nuwan reviewed hero + title in chat and said Ok 2026-12-14 ~07:17 Asia/Colombo.",
+    "published_on": "2026-12-18"
   },
   {
     "date": "2026-12-19",
