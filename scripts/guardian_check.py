@@ -3,20 +3,31 @@
 returns HTTP 200 and each page's og:image / first images load.
 Prints a Markdown report of failures; exits 1 when problems found.
 Set SITE to the site origin."""
-import os, re, sys, urllib.request, urllib.error
+import os, re, sys, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 SITE = os.environ.get("SITE", "").rstrip("/")
 UA = {"User-Agent": "Mozilla/5.0 (GuardianCheck)"}
 def fetch(url, method="GET", limit=None):
-    req = urllib.request.Request(url, headers=UA, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=25) as r:
-            body = r.read(limit) if limit else r.read()
-            return r.status, body
-    except urllib.error.HTTPError as e:
-        return e.code, b""
-    except Exception as e:
-        return f"ERROR: {e}", b""
+    # Retry transient server/network errors (e.g. a one-off 503 from
+    # GitHub Pages) so a momentary blip does not fail the whole check
+    # and raise a false alarm. Real failures (404 etc.) return at once,
+    # and a page that stays down still fails after the retries.
+    status, body = None, b""
+    for attempt, delay in enumerate((0, 3, 8)):
+        if delay:
+            time.sleep(delay)
+        req = urllib.request.Request(url, headers=UA, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                body = r.read(limit) if limit else r.read()
+                return r.status, body
+        except urllib.error.HTTPError as e:
+            status, body = e.code, b""
+            if not (500 <= e.code < 600):
+                return status, body
+        except Exception as e:
+            status, body = f"ERROR: {e}", b""
+    return status, body
 def check_page(url):
     problems = []
     status, body = fetch(url, limit=400000)
