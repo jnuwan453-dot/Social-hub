@@ -517,7 +517,10 @@
     "image_alt": "Illustration of a glowing orange plasma ring inside a tokamak fusion reactor chamber, with the words 39 Minutes of Artificial Sun",
     "read_time": 5,
     "status": "queued",
-    "approved": false
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-17",
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue all 4, 2026-12-17 Asia/Colombo."
   },
   {
     "date": "2026-12-20",
@@ -546,7 +549,10 @@
     "image_alt": "Aerial view of a vast desert solar farm at golden sunset with rows of battery storage containers and the distant Dubai skyline, with the words Solar After Sunset: 2.5 cents",
     "read_time": 5,
     "status": "queued",
-    "approved": false
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-17",
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue all 4, 2026-12-17 Asia/Colombo."
   },
   {
     "date": "2026-12-21",
@@ -559,7 +565,10 @@
     "image_alt": "Illustration of a generic semi truck with an empty cab driving on a Texas interstate at night, headlights on, with the words Nobody in the Cab",
     "read_time": 5,
     "status": "queued",
-    "approved": false
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-17",
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue all 4, 2026-12-17 Asia/Colombo."
   },
   {
     "date": "2026-12-21",
@@ -572,6 +581,9 @@
     "image_alt": "Illustration of an archaeologist in blue gloves holding small ancient Neanderthal hand bones over an excavation tray in a cave, with the words A 46,000-Year-Old Hand",
     "read_time": 5,
     "status": "queued",
-    "approved": false
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-17",
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue all 4, 2026-12-17 Asia/Colombo."
   }
 ]
