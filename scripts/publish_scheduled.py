@@ -15,8 +15,11 @@ queue/, nothing publishes at all and the run exits 0.
 Each approved entry whose "date" is today or earlier
 (Asia/Colombo) and whose "status" is "queued" gets published:
   1. queue/<file> is copied to articles/<file>
-  2. A card for it is inserted at the top of the Featured Articles
-     grid in index.html
+  2. A card for it is inserted at the top of the Latest Articles
+     grid in index.html (anchored on the id="latest" section — an
+     earlier version used the first feature-grid on the page, which
+     became the Start Here grid on 2026-12-15 and silently froze
+     Latest; fixed 2026-12-17)
   3. Its URL is appended to sitemap.xml
   4. A card for it is inserted at the top of the "All stories" grid
      on its category page and that page's "N original explainers"
@@ -151,14 +154,18 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
         changed = True
         print(f"Copied {fname} -> articles/")
 
-    # 2. Insert the homepage card at the top of the Featured Articles grid
+    # 2. Insert the homepage card at the top of the Latest Articles grid.
+    # The grid is found inside the id="latest" section specifically:
+    # the first feature-grid on the page is Start Here, not Latest.
     href = f"articles/{fname}"
-    if href not in index_text:
-        anchor = '<div class="feature-grid">'
-        pos = index_text.find(anchor)
-        if pos == -1:
-            print("ERROR: feature-grid anchor not found in index.html")
-            sys.exit(1)
+    latest_at = index_text.find('<section id="latest">')
+    anchor = '<div class="feature-grid">'
+    pos = index_text.find(anchor, latest_at) if latest_at != -1 else -1
+    if pos == -1:
+        print("ERROR: Latest Articles grid not found in index.html")
+        sys.exit(1)
+    grid_end = index_text.find("<section", pos)
+    if href not in index_text[pos:grid_end]:
         insert_at = pos + len(anchor) + 1  # just after the newline
         card = CARD_TEMPLATE.format(**entry)
         index_text = index_text[:insert_at] + "\n" + card + index_text[insert_at:]
