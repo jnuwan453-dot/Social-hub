@@ -502,11 +502,12 @@
     "image": "https://theglobalsocialhub.com/black-hole-hook.webp",
     "image_alt": "Illustration of a black hole with a glowing orange accretion disk bending light around its dark shadow, with the words What Is a Black Hole?",
     "read_time": 7,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-15",
-    "approval_note": "Dec 19 FIRST article. First evergreen explainer. Nuwan reviewed hero + title in chat and said Ok, queue both, 2026-12-15 Asia/Colombo."
+    "approval_note": "Dec 19 FIRST article. First evergreen explainer. Nuwan reviewed hero + title in chat and said Ok, queue both, 2026-12-15 Asia/Colombo.",
+    "published_on": "2026-12-19"
   },
   {
     "date": "2026-12-19",
@@ -518,11 +519,12 @@
     "image": "https://theglobalsocialhub.com/west-tokamak-hook.webp",
     "image_alt": "Illustration of a glowing orange plasma ring inside a tokamak fusion reactor chamber, with the words 39 Minutes of Artificial Sun",
     "read_time": 5,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-17",
-    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue all 4, 2026-12-17 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue all 4, 2026-12-17 Asia/Colombo.",
+    "published_on": "2026-12-19"
   },
   {
     "date": "2026-12-20",
