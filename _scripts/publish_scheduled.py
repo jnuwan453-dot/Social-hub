@@ -172,13 +172,27 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
         changed = True
         print(f"Added homepage card for {fname}")
 
-    # 3. Append the URL to sitemap.xml
+    # 3. Append the URL to sitemap.xml (template carries lastmod =
+    # entry date). Homepage + category page lastmod moves to the same
+    # date because this publish changes those pages.
     loc = f"{SITE}/articles/{fname}"
     if loc not in sitemap_text:
         block = SITEMAP_TEMPLATE.format(site=SITE, file=fname, date=entry["date"])
         sitemap_text = sitemap_text.replace("</urlset>", block + "</urlset>")
         changed = True
         print(f"Added {fname} to sitemap.xml")
+    def bump_lastmod(sm_text, page_loc):
+        pat = re.compile(r'(<url><loc>' + re.escape(page_loc) + r'</loc>)'
+                         r'(<lastmod>\d{4}-\d{2}-\d{2}</lastmod>)?')
+        if pat.search(sm_text):
+            return pat.sub(
+                lambda m: m.group(1) + f'<lastmod>{entry["date"]}</lastmod>',
+                sm_text, count=1)
+        return sm_text
+    sitemap_text = bump_lastmod(sitemap_text, SITE + "/")
+    cat_page = CATEGORY_PAGES.get(entry.get("card_category"))
+    if cat_page:
+        sitemap_text = bump_lastmod(sitemap_text, f"{SITE}/{cat_page}")
 
     # 4. Insert the card into the category page's "All stories" grid
     if category_text is not None:
