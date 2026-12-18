@@ -1,30 +1,66 @@
 [
   {
-    "title": "Ancient Peruvians may have built a stone wall to protect against El Niño",
-    "summary": "Las Salinas de Chao is an ancient ceremonial center on Peru's northern coast, occupied between 4,200 and 3,500 years ago. Its architectural features include large plazas, sunken circular courts and at least three large stone walls.",
-    "url": "https://phys.org/news/2026-12-ancient-peruvians-built-stone-wall.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-peruvians-may.jpg",
-    "source": "Phys.org",
-    "category": "Discoveries",
-    "published": "2026-12-17T21:50:04+00:00"
-  },
-  {
-    "title": "Supply chain cybersecurity and data risk at highest level in last three years",
-    "summary": "The results of the Lehigh Business Supply Chain Risk Management Index for the first quarter of 2027 show cybersecurity and data risk reaching the highest reading of any supply chain risk category in the past three years.",
-    "url": "https://phys.org/news/2026-12-chain-cybersecurity-highest-years.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/supply-chain-4.jpg",
-    "source": "Phys.org",
-    "category": "AI & Technology",
-    "published": "2026-12-17T21:40:08+00:00"
-  },
-  {
-    "title": "A blueprint for efficient organic glow-in-the-dark materials",
-    "summary": "In emergency situations, glow-in-the-dark signs might just save your life, illuminating safe escape routes. These, currently, are usually made with inorganic glow-in-the-dark paints containing rare earth elements, often mined and extracted at high expense and with significant environmental impact.",
-    "url": "https://phys.org/news/2026-12-blueprint-efficient-dark-materials.html",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-blueprint-for-effici.jpg",
+    "title": "Researcher takes second-ever eDNA sample at the North Pole",
+    "summary": "Only two scientists have taken eDNA samples from North Pole waters, and one of them is FIU marine biologist Diego Cardeñosa, who collected his samples earlier this year. Standing on sea ice at the geographic North Pole, where every time zone on Earth meets and the sun never sets, he lowered a pump into the Arctic Ocean and filtered 50 liters (13 gallons) of water through a coaster-sized piece of paper 44 times over 18 days.",
+    "url": "https://phys.org/news/2026-12-edna-sample-north-pole.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fiu-researcher-takes-s.jpg",
     "source": "Phys.org",
     "category": "Science",
-    "published": "2026-12-17T21:40:06+00:00"
+    "published": "2026-12-18T04:00:01+00:00"
+  },
+  {
+    "title": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
+    "summary": "This week's announcement that U.S. biotech company Colossal Biosciences is setting up operations in New Zealand to focus on \"resurrecting\" the moa was again accompanied by promises that reviving long-lost species could have some biodiversity conservation benefit.",
+    "url": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gray-wolf.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-18T03:00:03+00:00"
+  },
+  {
+    "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+    "summary": "Researchers from the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences (CAS), in collaboration with Jinan University, have made new progress in near-Earth asteroid (NEA) orbit determination. By combining artificial intelligence (AI) with traditional celestial mechanics, the team has proposed a new method for the initial orbit determination of NEAs from too-short-arc (TSA) observations.",
+    "url": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-ai-20.jpg",
+    "source": "Phys.org",
+    "category": "AI & Technology",
+    "published": "2026-12-18T02:20:04+00:00"
+  },
+  {
+    "title": "Mining to meet tech and data centers' insatiable need for critical minerals is fueling river pollution around the world",
+    "summary": "On the west coast of the Australian island of Tasmania, the King River carries the legacy of a copper boom that began in the 1890s. For more than a century, the Mount Lyell mine discharged millions of tons of toxic tailings into the river system. Acid drainage still seeps into the river from the now-closed mine, and Tasmania's Environment Protection Authority describes stretches of the lower King as \"biologically dead.\"",
+    "url": "https://phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-king-river-in-aust.jpg",
+    "source": "Phys.org",
+    "category": "Science",
+    "published": "2026-12-18T02:00:02+00:00"
+  },
+  {
+    "title": "Could hungry Martian microbes be breathing in the Red Planet's thin air?",
+    "summary": "Follow the water. That has been the mantra of NASA's search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But according to a new hypothesis in a paper available as a preprint on arXiv from astrobiologist Jan Špaček, founder of IMPRESS Spaceworks and a researcher at the Foundation for Applied Molecular Evolution, that might be because they are looking for the wrong things.",
+    "url": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-hungry-martian-m.jpg",
+    "source": "Phys.org",
+    "category": "Space",
+    "published": "2026-12-18T01:40:04+00:00"
+  },
+  {
+    "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+    "summary": "Artist’s concept of living and working at Moon Base. Credit: NASA During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec.",
+    "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-17T23:11:51+00:00"
+  },
+  {
+    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+    "summary": "Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
+    "source": "NASA",
+    "category": "Space",
+    "published": "2026-12-17T22:05:52+00:00"
   },
   {
     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -43,15 +79,6 @@
     "source": "TechCrunch",
     "category": "AI & Technology",
     "published": "2026-12-17T19:55:41+00:00"
-  },
-  {
-    "title": "Claude will now let you trigger tasks and write emails by voice",
-    "summary": "Claude can also now live translate a conversation with another person",
-    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-    "source": "TechCrunch",
-    "category": "AI & Technology",
-    "published": "2026-12-17T18:00:08+00:00"
   },
   {
     "title": "Northern Coalsack Nebula",
@@ -106,32 +133,5 @@
     "source": "NASA",
     "category": "Space",
     "published": "2026-12-17T05:05:00+00:00"
-  },
-  {
-    "title": "Terra’s Parting Shot",
-    "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere",
-    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&h=682&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-17T05:00:00+00:00"
-  },
-  {
-    "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-    "summary": "D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
-    "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=1024&h=1002&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-16T23:03:19+00:00"
-  },
-  {
-    "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-    "summary": "SVS Science Scientific Visualization NASA’s Roman Space Telescope SVS Home SVS Galleries SVS Search FAQ 4 min read NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel! HOT OFF THE PRESS..",
-    "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=1024&h=557&fit=clip",
-    "source": "NASA",
-    "category": "Space",
-    "published": "2026-12-16T21:08:26+00:00"
   }
 ]
