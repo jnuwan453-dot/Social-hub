@@ -1,0 +1,4 @@
+exclude:
+  - queue
+  - scripts
+  - gsh-privacy.zip

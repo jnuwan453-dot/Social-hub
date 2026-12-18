@@ -250,10 +250,34 @@ def main() -> int:
     for page_name in sorted(category_dirty):
         with open(ROOT / page_name, "w", encoding="utf-8") as fh:
             fh.write(category_texts[page_name])
+    # 6. Add newly published articles to search-index.json (2026-12-19 fix:
+    # search previously missed every article after Dec 15)
+    search_path = ROOT / "search-index.json"
+    try:
+        with open(search_path, encoding="utf-8") as fh:
+            search_index = json.load(fh)
+    except Exception:
+        search_index = []
+    have = {e.get("url") for e in search_index}
+    for entry in queue:
+        url = f"articles/{entry['file']}"
+        if entry.get("status") == "published" and url not in have:
+            search_index.insert(0, {
+                "title": entry.get("title", ""),
+                "url": url,
+                "category": entry.get("card_category", "Science"),
+                "description": entry.get("description", entry.get("excerpt", "")),
+                "image": entry.get("image", entry.get("hero", "")),
+                "keywords": sorted(set(re.findall(r"[a-z]{4,}", entry.get("title", "").lower()))),
+                "headings": [],
+            })
+            have.add(url)
+    with open(search_path, "w", encoding="utf-8") as fh:
+        json.dump(search_index, fh, indent=2, ensure_ascii=False)
     with open(QUEUE_JSON, "w", encoding="utf-8") as fh:
         json.dump(queue, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
-    saved = ["index.html", "sitemap.xml", "queue/queue.json"] + sorted(category_dirty)
+    saved = ["index.html", "sitemap.xml", "search-index.json", "queue/queue.json"] + sorted(category_dirty)
     print("Saved " + ", ".join(saved))
     return 0
 
