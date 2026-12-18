@@ -223,6 +223,7 @@ def main() -> int:
     category_dirty = set()
 
     published_any = False
+    published_urls = []
     for entry in queue:
         if entry.get("status") != "queued":
             continue
@@ -251,6 +252,7 @@ def main() -> int:
         entry["status"] = "published"
         entry["published_on"] = today.isoformat()
         published_any = True
+        published_urls.append(f"https://theglobalsocialhub.com/articles/{entry['file']}")
         print(f"PUBLISHED: {entry['date']} - {entry['title']}")
 
     if not published_any:
@@ -293,7 +295,21 @@ def main() -> int:
         fh.write("\n")
     saved = ["index.html", "sitemap.xml", "search-index.json", "_queue/queue.json"] + sorted(category_dirty)
     print("Saved " + ", ".join(saved))
+    # IndexNow ping (2026-12-19): tell Bing/Yandex about new URLs.
+    # Failure must never break publishing.
+    try:
+        import urllib.request
+        payload = json.dumps({"host": "theglobalsocialhub.com", "key": "448293e748fb8f1d555f2dea8271c6cb",
+            "keyLocation": "https://theglobalsocialhub.com/448293e748fb8f1d555f2dea8271c6cb.txt",
+            "urlList": published_urls}).encode()
+        req = urllib.request.Request("https://api.indexnow.org/indexnow", data=payload,
+            headers={"Content-Type": "application/json; charset=utf-8"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            print(f"IndexNow ping: HTTP {resp.status} for {len(published_urls)} URL(s)")
+    except Exception as exc:
+        print(f"IndexNow ping failed (publishing unaffected): {exc}")
     return 0
+
 
 
 if __name__ == "__main__":

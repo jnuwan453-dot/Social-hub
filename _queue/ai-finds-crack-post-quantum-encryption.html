@@ -101,7 +101,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Global Social Hub",
+    "name": "Global Social Hub", "sameAs": ["https://www.facebook.com/TheGlobalSocialHub1"],
     "url": "https://theglobalsocialhub.com/",
     "logo": {
       "@type": "ImageObject",
@@ -169,8 +169,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <span class="category cat-AITech">AI & Technology</span>
   <h1>An AI Found a Theoretical Crack in Quantum-Proof Encryption — Experts Say Don't Panic</h1>
   <div class="meta">By <a href="../author.html" style="color:var(--blue);font-weight:600">Nuwan Janaka</a> &middot; Founder &amp; Editor &middot; December 12, 2026 &middot; 4 min read</div>
-  <img class="hero-img" src="https://theglobalsocialhub.com/quantum-hook.webp" alt="IBM's Quantum System One — the kind of machine a future attack like this would need, at far larger scale" width="1600" height="900" fetchpriority="high">
-  <div class="img-cap">A quantum computer (IBM Quantum System One). The new attack would need a machine vastly more powerful than any that exists — and would still be too slow at real-world key sizes. (Photo via Wikimedia Commons)</div>
+  <figure class="hero-figure" style="margin:0"><img class="hero-img" src="https://theglobalsocialhub.com/quantum-hook.webp" alt="IBM's Quantum System One — the kind of machine a future attack like this would need, at far larger scale" width="1600" height="900" fetchpriority="high"><figcaption class="img-cap">A quantum computer (IBM Quantum System One). The new attack would need a machine vastly more powerful than any that exists — and would still be too slow at real-world key sizes. (Photo via Wikimedia Commons)</figcaption></figure>
   <div class="keyfacts key-takeaways">
     <h2>Key Takeaways</h2>
     <ul>
@@ -182,18 +181,19 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       <li>RSA — the older encryption behind much of the web — is not affected at all, despite social-media rumors in late November claiming it had been broken.</li>
     </ul>
   </div>
+  <nav class="toc" aria-label="Table of contents" style="margin:0 0 26px;padding:16px 20px;border:1px solid var(--line,#ddd);border-radius:12px"><strong>In this article</strong><ul style="margin:8px 0 0;padding-left:20px"><li><a href="#what-was-actually-found">What was actually found</a></li><li><a href="#an-ai-did-the-mathematics">An AI did the mathematics</a></li><li><a href="#the-experts-verdict-keep-calm-keep-migrating">The experts&#x27; verdict: keep calm, keep migrating</a></li><li><a href="#so-what-should-you-do">So what should you do?</a></li></ul></nav>
   <div class="article-body">
 <p>For a few days in late November, cryptography had a scare. Rumors spread online that encryption had been broken. Then, on November 30, the real story landed: Anthropic — the company behind the AI assistant Claude — published four research papers describing a quantum attack on the mathematics that underpins the world's new post-quantum encryption standards. The twist: the attack was discovered by an AI. And the second twist, just as important: it does not break anything you use.</p>
-<h2>What was actually found</h2>
+<h2 id="what-was-actually-found">What was actually found</h2>
 <p>The new U.S. standards, ML-KEM (for agreeing encryption keys) and ML-DSA (for digital signatures), were finalized in August 2024 after a years-long competition. Both rest on "lattice" problems — imagine a regular grid of points in hundreds of dimensions, and being asked to find the grid point nearest to a given spot. That search is believed to be hard even for quantum computers, which is exactly why the standards were built on it.</p>
 <p>Anthropic's main paper describes a quantum algorithm that solves some of these problems — specifically the structured versions called Module-LWE — asymptotically faster than any method known before. "Asymptotically" is the word doing the heavy lifting. It means the new attack's cost grows more slowly as the problem gets bigger. But the crossover point, where it would actually beat the old attacks, sits at sizes far beyond anything deployed: the standards keep one key parameter fixed at 256, and at that size the new method is not a threat — it is, in Anthropic's own assessment, dramatically slower than the attacks cryptographers already had. The paper itself calls such results "galactic algorithms": correct, elegant, and impractical in this universe.</p>
-<h2>An AI did the mathematics</h2>
+<h2 id="an-ai-did-the-mathematics">An AI did the mathematics</h2>
 <p>Perhaps the most striking part is the author. Anthropic says the results were discovered by an unreleased internal Claude model, and the formal proofs were written by AI models and then machine-checked in Lean 4, a proof-verification language — meaning a computer has confirmed the logic holds together. The papers have not yet been through peer review, and no outside team has independently verified them yet, but the computer-checked proofs make outright error less likely than with ordinary preprints.</p>
 <p>This is the third time in 2026 that AI models have publicly surfaced genuine weaknesses or advances in cryptography, according to reviewers tracking the field. AI is becoming a real participant in mathematical research — including research aimed at the foundations of digital security.</p>
-<h2>The experts' verdict: keep calm, keep migrating</h2>
+<h2 id="the-experts-verdict-keep-calm-keep-migrating">The experts' verdict: keep calm, keep migrating</h2>
 <p>Anthropic did not drop this on the world unannounced. It shared the results on November 16 with members of a newly formed Cryptography Incident Review Group — 21 university and industry cryptographers who had organized to advise on exactly this kind of disclosure. Their assessment, published alongside the papers, is blunt: against ML-KEM and ML-DSA as actually used, the new attack is worse than what attackers already had, with an estimated cost above 2^1000 quantum operations for the smallest settings — a number so large it has no physical meaning. Anthropic's own statement: "We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available." An NSA advisory in the following days likewise urged organizations to keep moving to the post-quantum standards.</p>
 <p>One nuance matters for the long term. The attack exploits the extra symmetry in structured lattices — the feature that keeps post-quantum keys small. The plainer, unstructured versions of these problems came out of the analysis looking stronger, not weaker. If the result holds up, future standards may trade a little efficiency for that extra safety margin.</p>
-<h2>So what should you do?</h2>
+<h2 id="so-what-should-you-do">So what should you do?</h2>
 <p>Nothing different. No password, bank login, message or VPN is at risk from this paper: the attack would need a large fault-tolerant quantum computer — a machine nobody has built — and would still lose to existing attacks at real key sizes. If you run systems for a living, the guidance from both Anthropic and the reviewers is equally plain: continue the post-quantum migration already under way, use hybrid key exchange during the transition, and build systems whose cryptography can be swapped quickly if standards evolve. The lesson of the episode is almost the opposite of the rumor that preceded it. The system worked: a theoretical weakness was found by an AI, disclosed responsibly to experts first, assessed publicly, and put in perspective — years before any machine exists that could even attempt it. That is what maintaining the world's digital locks is supposed to look like.</p>
   </div>
   <div class="sources">

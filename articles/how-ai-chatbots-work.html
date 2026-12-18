@@ -102,7 +102,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Global Social Hub",
+    "name": "Global Social Hub", "sameAs": ["https://www.facebook.com/TheGlobalSocialHub1"],
     "url": "https://theglobalsocialhub.com/",
     "logo": {
       "@type": "ImageObject",
@@ -202,8 +202,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <span class="category cat-AITech">AI & Technology</span>
   <h1>How AI Chatbots Work: Inside the Machine That Talks</h1>
   <div class="meta">By <a href="../author.html" style="color:var(--blue);font-weight:600">Nuwan Janaka</a> &middot; Founder &amp; Editor &middot; November 26, 2026 &middot; 4 min read</div>
-  <img class="hero-img" src="https://theglobalsocialhub.com/chatbots-hook.webp" alt="A robotic hand reaching toward a human hand, symbolizing artificial intelligence" width="1600" height="900" fetchpriority="high">
-  <div class="img-cap">Modern chatbots are powered by large language models — neural networks trained on enormous amounts of text. (Image: Unsplash)</div>
+  <figure class="hero-figure" style="margin:0"><img class="hero-img" src="https://theglobalsocialhub.com/chatbots-hook.webp" alt="A robotic hand reaching toward a human hand, symbolizing artificial intelligence" width="1600" height="900" fetchpriority="high"><figcaption class="img-cap">Modern chatbots are powered by large language models — neural networks trained on enormous amounts of text. (Image: Unsplash)</figcaption></figure>
   <div class="keyfacts key-takeaways">
     <h2>Key Takeaways</h2>
     <ul>
@@ -214,18 +213,19 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       <li>Because chatbots generate plausible text rather than verified facts, they can state falsehoods with total confidence — a failure mode researchers call hallucination.</li>
     </ul>
   </div>
+  <nav class="toc" aria-label="Table of contents" style="margin:0 0 26px;padding:16px 20px;border:1px solid var(--line,#ddd);border-radius:12px"><strong>In this article</strong><ul style="margin:8px 0 0;padding-left:20px"><li><a href="#step-one-chopping-language-into-tokens">Step one: chopping language into tokens</a></li><li><a href="#the-transformer-paying-attention">The transformer: paying attention</a></li><li><a href="#training-read-first-then-finishing-school">Training: read first, then finishing school</a></li><li><a href="#why-it-sometimes-sounds-sure-but-is-wrong">Why it sometimes sounds sure but is wrong</a></li><li><a href="#a-worked-example-start-to-finish">A worked example, start to finish</a></li></ul></nav>
   <div class="article-body">
 <p>Type a question into a modern chatbot and it answers in fluent, confident paragraphs — sometimes brilliantly, sometimes with facts it invented on the spot. It can feel like talking to someone. But inside the machine there is no someone. There is a very large statistical model doing one deceptively simple thing, billions of times over: guessing what comes next.</p>
-<h2>Step one: chopping language into tokens</h2>
+<h2 id="step-one-chopping-language-into-tokens">Step one: chopping language into tokens</h2>
 <p>A chatbot never sees words the way you do. Before any processing, your text is split into tokens — small chunks of characters. A short word like "cat" is one token. A longer word like "unbelievable" might be split into three. Punctuation, spaces and common letter combinations all become tokens too. A rough rule of thumb published by OpenAI is that one token equals about three-quarters of an English word, so a 100-word question works out to roughly 130 tokens. Everything the model knows, it knows about sequences of these tokens.</p>
-<h2>The transformer: paying attention</h2>
+<h2 id="the-transformer-paying-attention">The transformer: paying attention</h2>
 <p>The breakthrough that made today's chatbots possible came in 2017, when Google researchers published a paper with a famous title: "Attention Is All You Need." It introduced the transformer, a design built around a mechanism called attention. As the model processes a sentence, attention lets it weigh which other words matter most to each word. In "The animal didn't cross the street because it was too tired," attention is what links "it" to "animal" rather than "street." Stack dozens of these layers on top of each other, and the model builds a rich, context-sensitive picture of what a passage is doing — not by understanding it, but by tracking patterns in how words relate to one another.</p>
-<h2>Training: read first, then finishing school</h2>
+<h2 id="training-read-first-then-finishing-school">Training: read first, then finishing school</h2>
 <p>A large language model is built in two stages. In pretraining, it is fed a vast library of text — books, articles, websites, code — and set a single endless homework task: hide a token and guess it. Every wrong guess nudges its internal parameters, the adjustable numbers that define the model. GPT-3, a landmark model released in 2020, had 175 billion of them, and the largest models today are bigger still. Out of this simple exercise emerge surprising abilities: translation, summarizing, writing code, and reasoning through problems step by step.</p>
 <p>Raw pretraining produces a model that continues text, not one that chats helpfully. So developers add a second stage: fine-tuning with human feedback. Human reviewers rank example answers — helpful over harmful, honest over evasive — and the model is adjusted to favor the better style. This process, called RLHF, is why a chatbot answers your question instead of simply continuing your sentence with more questions of its own.</p>
-<h2>Why it sometimes sounds sure but is wrong</h2>
+<h2 id="why-it-sometimes-sounds-sure-but-is-wrong">Why it sometimes sounds sure but is wrong</h2>
 <p>Here is the crucial limitation. The model is not consulting a database of verified facts; it is producing the most plausible-sounding continuation. Usually plausibility and truth coincide, because true statements dominated its training material. But when its knowledge runs out, the machinery does not stop — it keeps generating smooth, confident text anyway. Researchers call these inventions hallucinations. It is the single most important thing to understand about chatbots: fluency is their native skill; accuracy is a side effect. Treat them like a brilliant, well-read assistant that cannot cite its sources and struggles to say "I don't know" — impressive, genuinely useful, and always worth double-checking.</p>
-<h2>A worked example, start to finish</h2>
+<h2 id="a-worked-example-start-to-finish">A worked example, start to finish</h2>
 <p>Putting the pieces together makes the machinery easier to picture. Suppose you type a 100-word question. Before anything clever happens, your text is chopped into roughly 130 tokens — chunks of a few characters each, since one token is about three-quarters of an English word. The transformer then processes those tokens through dozens of attention layers, weighing which words matter most to which others, the way attention links "it" to "animal" rather than "street" in the classic example sentence. Then generation begins: the model predicts the most likely next token, adds it to the sequence, and repeats — piece by piece, until a full reply exists. Every word was chosen as the most plausible continuation of everything before it.</p>
 <p>That picture also explains both the strengths and the failure modes. Pretraining on a vast library of text, with the endless homework of guessing hidden tokens, is what produces translation, summarizing and step-by-step reasoning as side effects. Fine-tuning with human feedback — RLHF, where reviewers rank helpful answers above harmful ones — is what turns a text continuer into something that answers questions. But neither stage installs a fact-checker. When the model's knowledge runs out, generation does not stop; it produces smooth, confident text anyway, and that is a hallucination.</p>
 <h2>Questions readers ask</h2>

@@ -102,7 +102,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Global Social Hub",
+    "name": "Global Social Hub", "sameAs": ["https://www.facebook.com/TheGlobalSocialHub1"],
     "url": "https://theglobalsocialhub.com/",
     "logo": {
       "@type": "ImageObject",
@@ -202,8 +202,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <span class="category cat-AITech">AI & Technology</span>
   <h1>How GPS Works: The Satellites That Guide Your Day</h1>
   <div class="meta">By <a href="../author.html" style="color:var(--blue);font-weight:600">Nuwan Janaka</a> &middot; Founder &amp; Editor &middot; November 26, 2026 &middot; 4 min read</div>
-  <img class="hero-img" src="https://theglobalsocialhub.com/gps-hook.webp" alt="Earth at night with glowing networks of light" width="1600" height="900" fetchpriority="high">
-  <div class="img-cap">A navigation fix starts far above the clouds: GPS satellites circle the planet twice a day, broadcasting time signals to billions of receivers. (Image: Unsplash)</div>
+  <figure class="hero-figure" style="margin:0"><img class="hero-img" src="https://theglobalsocialhub.com/gps-hook.webp" alt="Earth at night with glowing networks of light" width="1600" height="900" fetchpriority="high"><figcaption class="img-cap">A navigation fix starts far above the clouds: GPS satellites circle the planet twice a day, broadcasting time signals to billions of receivers. (Image: Unsplash)</figcaption></figure>
   <div class="keyfacts key-takeaways">
     <h2>Key Takeaways</h2>
     <ul>
@@ -214,17 +213,18 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       <li>All ten GPS III satellites had been launched by April 2026; they offer roughly three times better accuracy and eight times better anti-jamming than the previous generation.</li>
     </ul>
   </div>
+  <nav class="toc" aria-label="Table of contents" style="margin:0 0 26px;padding:16px 20px;border:1px solid var(--line,#ddd);border-radius:12px"><strong>In this article</strong><ul style="margin:8px 0 0;padding-left:20px"><li><a href="#position-from-pure-timing">Position from pure timing</a></li><li><a href="#why-your-phone-needs-a-fourth-satellite">Why your phone needs a fourth satellite</a></li><li><a href="#the-constellation-today-gps-iii">The constellation today: GPS III</a></li><li><a href="#a-utility-the-world-runs-on">A utility the world runs on</a></li></ul></nav>
   <div class="article-body">
 <p>The blue dot on your phone feels like magic, but it is really an exercise in very precise timekeeping. The Global Positioning System — GPS — is a fleet of satellites, run by the U.S. Space Force and free for anyone on Earth to use, that does one simple thing relentlessly: it broadcasts what time it is. Your phone turns those time signals into a position accurate to a few steps. Here is how.</p>
-<h2>Position from pure timing</h2>
+<h2 id="position-from-pure-timing">Position from pure timing</h2>
 <p>Each GPS satellite circles Earth at about 12,550 miles (20,200 km) altitude, completing an orbit roughly every 12 hours, and carries atomic clocks of extraordinary precision. It continually transmits a signal stamped with the exact time it was sent and the satellite's own position. Your receiver picks up that signal and notes the arrival time. Because radio waves travel at the speed of light — about 186,000 miles (300,000 km) per second — even a tiny delay reveals distance: a signal that left 0.07 seconds ago came from roughly 12,550 miles away.</p>
 <p>Knowing your distance from one satellite puts you somewhere on a giant sphere. A second satellite narrows it to a circle; a third, to two points, one of which is usually absurd (deep space or inside the Earth). This is trilateration — triangulation's quieter cousin — and it is why GPS receivers listen to as many satellites as they can see.</p>
-<h2>Why your phone needs a fourth satellite</h2>
+<h2 id="why-your-phone-needs-a-fourth-satellite">Why your phone needs a fourth satellite</h2>
 <p>There is a catch. Satellite clocks are atomic; your phone's clock is not, and at light speed a clock error of one millionth of a second becomes a position error of about 1,000 feet (300 m). The fix is elegant: a signal from a fourth satellite gives the receiver enough information to solve for its own clock error as well as its latitude, longitude and altitude. Every GPS fix is really four answers at once — three for place, one for time.</p>
 <p>GPS even has to outsmart Einstein. Because the satellites move fast and sit in weaker gravity than we do, their clocks gain about 38 millionths of a second per day relative to clocks on the ground — an effect predicted by relativity. Left uncorrected, it would throw positions off by roughly 6 miles (10 km) a day. Engineers build the correction in, making GPS an everyday, pocket-sized proof that relativity is real.</p>
-<h2>The constellation today: GPS III</h2>
+<h2 id="the-constellation-today-gps-iii">The constellation today: GPS III</h2>
 <p>The United States commits to keeping at least 24 GPS satellites operational, and in practice flies more: the U.S. Coast Guard Navigation Center listed 32 operational satellites in 2026, spread across six orbital planes so that at least four are visible from almost anywhere, at any time. The fleet is a mix of generations, topped by GPS III, built by Lockheed Martin. The tenth and final GPS III satellite launched in April 2026. These newest spacecraft broadcast a modern civil signal called L1C — designed to work smoothly with Europe's Galileo and other systems — and deliver roughly three times the accuracy and eight times the resistance to jamming of the satellites they replace. A follow-on generation, GPS IIIF, is in production.</p>
-<h2>A utility the world runs on</h2>
+<h2 id="a-utility-the-world-runs-on">A utility the world runs on</h2>
 <p>GPS began as a military system — the first satellite launched in 1978, and the constellation was declared fully operational in 1995 — but its timing signals now quietly synchronize power grids, cell networks, stock exchanges and farm equipment, quite apart from guiding aircraft, ships and lost drivers. All of it rests on a simple, beautiful idea: if you know exactly what time it is in orbit, you know exactly where you are on Earth.</p>
   <h2>Questions readers ask</h2>
 <p><strong>Why does my phone need four satellites, not three?</strong> Three satellites can narrow your position to two possible points, but that assumes your receiver's clock is perfect — and a phone clock is not. An error of one millionth of a second becomes a position error of about 1,000 feet. The fourth satellite provides the extra information needed to solve for that clock error at the same time as latitude, longitude and altitude. So every fix is really four answers at once: three for place, and one for time.</p>

@@ -98,7 +98,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Global Social Hub",
+    "name": "Global Social Hub", "sameAs": ["https://www.facebook.com/TheGlobalSocialHub1"],
     "url": "https://theglobalsocialhub.com/",
     "logo": {
       "@type": "ImageObject",
@@ -194,8 +194,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <span class="category cat-AITech">AI & Technology</span>
   <h1>A Planet Was Hiding in Webb's Old Photos — New Software Just Found It</h1>
   <div class="meta">By <a href="../author.html" style="color:var(--blue);font-weight:600">Nuwan Janaka</a> &middot; Founder &amp; Editor &middot; December 10, 2026 &middot; 4 min read</div>
-  <img class="hero-img" src="https://theglobalsocialhub.com/flip-hook.webp" alt="Webb's NIRCam image of the exoplanet 51 Eridani b, a young Jupiter orbiting a star 96 light-years away" width="1600" height="900" fetchpriority="high">
-  <div class="img-cap">Webb's NIRCam view of 51 Eridani b, a young Jupiter 96 light-years away. FLIP pulled the planet out of archival Webb data that standard processing had gone through without spotting it. (Image: NASA, ESA, CSA, STScI)</div>
+  <figure class="hero-figure" style="margin:0"><img class="hero-img" src="https://theglobalsocialhub.com/flip-hook.webp" alt="Webb's NIRCam image of the exoplanet 51 Eridani b, a young Jupiter orbiting a star 96 light-years away" width="1600" height="900" fetchpriority="high"><figcaption class="img-cap">Webb's NIRCam view of 51 Eridani b, a young Jupiter 96 light-years away. FLIP pulled the planet out of archival Webb data that standard processing had gone through without spotting it. (Image: NASA, ESA, CSA, STScI)</figcaption></figure>
   <div class="keyfacts key-takeaways">
     <h2>Key Takeaways</h2>
     <ul>
@@ -207,17 +206,18 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       <li>The team also validated FLIP on two other systems, HIP 65426 and TYC 5899.</li>
     </ul>
   </div>
+  <nav class="toc" aria-label="Table of contents" style="margin:0 0 26px;padding:16px 20px;border:1px solid var(--line,#ddd);border-radius:12px"><strong>In this article</strong><ul style="margin:8px 0 0;padding-left:20px"><li><a href="#the-glare-problem">The glare problem</a></li><li><a href="#a-digital-twin-instead">A digital twin instead</a></li><li><a href="#the-proof-a-planet-from-the-archive">The proof: a planet from the archive</a></li><li><a href="#why-archives-are-the-new-frontier">Why archives are the new frontier</a></li></ul></nav>
   <div class="article-body">
 <p>The planet was in the filing cabinet the whole time. About two years ago, the James Webb Space Telescope photographed the young star 51 Eridani, and the data went through the standard processing pipeline — and came out the other side showing no planet. Now a new piece of software called FLIP has gone back into that same archival data and pulled out a world: 51 Eridani b, a young Jupiter, sitting in the star's glare where the old methods could not separate it. The result, published in <em>Nature</em> on November 4, 2026, suggests the archives of the world's great telescopes may be full of planets nobody has noticed.</p>
-<h2>The glare problem</h2>
+<h2 id="the-glare-problem">The glare problem</h2>
 <p>Photographing a planet next to its star is astronomy's hardest parlor trick. The star outshines the planet by a factor of a million or more, and the telescope itself makes things worse: as it warms, cools and flexes in space, its optics shift by nanometers — billionths of a meter — and the star's glare pattern shimmers and changes with them. To find the planet, astronomers must model that glare precisely and subtract it. Whatever the model gets wrong remains in the image as glowing residue, easily bright enough to drown a planet.</p>
 <p>The standard tool, called KLIP, builds its glare model statistically, from the science data itself. It works well — most directly imaged planets owe their portraits to it — but it has a weakness: because the model is derived from the same images that contain the planet, the subtraction can eat into the planet's own light, and faint or awkwardly placed worlds slip through entirely. As 51 Eridani b just proved.</p>
-<h2>A digital twin instead</h2>
+<h2 id="a-digital-twin-instead">A digital twin instead</h2>
 <p>FLIP — Physics-based Learning for Imaging Planets — takes the opposite approach. Rather than learning the glare from the data, it builds a digital twin of the telescope: a simulation, grounded in optics physics, of how starlight propagates through Webb's mirrors and instruments, imperfections included, moment by moment. Subtract the simulated glare from the real image, and what remains should be only real light from the sky.</p>
 <p>The "learning" is real, but it is not a black box. The team — including Aaron Ferrer-Chavez, Jason Wang and computer scientist Katherine Bouman — fine-tunes millions of parameters with the same optimization machinery that trains AI models. The difference is what the parameters mean: each one describes something physical about the telescope, so the model can only "explain" the data in ways the actual optics could have produced. The physics keeps the algorithm honest.</p>
-<h2>The proof: a planet from the archive</h2>
+<h2 id="the-proof-a-planet-from-the-archive">The proof: a planet from the archive</h2>
 <p>The test case was 51 Eridani, a star 96 light-years away with a known young Jupiter, 51 Eridani b — about twice Jupiter's mass, first photographed from the ground in 2014 by the Gemini Planet Imager in Chile. In Webb's own NIRCam data, roughly two years old, standard KLIP processing had failed to pull the planet out. FLIP found it, at better than 5 sigma — the confidence threshold astronomers demand before treating a detection as real. Across their tests, the team reports sensitivity 2 to 15 times better than standard techniques, and they validated the method on two further systems, HIP 65426 and TYC 5899, as well.</p>
-<h2>Why archives are the new frontier</h2>
+<h2 id="why-archives-are-the-new-frontier">Why archives are the new frontier</h2>
 <p>The planets most worth finding next are precisely the ones old methods miss: colder, older, fainter giants — worlds more like our own Jupiter and Saturn, long since cooled from the heat of their formation. If a 2-to-15-fold sensitivity gain can be applied retroactively, then every deep dataset Webb and its predecessors have ever taken becomes a fresh hunting ground, no new telescope time required.</p>
 <p>There is a longer game, too. The next generation of observatories is being designed to photograph Earth-like planets around other stars — a task that demands glare subtraction orders of magnitude beyond anything achieved today. Knowing your telescope well enough to simulate its every shiver is exactly the skill those missions will live or die by. FLIP is an early demonstration that the skill can be learned.</p>
 <p>Sometimes discovery is not a bigger telescope or a longer exposure. Sometimes it is a better question, asked of light that was collected years ago and has been waiting patiently in the archive for someone to ask it. FLIP's authors have shown the question works. The archives are very large, and they have barely been re-asked at all.</p>

@@ -1,0 +1,25 @@
+# Global Social Hub
+
+> Space, science, discoveries, AI & technology and world news explained clearly for a general audience, with sources cited in every article. Edited by Nuwan Janaka, Founder & Editor.
+
+## Main sections
+- [Space](https://theglobalsocialhub.com/space.html): NASA missions, telescopes, planets and spaceflight.
+- [Science](https://theglobalsocialhub.com/science.html): physics, Earth, oceans, brain and life science.
+- [Discoveries](https://theglobalsocialhub.com/discoveries.html): archaeology, ancient humans and new findings.
+- [AI & Technology](https://theglobalsocialhub.com/ai-technology.html): artificial intelligence and technology explained.
+- [World News](https://theglobalsocialhub.com/world-news.html): major world developments.
+
+## Topic hubs
+- [Black Holes](https://theglobalsocialhub.com/black-holes.html)
+- [Artemis & the Moon](https://theglobalsocialhub.com/artemis-and-the-moon.html)
+- [Webb Telescope](https://theglobalsocialhub.com/webb-telescope.html)
+- [Ancient Humans](https://theglobalsocialhub.com/ancient-humans.html)
+
+## About
+- [About](https://theglobalsocialhub.com/about.html)
+- [Author: Nuwan Janaka](https://theglobalsocialhub.com/author.html)
+- [How we research](https://theglobalsocialhub.com/how-we-research.html)
+- [Corrections](https://theglobalsocialhub.com/corrections.html)
+- [Contact](https://theglobalsocialhub.com/contact.html)
+- [RSS feed](https://theglobalsocialhub.com/feed.xml)
+- [Sitemap](https://theglobalsocialhub.com/sitemap.xml)

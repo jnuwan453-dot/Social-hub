@@ -1,0 +1,4 @@
+Contact: https://theglobalsocialhub.com/contact.html
+Expires: 2027-12-19T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://theglobalsocialhub.com/.well-known/security.txt
