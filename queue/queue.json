@@ -587,5 +587,37 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-17",
     "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue all 4, 2026-12-17 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-22",
+    "display_date": "December 22, 2026",
+    "file": "colorado-shrew-first-new-us-mammal-88-years.html",
+    "title": "America's First New Mammal in 88 Years Is a 3-Inch Colorado Shrew",
+    "card_category": "Science",
+    "card_text": "Scientists have identified Sorex miipuvuchi, a shrew lighter than a nickel in Colorado's San Juan Mountains — the first new US land mammal from newly collected specimens since 1938.",
+    "image": "https://theglobalsocialhub.com/colorado-shrew-hook.webp",
+    "image_alt": "Illustration of a tiny dark gray-brown shrew with a long pointed nose on moss in a Colorado mountain forest, with the words America's First New Mammal in 88 Years",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-18",
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue both Dec 22 articles, 2026-12-18 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-22",
+    "display_date": "December 22, 2026",
+    "file": "claude-conjectures-270-biology-discoveries-anthropic.html",
+    "title": "Claude Found 270 Possible Biology Discoveries — and Anthropic Will Pay to Test Them",
+    "card_category": "AI & Technology",
+    "card_text": "Thousands of Claude agents scanned public genome data and produced 270 unconfirmed biology conjectures. Anthropic is offering up to $100 million in grants for labs to prove or disprove them.",
+    "image": "https://theglobalsocialhub.com/claude-conjectures-hook.webp",
+    "image_alt": "Illustration of a gloved hand with a pipette in a dark laboratory as glowing DNA strands rise from a sample tray, with the words 270 Biology Secrets an AI Wants Tested",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-18",
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue both Dec 22 articles, 2026-12-18 Asia/Colombo."
   }
 ]
