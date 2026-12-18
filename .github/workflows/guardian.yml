@@ -25,7 +25,7 @@ jobs:
           SITE: "https://theglobalsocialhub.com"
         run: |
           set +e
-          python scripts/guardian_check.py > guardian-report.txt 2>&1
+          python _scripts/guardian_check.py > guardian-report.txt 2>&1
           code=$?
           cat guardian-report.txt
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"

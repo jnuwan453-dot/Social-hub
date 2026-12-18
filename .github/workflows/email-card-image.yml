@@ -22,7 +22,7 @@ jobs:
           python-version: "3.12"
 
       - name: Add category banners to article cards
-        run: python3 scripts/email_card_image_update.py
+        run: python3 _scripts/email_card_image_update.py
 
       - name: Commit changes
         run: |

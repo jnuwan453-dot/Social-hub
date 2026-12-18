@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
 
       - name: Add clarification line to article cards
-        run: python3 scripts/email_card_line_update.py
+        run: python3 _scripts/email_card_line_update.py
 
       - name: Commit changes
         run: |

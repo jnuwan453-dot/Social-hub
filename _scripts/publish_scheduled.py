@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish scheduled articles for theglobalsocialhub.com.
 
-Reads queue/queue.json.
+Reads _queue/queue.json.
 
 APPROVAL GATE (added 2026-12-04, permanent fix): an entry publishes
 only when its "approved" field is exactly true — set only after Nuwan
@@ -10,11 +10,11 @@ any other value means NOT approved (fail-closed): the entry is logged
 as "SKIPPED (not approved)" and left untouched. An article Nuwan has
 OK'd and told Muse to schedule publishes automatically on its date
 with no further asking. KILL SWITCH: if a file named HOLD exists in
-queue/, nothing publishes at all and the run exits 0.
+_queue/, nothing publishes at all and the run exits 0.
 
 Each approved entry whose "date" is today or earlier
 (Asia/Colombo) and whose "status" is "queued" gets published:
-  1. queue/<file> is copied to articles/<file>
+  1. _queue/<file> is copied to articles/<file>
   2. A card for it is inserted at the top of the Latest Articles
      grid in index.html (anchored on the id="latest" section — an
      earlier version used the first feature-grid on the page, which
@@ -26,7 +26,7 @@ Each approved entry whose "date" is today or earlier
      count is incremented (added 2026-12-05, permanent fix — the
      publish flow previously never updated category pages, so the
      Dec 2-4 articles never appeared on theirs)
-  5. The entry is marked "published" in queue/queue.json
+  5. The entry is marked "published" in _queue/queue.json
 
 The script is idempotent: already-published entries, existing article
 files, existing homepage cards, existing category cards and existing
@@ -58,7 +58,7 @@ except Exception:  # pragma: no cover - zoneinfo is stdlib on 3.9+
 
 
 ROOT = Path(__file__).resolve().parent.parent
-QUEUE_DIR = ROOT / "queue"
+QUEUE_DIR = ROOT / "_queue"
 QUEUE_JSON = QUEUE_DIR / "queue.json"
 HOLD_FILE = QUEUE_DIR / "HOLD"
 ARTICLES_DIR = ROOT / "articles"
@@ -194,7 +194,7 @@ def main() -> int:
     print(f"Publish run for {today.isoformat()} (Asia/Colombo)")
 
     if HOLD_FILE.exists():
-        print("PUBLISHING ON HOLD — queue/HOLD file present. Nothing published.")
+        print("PUBLISHING ON HOLD — _queue/HOLD file present. Nothing published.")
         return 0
 
     with open(QUEUE_JSON, encoding="utf-8") as fh:
@@ -277,7 +277,7 @@ def main() -> int:
     with open(QUEUE_JSON, "w", encoding="utf-8") as fh:
         json.dump(queue, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
-    saved = ["index.html", "sitemap.xml", "search-index.json", "queue/queue.json"] + sorted(category_dirty)
+    saved = ["index.html", "sitemap.xml", "search-index.json", "_queue/queue.json"] + sorted(category_dirty)
     print("Saved " + ", ".join(saved))
     return 0
 

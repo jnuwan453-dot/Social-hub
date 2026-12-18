@@ -5,7 +5,7 @@
 - Idempotent: pages already containing the "gsh-email-card" marker are skipped.
 - Anchor order: (1) a heading (h2/h3) whose text mentions "Sources",
   (2) the closing </article> tag, (3) the opening <footer tag.
-- Reads the card markup from scripts/gsh_email_card.html.
+- Reads the card markup from _scripts/gsh_email_card.html.
 Prints one line per file so the Actions log shows exactly what happened.
 """
 import os

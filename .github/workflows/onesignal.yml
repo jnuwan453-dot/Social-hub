@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - run: python3 scripts/onesignal_install.py . 01ca7b37-5f01-4707-a0dc-a23d94e22d05
+      - run: python3 _scripts/onesignal_install.py . 01ca7b37-5f01-4707-a0dc-a23d94e22d05
       - name: Commit if changed
         run: |
           git config user.name "github-actions"

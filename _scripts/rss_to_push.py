@@ -2,7 +2,7 @@
 """RSS -> OneSignal auto-push for Global Social Hub.
 
 Polls https://theglobalsocialhub.com/feed.xml, compares items against
-scripts/push_state.json (list of already-pushed item ids), and sends a
+_scripts/push_state.json (list of already-pushed item ids), and sends a
 OneSignal web push for each NEW item. State is only advanced for items
 whose push succeeded, so a failed run retries next time.
 

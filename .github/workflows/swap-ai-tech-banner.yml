@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Swap the AI & TECHNOLOGY banner image URL in articles
-        run: python3 scripts/swap_ai_tech_banner.py
+        run: python3 _scripts/swap_ai_tech_banner.py
       - name: Commit any changes
         run: |
           git config user.name "github-actions[bot]"

@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
 
       - name: Insert card into article pages
-        run: python3 scripts/email_card_install.py
+        run: python3 _scripts/email_card_install.py
 
       - name: Commit changes
         run: |

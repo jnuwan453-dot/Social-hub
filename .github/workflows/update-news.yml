@@ -24,7 +24,7 @@ jobs:
           python-version: "3.x"
 
       - name: Fetch latest news
-        run: python scripts/update_news.py
+        run: python _scripts/update_news.py
 
       - name: Save updated news
         run: |
