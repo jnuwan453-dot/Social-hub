@@ -77,7 +77,7 @@ CATEGORY_PAGES = {
 
 CARD_TEMPLATE = """      <article class="feature-card" data-category="{card_category}">
         <div class="story-image">
-          <img src="{image}" alt="{image_alt}" loading="lazy">
+          <img src="{image}"{srcset_attrs} alt="{image_alt}" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">{card_category}</span>
@@ -97,6 +97,36 @@ SITEMAP_TEMPLATE = """  <url>
     <priority>0.7</priority>
   </url>
 """
+
+
+def card_srcset_attrs(entry: dict) -> str:
+    """Responsive-image attributes for a card (srcset rollout 2026-12-19).
+
+    Own-domain heroes carry -480w/-800w WebP variants next to the
+    1600w original (made by _scripts/make_srcset_variants.py when the
+    hero is built and committed with the queue). The srcset is only
+    emitted when both variant files are actually in the repo, so a
+    card can never point at a missing variant; a hero queued without
+    variants simply publishes as before and gets swept later.
+    Remote images (Unsplash/Wikimedia) are left untouched.
+    """
+    image = entry.get("image", "")
+    if not image.startswith(SITE + "/") or not image.endswith(".webp"):
+        return ""
+    rel = image[len(SITE) + 1:]
+    base = rel[:-len(".webp")]
+    if not all((ROOT / f"{base}-{w}w.webp").exists() for w in (480, 800)):
+        print(f"NOTE: no srcset variants in repo for {rel}; card published without srcset")
+        return ""
+    url_base = image[:-len(".webp")]
+    return (f' srcset="{url_base}-480w.webp 480w, {url_base}-800w.webp 800w, '
+            f'{image} 1600w" sizes="(max-width: 900px) 92vw, 381px"')
+
+
+def with_srcset(entry: dict) -> dict:
+    entry = dict(entry)
+    entry["srcset_attrs"] = card_srcset_attrs(entry)
+    return entry
 
 
 def insert_category_card(entry: dict, page_text: str):
@@ -121,7 +151,7 @@ def insert_category_card(entry: dict, page_text: str):
     insert_at = pos + len(anchor) + 1  # just after the newline
 
     # Category pages escape the ampersand in "AI & Technology" as &amp;
-    card_entry = dict(entry)
+    card_entry = with_srcset(entry)
     card_entry["card_category"] = entry["card_category"].replace("&", "&amp;")
     card = CARD_TEMPLATE.format(**card_entry)
     page_text = page_text[:insert_at] + "\n" + card + page_text[insert_at:]
@@ -167,7 +197,7 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
     grid_end = index_text.find("<section", pos)
     if href not in index_text[pos:grid_end]:
         insert_at = pos + len(anchor) + 1  # just after the newline
-        card = CARD_TEMPLATE.format(**entry)
+        card = CARD_TEMPLATE.format(**with_srcset(entry))
         index_text = index_text[:insert_at] + "\n" + card + index_text[insert_at:]
         changed = True
         print(f"Added homepage card for {fname}")
