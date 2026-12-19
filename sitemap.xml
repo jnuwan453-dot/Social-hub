@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://theglobalsocialhub.com/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/about.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/author.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/privacy-policy.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/terms.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/contact.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/about.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/author.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/privacy-policy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/terms.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/contact.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://theglobalsocialhub.com/articles/artemis-back-to-the-moon.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://theglobalsocialhub.com/articles/bepicolombo-mercury-orbit.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://theglobalsocialhub.com/articles/crispr-gene-editing-explained.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -31,13 +31,13 @@
   <url><loc>https://theglobalsocialhub.com/articles/voyager-farthest-human-object.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://theglobalsocialhub.com/articles/turning-carbon-dioxide-into-fuel-with-light.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://theglobalsocialhub.com/articles/nuclear-spaceship-mars-sr1-freedom.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/space.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/science.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/discoveries.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/ai-technology.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/world-news.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/how-we-research.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/corrections.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/space.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/science.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/discoveries.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/ai-technology.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/world-news.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/how-we-research.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/corrections.html</loc><lastmod>2026-12-19</lastmod></url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/homo-erectus-teeth-china-discovery.html</loc>
     <lastmod>2026-12-19</lastmod>
@@ -82,19 +82,19 @@
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/age-on-other-planets.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/space-travel-time-calculator.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/space-science-quiz.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -194,10 +194,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url><loc>https://theglobalsocialhub.com/black-holes.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/artemis-and-the-moon.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/webb-telescope.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/ancient-humans.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/black-holes.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/artemis-and-the-moon.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/webb-telescope.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://theglobalsocialhub.com/ancient-humans.html</loc><lastmod>2026-12-19</lastmod></url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/whirligig-beetle-vanishes-underwater-tenth-second.html</loc>
     <lastmod>2026-12-19</lastmod>
