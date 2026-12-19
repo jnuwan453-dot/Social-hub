@@ -164,6 +164,19 @@ def insert_category_card(entry: dict, page_text: str):
     return page_text, True
 
 
+def ensure_photo_first(text: str) -> str:
+    """Rule 93 (2026-12-19): hero hook photo above category label + H1.
+    Mechanical reorder only; no-op when already photo-first."""
+    fig = re.search(r' *<figure class="hero-figure".*?</figure>\n', text, re.S)
+    cat = re.search(r' *<span class="category[^>]*>.*?</span>\n', text)
+    if not fig or not cat or fig.start() < cat.start():
+        return text
+    f = fig.group(0).replace('style="margin:0"', 'style="margin:0 0 6px"')
+    text = text.replace(fig.group(0), '', 1)
+    cat = re.search(r' *<span class="category[^>]*>.*?</span>\n', text)
+    return text[:cat.start()] + f + text[cat.start():]
+
+
 def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text):
     """Publish one queue entry.
     Returns (index_text, sitemap_text, category_text, changed).
@@ -180,7 +193,7 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
         if not src.exists():
             print(f"ERROR: queued file missing: {src}")
             sys.exit(1)
-        shutil.copyfile(src, dst)
+        dst.write_text(ensure_photo_first(src.read_text(encoding="utf-8")), encoding="utf-8")
         changed = True
         print(f"Copied {fname} -> articles/")
 
@@ -326,7 +339,11 @@ def main() -> int:
     saved = ["index.html", "sitemap.xml", "search-index.json", "_queue/queue.json"] + sorted(category_dirty)
     print("Saved " + ", ".join(saved))
     # IndexNow ping (2026-12-19): tell Bing/Yandex about new URLs.
-    # Failure must never break publishing.
+    # Failure must never break publishing. INDEXNOW_DISABLE=1 skips the
+    # ping (publish simulations must never ping).
+    if os.environ.get("INDEXNOW_DISABLE") == "1":
+        print("IndexNow ping skipped (INDEXNOW_DISABLE=1)")
+        return 0
     try:
         import urllib.request
         payload = json.dumps({"host": "theglobalsocialhub.com", "key": "448293e748fb8f1d555f2dea8271c6cb",
