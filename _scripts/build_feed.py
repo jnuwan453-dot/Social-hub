@@ -9,10 +9,10 @@ so the feed can never drift from what is actually on the site.
 
 Output: valid RSS 2.0 with content:encoded (full article body), media:content
 (hero image) and an enclosure when the image size/type can be confirmed.
-Newest first, max 50 items. Stdlib only — runs anywhere, including GitHub Actions.
+Newest first, max 100 items. Stdlib only — runs anywhere, including GitHub Actions.
 
 Usage:
-    python3 build_feed.py [--out feed.xml] [--sitemap URL] [--max 50]
+    python3 build_feed.py [--out feed.xml] [--sitemap URL] [--max 100]
 """
 import argparse
 import json
@@ -224,7 +224,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="feed.xml")
     ap.add_argument("--sitemap", default=SITE + "/sitemap.xml")
-    ap.add_argument("--max", type=int, default=50)
+    ap.add_argument("--max", type=int, default=100)
     args = ap.parse_args()
 
     sm = fetch(args.sitemap)
