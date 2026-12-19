@@ -141,7 +141,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       "name": "What are parameters, in plain terms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They are the adjustable internal settings tuned during training — every wrong guess nudges them. GPT-3 had 175 billion of them in 2020, and the largest models today are bigger still."
+        "text": "They are the adjustable internal settings tuned during training — every wrong guess nudges them. GPT-3 had 175 billion of them in 2020, and the largest models as of 2026 are bigger still."
       }
     },
     {
@@ -235,16 +235,16 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
 <h2 id="the-transformer-paying-attention">What is a transformer?</h2>
 <p>The breakthrough that made today's chatbots possible came in 2017, when Google researchers published a paper with a famous title: "Attention Is All You Need." It introduced the transformer, a design built around a mechanism called attention. As the model processes a sentence, attention lets it weigh which other words matter most to each word. In "The animal didn't cross the street because it was too tired," attention is what links "it" to "animal" rather than "street." Stack dozens of these layers on top of each other, and the model builds a rich, context-sensitive picture of what a passage is doing — not by understanding it, but by tracking patterns in how words relate to one another.</p>
 <h2 id="training-read-first-then-finishing-school">Training: read first, then finishing school</h2>
-<p>A large language model is built in two stages. In pretraining, it is fed a vast library of text — books, articles, websites, code — and set a single endless homework task: hide a token and guess it. Every wrong guess nudges its internal parameters, the adjustable numbers that define the model. GPT-3, a landmark model released in 2020, had 175 billion of them, and the largest models today are bigger still. Out of this simple exercise emerge surprising abilities: translation, summarizing, writing code, and reasoning through problems step by step.</p>
+<p>A large language model is built in two stages. In pretraining, it is fed a vast library of text — books, articles, websites, code — and set a single endless homework task: hide a token and guess it. Every wrong guess nudges its internal parameters, the adjustable numbers that define the model. GPT-3, a landmark model released in 2020, had 175 billion of them, and the largest models as of 2026 are bigger still. Out of this simple exercise emerge surprising abilities: translation, summarizing, writing code, and reasoning through problems step by step.</p>
 <p>Raw pretraining produces a model that continues text, not one that chats helpfully. So developers add a second stage: fine-tuning with human feedback. Human reviewers rank example answers — helpful over harmful, honest over evasive — and the model is adjusted to favor the better style. This process, called RLHF, is why a chatbot answers your question instead of simply continuing your sentence with more questions of its own.</p>
 <h2 id="why-it-sometimes-sounds-sure-but-is-wrong">Why does it sound sure but get things wrong?</h2>
-<p>Here is the crucial limitation. The model is not consulting a database of verified facts; it is producing the most plausible-sounding continuation. Usually plausibility and truth coincide, because true statements dominated its training material. But when its knowledge runs out, the machinery does not stop — it keeps generating smooth, confident text anyway. Researchers call these inventions hallucinations. It is the single most important thing to understand about chatbots: fluency is their native skill; accuracy is a side effect. Treat them like a brilliant, well-read assistant that cannot cite its sources and struggles to say "I don't know" — impressive, genuinely useful, and always worth double-checking.</p>
+<p>Here is the crucial limitation. The model is not consulting a database of verified facts; it is producing the most plausible-sounding continuation. Usually plausibility and truth coincide, because true statements dominated its training material. But when its knowledge runs out, the machinery does not stop — it keeps generating smooth, confident text anyway. Researchers call these inventions hallucinations — a failure mode that matters most when the same underlying technology is put to serious work, from <a href="ai-finds-crack-post-quantum-encryption.html">probing post-quantum encryption</a> to <a href="ai-names-unknown-molecules-iceberg.html">naming unknown molecules</a>, where outputs must be checked rather than trusted. It is the single most important thing to understand about chatbots: fluency is their native skill; accuracy is a side effect. Treat them like a brilliant, well-read assistant that cannot cite its sources and struggles to say "I don't know" — impressive, genuinely useful, and always worth double-checking.</p>
 <h2 id="a-worked-example-start-to-finish">A worked example, start to finish</h2>
-<p>Putting the pieces together makes the machinery easier to picture. Suppose you type a 100-word question. Before anything clever happens, your text is chopped into roughly 130 tokens — chunks of a few characters each, since one token is about three-quarters of an English word. The transformer then processes those tokens through dozens of attention layers, weighing which words matter most to which others, the way attention links "it" to "animal" rather than "street" in the classic example sentence. Then generation begins: the model predicts the most likely next token, adds it to the sequence, and repeats — piece by piece, until a full reply exists. Every word was chosen as the most plausible continuation of everything before it.</p>
-<p>That picture also explains both the strengths and the failure modes. Pretraining on a vast library of text, with the endless homework of guessing hidden tokens, is what produces translation, summarizing and step-by-step reasoning as side effects. Fine-tuning with human feedback — RLHF, where reviewers rank helpful answers above harmful ones — is what turns a text continuer into something that answers questions. But neither stage installs a fact-checker. When the model's knowledge runs out, generation does not stop; it produces smooth, confident text anyway, and that is a hallucination.</p>
-<h2>Questions readers ask</h2>
+<p>Try a concrete prompt: "Write a haiku about autumn rain." The model does not plan the poem and then type it. It generates one token at a time, each time scoring thousands of possible continuations and picking from the likely ones. After "Autumn rain on the," words like "roof," "window" and "pavement" score highly; "banana" scores near zero. A degree of randomness in that pick — a setting engineers call temperature — is why asking the same question twice can produce two different haikus, and why lowering it makes answers more predictable but blander.</p>
+<p>Two practical consequences follow. First, the model has no memory beyond the conversation you feed it: everything it "knows" about your chat sits in a context window of tokens, and when that window fills, early parts of the conversation fall out of view — which is why long chats can seem to forget their beginning. Second, because each token is chosen for plausibility rather than verified truth, a fluent answer about a real person or date deserves the same check you would give a confident stranger. The machinery is remarkable; the checking is still your job.</p>
+  <h2>Questions readers ask</h2>
 <p><strong>Does a chatbot understand what it says?</strong> Not in the human sense. It tracks patterns in how words relate to one another across an enormous amount of training text. The result can read like understanding, which is exactly why it deserves both use and caution.</p>
-<p><strong>What are parameters, in plain terms?</strong> They are the adjustable internal settings tuned during training — every wrong guess nudges them. GPT-3 had 175 billion of them in 2020, and the largest models today are bigger still.</p>
+<p><strong>What are parameters, in plain terms?</strong> They are the adjustable internal settings tuned during training — every wrong guess nudges them. GPT-3 had 175 billion of them in 2020, and the largest models as of 2026 are bigger still.</p>
 <p><strong>How should I use one safely?</strong> Treat it like a brilliant, well-read assistant that cannot cite its sources and struggles to say "I don't know." Double-check anything that matters — because fluency is the native skill, and accuracy is a side effect.</p>
 
   </div>
@@ -372,7 +372,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       <a class="more-card" href="robots-report-for-work.html">
         <span class="category cat-AITech">AI & Technology</span>
         <h3>Robots Report for Work: The Machines Joining the Workforce</h3>
-        <p>Four million robots already work in the world's factories. Now humanoid machines are applying for warehouse jobs.</p>
+        <p>Five million robots already work in the world’s factories. Now humanoid machines are applying for warehouse jobs.</p>
         <span class="go">Read Article &rarr;</span>
       </a>
       <a class="more-card" href="global-chip-factories-race.html">
@@ -383,7 +383,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       </a>
       <a class="more-card" href="fusion-energy-record-year.html">
         <span class="category cat-World">World News</span>
-        <h3>Fusion Energy's Record Run: Power Like the Sun</h3>
+        <h3>Fusion Energy’s Record Year, Explained</h3>
         <p>A record laser shot in California, a giant reactor rising in France, and nearly $10 billion of private bets — fusion is having a record run.</p>
         <span class="go">Read Article &rarr;</span>
       </a>

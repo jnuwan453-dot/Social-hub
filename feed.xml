@@ -1,20 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://purl.org/rss/1.0/modules/content/" xmlns:ns2="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
-    <title>Global Social Hub</title>
-    <link>https://theglobalsocialhub.com/</link>
-    <description>Science, space and technology — explained in plain English.</description>
-    <language>en-us</language>
-    <ns0:link href="https://theglobalsocialhub.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 10:43:23 +0000</lastBuildDate>
-    <image>
-      <url>https://theglobalsocialhub.com/home-banner.webp</url>
-      <title>Global Social Hub</title>
-      <link>https://theglobalsocialhub.com/</link>
-    </image>
-    <item>
-      <title>What Is a Black Hole? Explained Simply</title>
-      <link>https://theglobalsocialhub.com/articles/what-is-a-black-hole.html</link>
+    <title>What Is a Black Hole? Explained Simply</title>
+<link>https://theglobalsocialhub.com/articles/what-is-a-black-hole.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/what-is-a-black-hole.html</guid>
       <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
       <description>A black hole is gravity so strong that not even light can escape. How black holes form, what the event horizon really is, and what would happen if you fell in.</description>
@@ -63,8 +51,8 @@
       <enclosure url="https://theglobalsocialhub.com/black-hole-hook.webp" length="101010" type="image/webp"/>
     </item>
     <item>
-      <title>39 Minutes of Artificial Sun: Record</title>
-      <link>https://theglobalsocialhub.com/articles/west-tokamak-39-minute-plasma-record.html</link>
+      <title>WEST Tokamak Sets 38-Minute Fusion Plasma Record</title>
+<link>https://theglobalsocialhub.com/articles/west-tokamak-39-minute-plasma-record.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/west-tokamak-39-minute-plasma-record.html</guid>
       <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
       <description>France's WEST tokamak held a plasma near 72 million °F for 38 minutes 42 seconds — a world record for energy injected into a fusion plasma.</description>
@@ -430,8 +418,8 @@
       <enclosure url="https://theglobalsocialhub.com/lemon-planet-hook.webp" length="123306" type="image/webp"/>
     </item>
     <item>
-      <title>Dead Stars Meet 46 Minutes, Part 79 Days</title>
-      <link>https://theglobalsocialhub.com/articles/neutron-stars-46-minute-meeting-psr-j0653.html</link>
+      <title>Dead Stars Meet for 46 Minutes, Then Part for 79 Days</title>
+<link>https://theglobalsocialhub.com/articles/neutron-stars-46-minute-meeting-psr-j0653.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/neutron-stars-46-minute-meeting-psr-j0653.html</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
       <description>China's FAST telescope found two neutron stars on the most stretched orbit ever measured — eccentricity 0.9924, a 46-minute close pass, and a merger in 2.5.</description>
@@ -539,8 +527,8 @@
       <enclosure url="https://theglobalsocialhub.com/turkana-hook.webp" length="143688" type="image/webp"/>
     </item>
     <item>
-      <title>AI Finds Crack in Quantum Encryption</title>
-      <link>https://theglobalsocialhub.com/articles/ai-finds-crack-post-quantum-encryption.html</link>
+      <title>AI Finds Theoretical Flaw in Quantum-Proof Encryption — Nothing Is Broken</title>
+<link>https://theglobalsocialhub.com/articles/ai-finds-crack-post-quantum-encryption.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/ai-finds-crack-post-quantum-encryption.html</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
       <description>Anthropic's AI found a faster quantum attack on the math behind post-quantum encryption. At real key sizes it is slower than old attacks — nothing is broken.</description>
@@ -605,8 +593,8 @@
       <enclosure url="https://theglobalsocialhub.com/rassvet-hook.webp" length="60726" type="image/webp"/>
     </item>
     <item>
-      <title>Earth's 2nd-Oldest Rock, Plate Tectonics</title>
-      <link>https://theglobalsocialhub.com/articles/china-oldest-rocks-plate-tectonics.html</link>
+      <title>Earth&#x27;s Second-Oldest Rock Hints Plate Tectonics Began Early</title>
+<link>https://theglobalsocialhub.com/articles/china-oldest-rocks-plate-tectonics.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/china-oldest-rocks-plate-tectonics.html</guid>
       <pubDate>Thu, 10 Dec 2026 01:00:00 +0000</pubDate>
       <description>A rock outcrop in China dated to 3.951 billion years hints that Earth's crust was already being buried and recycled like plate tectonics — with one big caveat.</description>
@@ -819,8 +807,8 @@
       <enclosure url="https://theglobalsocialhub.com/renewables-hook.webp" length="173752" type="image/webp"/>
     </item>
     <item>
-      <title>AI Data Centers in Space: A Million Plan</title>
-      <link>https://theglobalsocialhub.com/articles/ai-data-centers-in-space-starmind.html</link>
+      <title>AI Data Centers in Space: A Million-Satellite Plan</title>
+<link>https://theglobalsocialhub.com/articles/ai-data-centers-in-space-starmind.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/ai-data-centers-in-space-starmind.html</guid>
       <pubDate>Thu, 03 Dec 2026 01:00:00 +0000</pubDate>
       <description>SpaceX is licensed to deploy up to a million 'Starmind' satellites carrying AI computers. Why data centers are going to space — and why the number is startling.</description>
@@ -1379,8 +1367,8 @@
       <enclosure url="https://theglobalsocialhub.com/quantum-hook.webp" length="69256" type="image/webp"/>
     </item>
     <item>
-      <title>Robots at Work: 4 Million in Factories</title>
-      <link>https://theglobalsocialhub.com/articles/robots-report-for-work.html</link>
+      <title>Robots at Work: 5 Million in Factories</title>
+<link>https://theglobalsocialhub.com/articles/robots-report-for-work.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/robots-report-for-work.html</guid>
       <pubDate>Thu, 26 Nov 2026 01:00:00 +0000</pubDate>
       <description>More than 4 million industrial robots now work in factories and warehouses, and humanoids are clocking in for the first time. What this means for human jobs.</description>
