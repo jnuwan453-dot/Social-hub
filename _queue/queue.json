@@ -749,5 +749,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-29",
+    "display_date": "December 29, 2026",
+    "file": "quadrantid-meteor-shower-2027-peak-how-to-watch.html",
+    "title": "Quadrantid Meteor Shower 2027: Peak Date, Best Time and How to Watch",
+    "card_category": "Space",
+    "card_text": "The Quadrantids peak on the night of January 3–4, 2027, under a slim crescent Moon — but the show lasts only a few hours. Exact peak time, honest meteor counts, and how to watch.",
+    "image": "https://theglobalsocialhub.com/quadrantids-2027-hook.webp",
+    "image_alt": "Illustration of a bright orange Quadrantid fireball streaking across a starry winter night sky over a frozen lake, with a thin crescent Moon",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-19",
+    "approval_note": "Task 4/4 approved by Nuwan 2026-12-19: seasonal Quadrantids article (sample ~/workspace/seo-seasonal2-sample-dec19/, NASA/IMO verified Dec 28-Jan 12, peak Jan 3-4) queued as one of the Dec 29 pair, 04:30 Asia/Colombo. Dec 29 was empty (both slots); second slot that day still open. Pinterest pin only after the article is live (Dec 29+), never before."
   }
 ]
