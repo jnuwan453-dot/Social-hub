@@ -12,6 +12,7 @@ SNIPPET = (
     '  OneSignalDeferred.push(async function(OneSignal) {\n'
     '    await OneSignal.init({\n'
     f'      appId: "{app_id}",\n'
+    '      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 1, timeDelay: 15 } }] } },\n'
     '    });\n'
     '  });\n'
     '</script>\n'

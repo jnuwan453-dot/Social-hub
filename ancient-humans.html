@@ -871,6 +871,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   OneSignalDeferred.push(async function(OneSignal) {
     await OneSignal.init({
       appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 1, timeDelay: 15 } }] } },
     });
   });
 </script>
@@ -1004,6 +1005,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   </div>
 <div class="footer-bottom">Follow our Facebook page: <a href="https://www.facebook.com/TheGlobalSocialHub1" target="_blank" rel="noopener noreferrer">Global Social Hub</a></div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<style id="tap-targets">/* Mobile tap targets >=48px (2026-12-19) */@media (max-width:700px){nav a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box}footer a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box;padding:12px 8px;margin:2px 0}}</style>
 <!--XMAS2026--><style id="xmas-gsh">body::before{content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;background:repeating-linear-gradient(90deg,#c9a227 0 18px,#7a1f2b 18px 36px,#14532d 36px 54px,#e8e3d5 54px 72px)}.xmas-badge{position:fixed;bottom:16px;right:14px;z-index:9998;background:rgba(10,18,38,.92);color:#f3d27a;border:1px solid rgba(243,210,122,.55);padding:8px 14px;border-radius:999px;font:600 13px system-ui;letter-spacing:.04em;box-shadow:0 8px 24px rgba(0,0,0,.25)}.xmas-badge::before{content:"✦ "}.xmas-snow{position:fixed;inset:0;pointer-events:none;z-index:9997;background-image:radial-gradient(circle,rgba(255,255,255,.9) 1.2px,transparent 1.6px),radial-gradient(circle,rgba(255,255,255,.6) 1px,transparent 1.4px);background-size:180px 180px,260px 260px;background-position:20px 30px,90px 120px;opacity:.35}@media(max-width:600px){.xmas-badge{bottom:10px;right:10px;padding:5px 10px;font-size:11px;opacity:.92;pointer-events:none}body{padding-bottom:44px}}</style><div class="xmas-snow"></div><div class="xmas-badge">Merry Christmas</div><script>if(Date.now()>Date.parse("2026-12-26T23:59:59+05:30")){document.querySelectorAll("#xmas-gsh,#xmas-ts,.xmas-badge,.xmas-snow,.xmas-dots").forEach(function(e){e.remove()});document.body.style.setProperty("--xmas-off","1");var s=document.createElement("style");s.textContent="body::before{display:none!important}";document.head.appendChild(s)}</script><!--/XMAS2026-->
 </body>
 </html>

@@ -1,239 +1,447 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://theglobalsocialhub.com/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/about.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/author.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/privacy-policy.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/terms.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/contact.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/artemis-back-to-the-moon.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/bepicolombo-mercury-orbit.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/crispr-gene-editing-explained.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/deep-ocean-explained.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/dinosaur-blood-heme-fossil.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/europa-clipper-jupiter-mission.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/fusion-energy-record-year.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/global-chip-factories-race.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/gobekli-tepe-oldest-temple.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/hera-dart-crater-dimorphos.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/how-ai-chatbots-work.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/how-gps-works.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/how-starlink-works.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/human-brain-86-billion-neurons.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/k2-18b-search-for-life.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/kessler-syndrome-space-junk.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/moon-south-pole-space-race.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/new-species-discovered-2025.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/quantum-computing-explained.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/robots-report-for-work.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/sagittarius-a-black-hole.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/supervolcanoes-yellowstone-explained.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/voyager-farthest-human-object.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/turning-carbon-dioxide-into-fuel-with-light.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/articles/nuclear-spaceship-mars-sr1-freedom.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/space.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/science.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/discoveries.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/ai-technology.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/world-news.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/how-we-research.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/corrections.html</loc><lastmod>2026-12-19</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://theglobalsocialhub.com/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/home-banner.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/about.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/author.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/privacy-policy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/terms.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/contact.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/artemis-back-to-the-moon.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/artemis-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/bepicolombo-mercury-orbit.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/bepicolombo-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/crispr-gene-editing-explained.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/crispr-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/deep-ocean-explained.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/deep-ocean-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/dinosaur-blood-heme-fossil.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/dinosaur-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/europa-clipper-jupiter-mission.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/europa-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/fusion-energy-record-year.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/fusion-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/global-chip-factories-race.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/chip-race-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/gobekli-tepe-oldest-temple.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/gobekli-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/hera-dart-crater-dimorphos.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/hera-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/how-ai-chatbots-work.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/chatbots-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/how-gps-works.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/gps-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/how-starlink-works.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/starlink-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/human-brain-86-billion-neurons.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/brain-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/k2-18b-search-for-life.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/k218b-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/kessler-syndrome-space-junk.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/kessler-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/moon-south-pole-space-race.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/moon-south-pole-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/new-species-discovered-2025.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/new-species-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/quantum-computing-explained.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/quantum-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/robots-report-for-work.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/robots-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/sagittarius-a-black-hole.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/sagittarius-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/supervolcanoes-yellowstone-explained.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/supervolcano-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/voyager-farthest-human-object.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/voyager-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/turning-carbon-dioxide-into-fuel-with-light.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/co2-fuel-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/nuclear-spaceship-mars-sr1-freedom.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/nuclear-spaceship-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/space.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/science.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/discoveries.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/ai-technology.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/world-news.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/how-we-research.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/corrections.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/homo-erectus-teeth-china-discovery.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/homo-erectus-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/ai-data-centers-in-space-starmind.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/starmind-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/renewable-energy-passes-coal.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/renewables-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/asteroid-bennu-phosphoesters.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/bennu-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/gaia-data-release-4-star-map.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/gaia-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/euclid-most-distant-quasar-dun-aonghasa.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/euclid-quasar-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/wooden-satellite-arbosat-iss-test.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/arbosat-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/age-on-other-planets.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/artemis-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/space-travel-time-calculator.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/nuclear-spaceship-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/space-science-quiz.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/gobekli-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/wallabies-first-animal-transport-42000-years.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/wallaby-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/beta-pictoris-d-hidden-planet-webb.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/betapic-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/china-oldest-rocks-plate-tectonics.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/china-rocks-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/flip-software-finds-hidden-planet-webb-data.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/flip-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/enceladus-e-ring-grains-ocean.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/enceladus-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/russia-rassvet-starlink-rival-third-launch.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/rassvet-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/africa-splitting-turkana-rift-necking.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/turkana-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/ai-finds-crack-post-quantum-encryption.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/quantum-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/battery-waste-32-billion-unitar-report.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/battery-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/phantom-galaxy-m74-doubled-in-size.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/m74-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/neutron-stars-46-minute-meeting-psr-j0653.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/neutron-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/oldest-elephant-butchery-ethiopia-2-6-million-years.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/elephant-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/this-week-in-space-science-dec-7-13-2026.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/weekly-digest-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/lemon-shaped-pulsar-planet-psr-j2322-2650b.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/lemon-planet-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/cartagena-390-skulls-roman-amphitheater.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/cartagena-skulls-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/ai-names-unknown-molecules-iceberg.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/iceberg-hook.webp</image:loc></image:image>
   </url>
-  <url><loc>https://theglobalsocialhub.com/black-holes.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/artemis-and-the-moon.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/webb-telescope.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/ancient-humans.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url>
+    <loc>https://theglobalsocialhub.com/black-holes.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/sagittarius-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/artemis-and-the-moon.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/artemis-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/webb-telescope.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/betapic-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/ancient-humans.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://theglobalsocialhub.com/gobekli-hook.webp</image:loc></image:image>
+  </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/whirligig-beetle-vanishes-underwater-tenth-second.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/whirligig-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/cooling-overtakes-heating-iea-2026.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/cooling-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/roman-telescope-first-images-l2.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/roman-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/ice-age-france-woman-siberian-dna.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/iceage-dna-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/what-is-a-black-hole.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/black-hole-hook.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/articles/west-tokamak-39-minute-plasma-record.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/west-tokamak-hook.webp</image:loc></image:image>
   </url>
-  <url><loc>https://theglobalsocialhub.com/editorial-policy.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://theglobalsocialhub.com/fact-checking-policy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url>
+    <loc>https://theglobalsocialhub.com/editorial-policy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/fact-checking-policy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
+  </url>
 </urlset>

@@ -95,8 +95,30 @@ SITEMAP_TEMPLATE = """  <url>
     <lastmod>{date}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
+{image_block}  </url>
 """
+IMAGE_NS = 'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"'
+
+
+def sitemap_image_block(entry: dict) -> str:
+    """Image-sitemap entry from the queued article's og:image
+    (2026-12-19), falling back to the queue entry's card image.
+    Empty when neither exists — never invent an image URL."""
+    from xml.sax.saxutils import escape as xml_escape
+
+    image = ""
+    src = QUEUE_DIR / entry["file"]
+    if src.exists():
+        match = re.search(r'property="og:image" content="([^"]+)"',
+                          src.read_text(encoding="utf-8", errors="ignore"))
+        if match:
+            image = match.group(1).replace("&amp;", "&")
+    if not image:
+        image = entry.get("image", "")
+    if not image:
+        return ""
+    return (f"    <image:image><image:loc>{xml_escape(image)}"
+            f"</image:loc></image:image>\n")
 
 
 def card_srcset_attrs(entry: dict) -> str:
@@ -219,14 +241,25 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
     # entry date). Homepage + category page lastmod moves to the same
     # date because this publish changes those pages.
     loc = f"{SITE}/articles/{fname}"
+    if IMAGE_NS not in sitemap_text:
+        sitemap_text = sitemap_text.replace(
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            + IMAGE_NS + '>', 1)
+        changed = True
     if loc not in sitemap_text:
-        block = SITEMAP_TEMPLATE.format(site=SITE, file=fname, date=entry["date"])
+        block = SITEMAP_TEMPLATE.format(
+            site=SITE, file=fname, date=entry["date"],
+            image_block=sitemap_image_block(entry))
         sitemap_text = sitemap_text.replace("</urlset>", block + "</urlset>")
         changed = True
         print(f"Added {fname} to sitemap.xml")
     def bump_lastmod(sm_text, page_loc):
-        pat = re.compile(r'(<url><loc>' + re.escape(page_loc) + r'</loc>)'
-                         r'(<lastmod>\d{4}-\d{2}-\d{2}</lastmod>)?')
+        # Handles both the old one-line <url><loc>..</loc><lastmod>..
+        # form and the multiline image-sitemap form.
+        pat = re.compile(
+            r'(<loc>' + re.escape(page_loc) + r'</loc>\s*)'
+            r'(<lastmod>\d{4}-\d{2}-\d{2}</lastmod>)?')
         if pat.search(sm_text):
             return pat.sub(
                 lambda m: m.group(1) + f'<lastmod>{entry["date"]}</lastmod>',
