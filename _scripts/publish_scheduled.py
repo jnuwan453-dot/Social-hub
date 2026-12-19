@@ -30,8 +30,14 @@ Each approved entry whose "date" is today or earlier
 
 The script is idempotent: already-published entries, existing article
 files, existing homepage cards, existing category cards and existing
-sitemap URLs are all skipped safely. It never touches news.json or
-the news workflow.
+sitemap URLs are all skipped safely.
+
+Homepage layout (Variant A2, approved 2026-12-19): after publishing,
+the homepage is de-duplicated — Latest Articles is capped at 12 and
+never repeats the hero/Start Here cards, and each homepage category
+row shows 3 same-category articles that appear nowhere else on the
+homepage (newest first, backfilled from the category pages). Without
+this, Latest grew by 2 cards a day forever (35 cards by 2026-12-19).
 
 For testing, set PUBLISH_DATE=YYYY-MM-DD to override "today".
 """
@@ -199,6 +205,125 @@ def ensure_photo_first(text: str) -> str:
     return text[:cat.start()] + f + text[cat.start():]
 
 
+CARD_RE = re.compile(r'<article class="feature-card".*?</article>', re.S)
+
+
+def _parse_cards(text: str, base: int = 0):
+    """Feature cards in text: href, category, date, block, span."""
+    cards = []
+    for match in CARD_RE.finditer(text):
+        block = match.group(0)
+        href_match = re.search(r'href="(articles/[^"]+)"', block)
+        if not href_match:
+            continue
+        cat_match = re.search(r'data-category="([^"]+)"', block)
+        date_match = re.search(r'&middot;\s*([A-Z][a-z]+ \d{1,2}, \d{4})', block)
+        try:
+            when = (datetime.strptime(date_match.group(1), "%B %d, %Y").date()
+                    if date_match else date(2020, 1, 1))
+        except ValueError:
+            when = date(2020, 1, 1)
+        cards.append({
+            "href": href_match.group(1),
+            "cat": (cat_match.group(1).replace("&amp;", "&")
+                    if cat_match else ""),
+            "date": when,
+            "block": block,
+            "start": base + match.start(),
+            "end": base + match.end(),
+        })
+    return cards
+
+
+def dedupe_homepage(index_text: str, category_texts: dict) -> str:
+    """Variant A2 homepage layout: Latest capped at 12 with no
+    hero/Start Here repeats; each category row 3 same-category cards
+    found nowhere else on the homepage. Idempotent."""
+    # Card pool: homepage cards first, then every category page's
+    # cards (the complete same-category archive). Longest block wins
+    # so the richest card (date/read-time meta) is the one reused.
+    pool = {}
+    sources = [index_text]
+    for page_name in CATEGORY_PAGES.values():
+        if page_name in category_texts:
+            sources.append(category_texts[page_name])
+        elif (ROOT / page_name).exists():
+            sources.append((ROOT / page_name).read_text(encoding="utf-8"))
+    for source in sources:
+        for card in _parse_cards(source):
+            current = pool.get(card["href"])
+            if current is None or len(card["block"]) > len(current["block"]):
+                pool[card["href"]] = card
+    # Newest first; href as a stable tiebreak so runs are idempotent.
+    newest = sorted(pool.values(),
+                    key=lambda c: (c["date"], c["href"]), reverse=True)
+
+    def section_span(marker, next_marker):
+        start = index_text.find(marker)
+        if start == -1:
+            return None
+        end = index_text.find(next_marker, start) if next_marker else len(index_text)
+        return start, (end if end != -1 else len(index_text))
+
+    hero = section_span('<section class="hero">', '<section id="start-here">')
+    start_here = section_span('<section id="start-here">', '<section id="latest">')
+    latest = section_span('<section id="latest">', '<section id="tools">')
+    if not hero or not start_here or not latest:
+        print("ERROR: homepage sections not found for de-duplication")
+        sys.exit(1)
+
+    used = set(re.findall(r'href="(articles/[^"]+)"',
+                          index_text[hero[0]:start_here[0]]))
+    used |= {c["href"] for c in
+             _parse_cards(index_text[start_here[0]:start_here[1]])}
+
+    edits = []  # (start, end, replacement) on original offsets
+
+    # Latest: keep its own order (newest first), drop hero/Start Here
+    # repeats and anything past 12; backfill from the pool if the
+    # removals left fewer than 12.
+    latest_cards = _parse_cards(index_text[latest[0]:latest[1]], latest[0])
+    keep = []
+    for card in latest_cards:
+        if card["href"] in used or card["href"] in keep:
+            continue
+        keep.append(card["href"])
+        if len(keep) == 12:
+            break
+    for card in newest:
+        if len(keep) >= 12:
+            break
+        if card["href"] not in used and card["href"] not in keep:
+            keep.append(card["href"])
+    kept_blocks = {c["href"]: c["block"] for c in latest_cards}
+    if latest_cards:
+        blocks = [kept_blocks.get(href, pool[href]["block"]) for href in keep]
+        edits.append((latest_cards[0]["start"], latest_cards[-1]["end"],
+                      "\n      ".join(blocks)))
+    used |= set(keep)
+
+    # Category rows: 3 same-category cards not used anywhere above.
+    for row in re.finditer(r'<section class="cat-row">', index_text):
+        row_end = index_text.find("<section", row.end())
+        if row_end == -1:
+            row_end = len(index_text)
+        row_cards = _parse_cards(index_text[row.start():row_end], row.start())
+        if not row_cards:
+            continue
+        category = row_cards[0]["cat"]
+        picks = [c for c in newest
+                 if c["cat"] == category and c["href"] not in used][:3]
+        used |= {c["href"] for c in picks}
+        edits.append((row_cards[0]["start"], row_cards[-1]["end"],
+                      "\n      ".join(c["block"] for c in picks)))
+
+    for start, end, replacement in sorted(edits, reverse=True):
+        index_text = index_text[:start] + replacement + index_text[end:]
+    print(f"Homepage de-duplicated: Latest {len(keep)}, "
+          f"{len(used)} unique article cards, repeats 0")
+    return index_text
+
+
 def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text):
     """Publish one queue entry.
     Returns (index_text, sitemap_text, category_text, changed).
@@ -334,6 +459,10 @@ def main() -> int:
     if not published_any:
         print("No article due today.")
         return 0
+
+    # Variant A2 layout: cap/de-duplicate the homepage so repeats
+    # never return with a publish (approved 2026-12-19).
+    index_text = dedupe_homepage(index_text, category_texts)
 
     with open(INDEX_HTML, "w", encoding="utf-8") as fh:
         fh.write(index_text)

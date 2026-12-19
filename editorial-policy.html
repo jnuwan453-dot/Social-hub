@@ -671,16 +671,6 @@ select:focus-visible {
 
 /* ===== PROFESSIONAL UPGRADE 2026-11-26 ===== */
 
-/* Latest headlines ticker */
-.ticker { background:var(--navy); border-top:1px solid rgba(255,255,255,.08); }
-.ticker[hidden] { display:none; }
-.ticker-inner { max-width:1240px; margin:auto; padding:9px 24px; display:flex; align-items:center; gap:13px; }
-.ticker-label { flex:0 0 auto; background:var(--red); color:#fff; font-size:10px; font-weight:bold; letter-spacing:1.4px; padding:4px 9px; border-radius:4px; text-transform:uppercase; display:inline-flex; align-items:center; }
-.ticker-label i { width:7px; height:7px; border-radius:50%; background:#fff; margin-right:6px; animation:tblink 1.6s infinite; }
-@keyframes tblink { 0%,100% { opacity:1; } 50% { opacity:.25; } }
-.ticker-text { color:#e7eef6; font-size:13.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; transition:opacity .35s; }
-.ticker-text:hover { color:var(--gold); }
-.ticker-text.fade { opacity:0; }
 
 /* Hero date line + stat chips */
 .hero-meta { margin-top:20px; color:#9fb4c9; font-size:12.5px; letter-spacing:.4px; }
@@ -723,11 +713,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .footer-bottom a:hover { text-decoration:underline; }
 
 @media (max-width:760px) {
-  .ticker-inner { padding:9px 16px; }
   .sources-strip { margin-top:-8px; }
 }
 @media (prefers-reduced-motion:reduce) {
-  .ticker-label i { animation:none; }
   html { scroll-behavior:auto; }
 }
 
@@ -916,14 +904,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   </nav>
 
 </div>
-
-<div class="ticker" id="ticker" hidden>
-  <div class="ticker-inner">
-    <span class="ticker-label"><i></i>Latest</span>
-    <a class="ticker-text" id="ticker-text" href="#" target="_blank" rel="noopener noreferrer">Loading the latest headlines...</a>
-  </div>
-</div>
-
 
 <main>
 <div class="crumb"><a href="index.html">Home</a> &rsaquo; Editorial Policy</div>

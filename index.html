@@ -355,7 +355,6 @@ main {
 
 /* STORY GRID */
 
-.story-grid {
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:21px;
@@ -580,7 +579,6 @@ select:focus-visible {
 
   .hero-art { min-height:340px; }
 
-  .story-grid {
     grid-template-columns:repeat(2,minmax(0,1fr));
   }
 
@@ -659,7 +657,6 @@ select:focus-visible {
     min-width:0;
   }
 
-  .story-grid {
     grid-template-columns:1fr;
     gap:17px;
   }
@@ -677,16 +674,6 @@ select:focus-visible {
 
 /* ===== PROFESSIONAL UPGRADE 2026-11-26 ===== */
 
-/* Latest headlines ticker */
-.ticker { background:var(--navy); border-top:1px solid rgba(255,255,255,.08); }
-.ticker[hidden] { display:none; }
-.ticker-inner { max-width:1240px; margin:auto; padding:9px 24px; display:flex; align-items:center; gap:13px; }
-.ticker-label { flex:0 0 auto; background:var(--red); color:#fff; font-size:10px; font-weight:bold; letter-spacing:1.4px; padding:4px 9px; border-radius:4px; text-transform:uppercase; display:inline-flex; align-items:center; }
-.ticker-label i { width:7px; height:7px; border-radius:50%; background:#fff; margin-right:6px; animation:tblink 1.6s infinite; }
-@keyframes tblink { 0%,100% { opacity:1; } 50% { opacity:.25; } }
-.ticker-text { color:#e7eef6; font-size:13.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; transition:opacity .35s; }
-.ticker-text:hover { color:var(--gold); }
-.ticker-text.fade { opacity:0; }
 
 /* Hero date line + stat chips */
 .hero-meta { margin-top:20px; color:#9fb4c9; font-size:12.5px; letter-spacing:.4px; }
@@ -714,9 +701,6 @@ select:focus-visible {
 
 /* Featured first live story */
 @media (min-width:761px) {
-  .story-grid > .live-news-card:first-child { grid-column:span 2; }
-  .story-grid > .live-news-card:first-child .story-image { aspect-ratio:16/9; height:auto; min-height:0; }
-  .story-grid > .live-news-card:first-child h3 { font-size:26px; }
 }
 
 /* Back to top */
@@ -729,11 +713,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .footer-bottom a:hover { text-decoration:underline; }
 
 @media (max-width:760px) {
-  .ticker-inner { padding:9px 16px; }
   .sources-strip { margin-top:-8px; }
 }
 @media (prefers-reduced-motion:reduce) {
-  .ticker-label i { animation:none; }
   html { scroll-behavior:auto; }
 }
 
@@ -856,7 +838,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .res-chip{display:inline-flex;align-items:center;gap:8px;background:white;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:13px;color:var(--ink);text-decoration:none;box-shadow:var(--shadow)}
 .res-chip:hover{border-color:var(--blue)}
 .res-chip .res-tag{font-size:10px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:#8a6d1d;background:#fdf6e0;padding:3px 7px;border-radius:4px}
-.headlines-note{color:var(--muted);font-size:13px;margin-top:-6px}
 .crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}
 .home-banner{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin:26px 0 4px}
 .home-banner img{width:100%;height:auto;display:block}
@@ -939,13 +920,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 </div>
 
-<div class="ticker" id="ticker" hidden>
-  <div class="ticker-inner">
-    <span class="ticker-label"><i></i>Latest</span>
-    <a class="ticker-text" id="ticker-text" href="#" target="_blank" rel="noopener noreferrer">Loading the latest headlines...</a>
-  </div>
-</div>
-
 <main>
 
   <section class="hero">
@@ -962,7 +936,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
         important stories shaping our world.
       </p>
 
-      <div class="hero-meta"><strong id="today-date"></strong> &middot; News links updated every 6 hours</div>
+      <div class="hero-meta"><strong id="today-date"></strong> &middot; New stories every day</div>
 
       <a class="hero-btn" href="#articles">
         Explore Latest Stories →
@@ -970,7 +944,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
       <div class="hero-stats">
         <span class="stat-chip">Trusted Sources</span>
-        <span class="stat-chip">News Updated Every 6 Hours</span>
+        <span class="stat-chip">New Stories Daily</span>
         <span class="stat-chip">Space &middot; Science &middot; AI &middot; World News</span>
       </div>
 
@@ -1009,7 +983,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
   <div class="sources-strip">
     <span class="src-label">Our Sources</span>
-    <span>Stories from <strong>NASA</strong> &middot; <strong>ESA</strong> &middot; <strong>ScienceDaily</strong> &middot; <strong>TechCrunch</strong> &middot; <strong>Phys.org</strong> &mdash; stories link to the original publishers where available.</span>
+    <span>Stories from <strong>NASA</strong> &middot; <strong>ESA</strong> &middot; <strong>ScienceDaily</strong> &middot; <strong>TechCrunch</strong> &middot; <strong>Phys.org</strong> &mdash; every story is researched from primary sources.</span>
   </div>
 
 
@@ -1881,34 +1855,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     </div>
     <div class="feature-grid">
 
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/west-tokamak-hook.webp" srcset="https://theglobalsocialhub.com/west-tokamak-hook-480w.webp 480w, https://theglobalsocialhub.com/west-tokamak-hook-800w.webp 800w, https://theglobalsocialhub.com/west-tokamak-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Illustration of a glowing orange plasma ring inside a tokamak fusion reactor chamber, with the words 39 Minutes of Artificial Sun" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>39 Minutes of Artificial Sun: France's Fusion Machine Just Broke a World Record</h3>
-          <p>France's WEST tokamak held a plasma near 72 million °F for 38 minutes 42 seconds — a world record for energy injected into a fusion plasma.</p>
-          <div class="story-meta">Global Social Hub &middot; December 19, 2026 &middot; 7 min read</div>
-          <a class="read-link" href="articles/west-tokamak-39-minute-plasma-record.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/black-hole-hook.webp" srcset="https://theglobalsocialhub.com/black-hole-hook-480w.webp 480w, https://theglobalsocialhub.com/black-hole-hook-800w.webp 800w, https://theglobalsocialhub.com/black-hole-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Illustration of a black hole with a glowing orange accretion disk bending light around its dark shadow, with the words What Is a Black Hole?" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>What Is a Black Hole? The Point of No Return, Explained</h3>
-          <p>A black hole is where gravity wins completely: past its event horizon, nothing escapes, not even light. How they form, the ones we have photographed, and what falling in would really be like.</p>
-          <div class="story-meta">Global Social Hub &middot; December 19, 2026 &middot; 9 min read</div>
-          <a class="read-link" href="articles/what-is-a-black-hole.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/iceage-dna-hook.webp" srcset="https://theglobalsocialhub.com/iceage-dna-hook-480w.webp 480w, https://theglobalsocialhub.com/iceage-dna-hook-800w.webp 800w, https://theglobalsocialhub.com/iceage-dna-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="An Ice Age woman in fur clothing at a rock shelter above a frozen valley, with the words Siberia in Her DNA" loading="lazy" width="1600" height="900">
@@ -1921,22 +1867,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/ice-age-france-woman-siberian-dna.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/roman-hook.webp" srcset="https://theglobalsocialhub.com/roman-hook-480w.webp 480w, https://theglobalsocialhub.com/roman-hook-800w.webp 800w, https://theglobalsocialhub.com/roman-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="NASA Roman space telescope above a field of galaxies and nebula, with the words Roman Opened Its Eyes" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Roman Opened Its Eyes: 300 Million Stars in One Mosaic</h3>
-          <p>NASA's Roman telescope released its first seven views on Dec. 7, then reached its orbit a million miles from Earth a day later. Inside the 10-gigapixel debut — and what it means for dark energy, dark matter and distant planets.</p>
-          <div class="story-meta">Global Social Hub &middot; December 18, 2026 &middot; 10 min read</div>
-          <a class="read-link" href="articles/roman-telescope-first-images-l2.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
       <article class="feature-card" data-category="World News">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/cooling-hook.webp" srcset="https://theglobalsocialhub.com/cooling-hook-480w.webp 480w, https://theglobalsocialhub.com/cooling-hook-800w.webp 800w, https://theglobalsocialhub.com/cooling-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="City rooftops at dusk covered with air-conditioning units and solar panels, with the words Cooling Just Passed Heating" loading="lazy" width="1600" height="900">
@@ -1949,7 +1879,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/cooling-overtakes-heating-iea-2026.html">Read Article &rarr;</a>
         </div>
       </article>
-
       <article class="feature-card" data-category="Science">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/whirligig-hook.webp" srcset="https://theglobalsocialhub.com/whirligig-hook-480w.webp 480w, https://theglobalsocialhub.com/whirligig-hook-800w.webp 800w, https://theglobalsocialhub.com/whirligig-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="A glossy black whirligig beetle diving beneath a pond surface at dusk, with the words Gone in a Blink" loading="lazy" width="1600" height="900">
@@ -1962,7 +1891,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/whirligig-beetle-vanishes-underwater-tenth-second.html">Read Article &rarr;</a>
         </div>
       </article>
-
       <article class="feature-card" data-category="AI & Technology">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/iceberg-hook.webp" srcset="https://theglobalsocialhub.com/iceberg-hook-480w.webp 480w, https://theglobalsocialhub.com/iceberg-hook-800w.webp 800w, https://theglobalsocialhub.com/iceberg-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="A glowing molecule shattering into fragments in front of spectral peaks, with the words AI Names Unknown Molecules" loading="lazy" width="1600" height="900">
@@ -1975,7 +1903,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/ai-names-unknown-molecules-iceberg.html">Read Article &rarr;</a>
         </div>
       </article>
-
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/cartagena-skulls-hook.webp" srcset="https://theglobalsocialhub.com/cartagena-skulls-hook-480w.webp 480w, https://theglobalsocialhub.com/cartagena-skulls-hook-800w.webp 800w, https://theglobalsocialhub.com/cartagena-skulls-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Roman amphitheater ruins in Cartagena, Spain, at sunset, with the words 390 Skulls Under the Arena" loading="lazy" width="1600" height="900">
@@ -1988,7 +1915,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/cartagena-390-skulls-roman-amphitheater.html">Read Article &rarr;</a>
         </div>
       </article>
-
       <article class="feature-card" data-category="Space">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/lemon-planet-hook.webp" srcset="https://theglobalsocialhub.com/lemon-planet-hook-480w.webp 480w, https://theglobalsocialhub.com/lemon-planet-hook-800w.webp 800w, https://theglobalsocialhub.com/lemon-planet-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Illustration of a lemon-shaped planet stretched by a pulsar, with glowing soot clouds" loading="lazy" width="1600" height="900">
@@ -2001,8 +1927,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/lemon-shaped-pulsar-planet-psr-j2322-2650b.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
       <article class="feature-card" data-category="Science">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/weekly-digest-hook.webp" srcset="https://theglobalsocialhub.com/weekly-digest-hook-480w.webp 480w, https://theglobalsocialhub.com/weekly-digest-hook-800w.webp 800w, https://theglobalsocialhub.com/weekly-digest-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="This Week in Space & Science weekly digest cover with a spiral galaxy and glowing quasar" loading="lazy" width="1600" height="900">
@@ -2015,8 +1939,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/this-week-in-space-science-dec-7-13-2026.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/elephant-hook.webp" srcset="https://theglobalsocialhub.com/elephant-hook-480w.webp 480w, https://theglobalsocialhub.com/elephant-hook-800w.webp 800w, https://theglobalsocialhub.com/elephant-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Illustration of a giant extinct elephant on an ancient Ethiopian lakeshore with early hominins holding stone tools" loading="lazy" width="1600" height="900">
@@ -2029,8 +1951,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/oldest-elephant-butchery-ethiopia-2-6-million-years.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
       <article class="feature-card" data-category="Science">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/neutron-hook.webp" srcset="https://theglobalsocialhub.com/neutron-hook-480w.webp 480w, https://theglobalsocialhub.com/neutron-hook-800w.webp 800w, https://theglobalsocialhub.com/neutron-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Illustration of two glowing neutron stars whipping past each other on an extremely elongated orbit" loading="lazy" width="1600" height="900">
@@ -2043,8 +1963,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/neutron-stars-46-minute-meeting-psr-j0653.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
       <article class="feature-card" data-category="Space">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/m74-hook.webp" srcset="https://theglobalsocialhub.com/m74-hook-480w.webp 480w, https://theglobalsocialhub.com/m74-hook-800w.webp 800w, https://theglobalsocialhub.com/m74-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="The Phantom Galaxy M74, a grand-design spiral seen face-on, in a Webb NIRCam and MIRI image" loading="lazy" width="1600" height="900">
@@ -2057,8 +1975,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/phantom-galaxy-m74-doubled-in-size.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
       <article class="feature-card" data-category="World News">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/battery-hook.webp" srcset="https://theglobalsocialhub.com/battery-hook-480w.webp 480w, https://theglobalsocialhub.com/battery-hook-800w.webp 800w, https://theglobalsocialhub.com/battery-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="A pallet stacked with scrap lead-acid car batteries awaiting recycling" loading="lazy" width="1600" height="900">
@@ -2071,8 +1987,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/battery-waste-32-billion-unitar-report.html">Read Article &rarr;</a>
         </div>
       </article>
-
-
       <article class="feature-card" data-category="AI & Technology">
         <div class="story-image">
           <img src="https://theglobalsocialhub.com/quantum-hook.webp" srcset="https://theglobalsocialhub.com/quantum-hook-480w.webp 480w, https://theglobalsocialhub.com/quantum-hook-800w.webp 800w, https://theglobalsocialhub.com/quantum-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="IBM's Quantum System One — the kind of machine a future attack like this would need, at far larger scale" loading="lazy" width="1600" height="900">
@@ -2083,275 +1997,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <p>Anthropic's AI found a faster quantum attack on the math behind post-quantum encryption. At real key sizes it is slower than old attacks — nothing is broken.</p>
           <div class="story-meta">Global Social Hub &middot; December 12, 2026 &middot; 5 min read</div>
           <a class="read-link" href="articles/ai-finds-crack-post-quantum-encryption.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/turkana-hook.webp" srcset="https://theglobalsocialhub.com/turkana-hook-480w.webp 480w, https://theglobalsocialhub.com/turkana-hook-800w.webp 800w, https://theglobalsocialhub.com/turkana-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="South Island, a volcanic island in Lake Turkana, Kenya, inside the East African Rift" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>Africa Is Splitting Apart — and Scientists Just Measured the Tear</h3>
-          <p>Seismic images show the crust under Kenya's Turkana Rift has thinned from 22 miles to 8 — the 'necking' stage that primes a continent to break in two.</p>
-          <div class="story-meta">Global Social Hub &middot; December 12, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/africa-splitting-turkana-rift-necking.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="World News">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/rassvet-hook.webp" srcset="https://theglobalsocialhub.com/rassvet-hook-480w.webp 480w, https://theglobalsocialhub.com/rassvet-hook-800w.webp 800w, https://theglobalsocialhub.com/rassvet-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="A Soyuz rocket climbing into twilight, its exhaust plume lit by the sun — a 2019 launch from Baikonur" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">World News</span>
-          <h3>Russia Just Launched Its Third Batch of 'Starlink Rival' Satellites</h3>
-          <p>A Soyuz rocket orbited the third batch of Rassvet broadband satellites on December 3, a day after Britain sanctioned their maker. The fleet now numbers about 46.</p>
-          <div class="story-meta">Global Social Hub &middot; December 11, 2026 &middot; 6 min read</div>
-          <a class="read-link" href="articles/russia-rassvet-starlink-rival-third-launch.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/enceladus-hook.webp" srcset="https://theglobalsocialhub.com/enceladus-hook-480w.webp 480w, https://theglobalsocialhub.com/enceladus-hook-800w.webp 800w, https://theglobalsocialhub.com/enceladus-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Plumes of ice and water vapor erupting from fractures at the south pole of Saturn's moon Enceladus, photographed by Cassini" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>Saturn's Ring Is Made of Shattered Ocean Droplets — and Each Grain Keeps One Secret</h3>
-          <p>Cassini tasted a thousand grains from Saturn's E ring. They are not frozen scoops of seawater — each is a shard of a bigger ocean droplet, sorted by salt.</p>
-          <div class="story-meta">Global Social Hub &middot; December 11, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/enceladus-e-ring-grains-ocean.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="AI & Technology">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/flip-hook.webp" srcset="https://theglobalsocialhub.com/flip-hook-480w.webp 480w, https://theglobalsocialhub.com/flip-hook-800w.webp 800w, https://theglobalsocialhub.com/flip-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Webb's NIRCam image of the exoplanet 51 Eridani b, a young Jupiter orbiting a star 96 light-years away" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">AI & Technology</span>
-          <h3>A Planet Was Hiding in Webb's Old Photos — New Software Just Found It</h3>
-          <p>A digital twin of the Webb telescope pulled a planet out of two-year-old data that standard processing missed. More worlds may be hiding in the archives.</p>
-          <div class="story-meta">Global Social Hub &middot; December 10, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/flip-software-finds-hidden-planet-webb-data.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Discoveries">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/china-rocks-hook.webp" srcset="https://theglobalsocialhub.com/china-rocks-hook-480w.webp 480w, https://theglobalsocialhub.com/china-rocks-hook-800w.webp 800w, https://theglobalsocialhub.com/china-rocks-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="A sample of banded Acasta gneiss from Canada, at 4.03 billion years the oldest confirmed rock on Earth" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Discoveries</span>
-          <h3>Earth's Second-Oldest Rock Says Plate Tectonics May Have Started Almost 4 Billion Years Ago</h3>
-          <p>A rock outcrop in China dated to 3.951 billion years hints that Earth's crust was already being buried and recycled like plate tectonics — with one big caveat.</p>
-          <div class="story-meta">Global Social Hub &middot; December 10, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/china-oldest-rocks-plate-tectonics.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/betapic-hook.webp" srcset="https://theglobalsocialhub.com/betapic-hook-480w.webp 480w, https://theglobalsocialhub.com/betapic-hook-800w.webp 800w, https://theglobalsocialhub.com/betapic-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Hubble's view of the edge-on debris disk around the young star Beta Pictoris" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Webb Found a Hidden Planet Not by Seeing It — but by Reading Its Atmosphere</h3>
-          <p>A third planet hid in Beta Pictoris's glare for decades. Webb found it not as a point of light but as a chemical fingerprint in another planet's spectrum.</p>
-          <div class="story-meta">Global Social Hub &middot; December 9, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/beta-pictoris-d-hidden-planet-webb.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Discoveries">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/wallaby-hook.webp" srcset="https://theglobalsocialhub.com/wallaby-hook-480w.webp 480w, https://theglobalsocialhub.com/wallaby-hook-800w.webp 800w, https://theglobalsocialhub.com/wallaby-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Two agile wallabies standing in grassland in northern Australia" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Discoveries</span>
-          <h3>42,000 Years Ago, Seafarers Loaded Live Wallabies Onto Boats — and Rewrote Human History</h3>
-          <p>Bones on an Indonesian island show humans ferried live wallabies 62 miles across open ocean 42,000 years ago — far earlier than anyone thought possible.</p>
-          <div class="story-meta">Global Social Hub &middot; December 9, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/wallabies-first-animal-transport-42000-years.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/arbosat-hook.webp" srcset="https://theglobalsocialhub.com/arbosat-hook-480w.webp 480w, https://theglobalsocialhub.com/arbosat-hook-800w.webp 800w, https://theglobalsocialhub.com/arbosat-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="The International Space Station in orbit above Earth, photographed from the space shuttle Atlantis" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Wooden Satellites? Swiss Wood Samples Are Spending Six Months Outside the Space Station</h3>
-          <p>Four pieces of densified Swiss wood are spending six months outside the ISS, facing vacuum, radiation and wild temperature swings. Can wood replace aluminum?</p>
-          <div class="story-meta">Global Social Hub &middot; December 8, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/wooden-satellite-arbosat-iss-test.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/euclid-quasar-hook.webp" srcset="https://theglobalsocialhub.com/euclid-quasar-hook-480w.webp 480w, https://theglobalsocialhub.com/euclid-quasar-hook-800w.webp 800w, https://theglobalsocialhub.com/euclid-quasar-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Webb's First Deep Field: thousands of galaxies in a patch of sky the size of a grain of sand held at arm's length" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>The Most Distant Quasar Ever Seen Was Already a Monster 630 Million Years After the Big Bang</h3>
-          <p>Euclid found the most distant quasar ever seen — a 360-million-sun black hole shining when the universe was 630 million years old. Too big, too early.</p>
-          <div class="story-meta">Global Social Hub &middot; December 8, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/euclid-most-distant-quasar-dun-aonghasa.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/gaia-hook.webp" srcset="https://theglobalsocialhub.com/gaia-hook-480w.webp 480w, https://theglobalsocialhub.com/gaia-hook-800w.webp 800w, https://theglobalsocialhub.com/gaia-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="ESA's Gaia all-sky map of the Milky Way from Data Release 4, the galactic plane glowing across a dark sky" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Gaia's Final Treasure Map: 2.8 Billion Stars and 23 Sleeping Black Holes</h3>
-          <p>ESA's Gaia mission released its biggest star map yet — 2.8 billion objects, 23 newly found dormant black holes and thousands of possible planets. Inside DR4.</p>
-          <div class="story-meta">Global Social Hub &middot; December 7, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/gaia-data-release-4-star-map.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/bennu-hook.webp" srcset="https://theglobalsocialhub.com/bennu-hook-480w.webp 480w, https://theglobalsocialhub.com/bennu-hook-800w.webp 800w, https://theglobalsocialhub.com/bennu-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Asteroid Bennu, a rubble-covered, spinning-top-shaped asteroid photographed by NASA's OSIRIS-REx spacecraft" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>Life's Key Bond, Made Without Life: The Message in Asteroid Bennu's Dust</h3>
-          <p>Scientists found phosphoesters — the bond that links DNA and powers cells — formed without life in dust from asteroid Bennu. What the Nature study actually shows.</p>
-          <div class="story-meta">Global Social Hub &middot; December 7, 2026 &middot; 6 min read</div>
-          <a class="read-link" href="articles/asteroid-bennu-phosphoesters.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="World News">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/renewables-hook.webp" srcset="https://theglobalsocialhub.com/renewables-hook-480w.webp 480w, https://theglobalsocialhub.com/renewables-hook-800w.webp 800w, https://theglobalsocialhub.com/renewables-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Satellite view of a solar farm on the Carrizo Plain, with the headline 'Clean Energy Just Passed Coal.'" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">World News</span>
-          <h3>The Year Clean Energy Passed Coal</h3>
-          <p>For the first time in history, renewables generated more of the world's electricity than coal — 33.8% to 33.0%. Inside the record year, and the grid challenge that comes next.</p>
-          <div class="story-meta">Global Social Hub &middot; December 4, 2026 &middot; 6 min read</div>
-          <a class="read-link" href="articles/renewable-energy-passes-coal.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="AI & Technology">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/starmind-hook.webp" srcset="https://theglobalsocialhub.com/starmind-hook-480w.webp 480w, https://theglobalsocialhub.com/starmind-hook-800w.webp 800w, https://theglobalsocialhub.com/starmind-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="A train of Starlink satellites streaking across the night sky over New Mexico shortly after launch" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">AI & Technology</span>
-          <h3>AI Data Centers in Space: The Plan for a Million Satellites</h3>
-          <p>The FCC has authorized SpaceX to put up to one million AI data-center satellites in orbit. Why data centers are heading to space — and why a million is such a startling number.</p>
-          <div class="story-meta">Global Social Hub &middot; December 3, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/ai-data-centers-in-space-starmind.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-
-      <article class="feature-card" data-category="Discoveries">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/homo-erectus-hook.webp" srcset="https://theglobalsocialhub.com/homo-erectus-hook-480w.webp 480w, https://theglobalsocialhub.com/homo-erectus-hook-800w.webp 800w, https://theglobalsocialhub.com/homo-erectus-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Fossil skull of Homo erectus (Java Man)" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Discoveries</span>
-          <h3>The Teeth That Rewrote the Story of Homo Erectus</h3>
-          <p>Nine teeth from two caves in southern China say Homo erectus survived 216,000 years longer than we thought — in tropical rainforest. And one tooth belongs to no one we know.</p>
-          <div class="story-meta">Global Social Hub &middot; December 2, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/homo-erectus-teeth-china-discovery.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/co2-fuel-hook.webp" srcset="https://theglobalsocialhub.com/co2-fuel-hook-480w.webp 480w, https://theglobalsocialhub.com/co2-fuel-hook-800w.webp 800w, https://theglobalsocialhub.com/co2-fuel-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light</h3>
-          <p>Splitting carbon dioxide used to take furnace heat. Rice University scientists just did it with visible light, a copper antenna and an &#x27;oxygen sponge&#x27; — turning a pollutant into a product.</p>
-          <div class="story-meta">Global Social Hub &middot; December 1, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/turning-carbon-dioxide-into-fuel-with-light.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/nuclear-spaceship-hook.webp" srcset="https://theglobalsocialhub.com/nuclear-spaceship-hook-480w.webp 480w, https://theglobalsocialhub.com/nuclear-spaceship-hook-800w.webp 800w, https://theglobalsocialhub.com/nuclear-spaceship-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="NASA&#x27;s SR-1 Nuclear Ship to Mars, Explained" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>NASA&#x27;s SR-1 Nuclear Ship to Mars, Explained</h3>
-          <p>NASA is building the first spacecraft that will ride a nuclear fission reactor to another planet. SR-1 Freedom launches for Mars in 2028 — and its design just took a leap forward.</p>
-          <div class="story-meta">Global Social Hub &middot; November 30, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/nuclear-spaceship-mars-sr1-freedom.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/hera-hook.webp" srcset="https://theglobalsocialhub.com/hera-hook-480w.webp 480w, https://theglobalsocialhub.com/hera-hook-800w.webp 800w, https://theglobalsocialhub.com/hera-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage." loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage.</h3>
-          <p>In 2022, NASA&#x27;s DART slammed into the asteroid Dimorphos at 13,645 mph. Now ESA&#x27;s Hera has arrived to inspect the damage — a stadium-sized crater, a tumbling asteroid, and hundreds of mystery boulders.</p>
-          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/hera-dart-crater-dimorphos.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/artemis-hook.webp" srcset="https://theglobalsocialhub.com/artemis-hook-480w.webp 480w, https://theglobalsocialhub.com/artemis-hook-800w.webp 800w, https://theglobalsocialhub.com/artemis-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Back to the Moon: NASA&#x27;s Artemis Program Explained" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Back to the Moon: NASA&#x27;s Artemis Program Explained</h3>
-          <p>Apollo was a visit. Artemis is a move-in. NASA&#x27;s plan to return astronauts to the Moon — and stay there.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/artemis-back-to-the-moon.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/crispr-hook.webp" srcset="https://theglobalsocialhub.com/crispr-hook-480w.webp 480w, https://theglobalsocialhub.com/crispr-hook-800w.webp 800w, https://theglobalsocialhub.com/crispr-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="CRISPR Explained: Editing the Code of Life" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>CRISPR Explained: Editing the Code of Life</h3>
-          <p>CRISPR lets scientists rewrite DNA letter by letter — and in 2025 it became a treatment built for a single patient, baby KJ. Here is how gene editing works, and what it has already changed.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/crispr-gene-editing-explained.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/deep-ocean-hook.webp" srcset="https://theglobalsocialhub.com/deep-ocean-hook-480w.webp 480w, https://theglobalsocialhub.com/deep-ocean-hook-800w.webp 800w, https://theglobalsocialhub.com/deep-ocean-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="The Deep Ocean: Earth&#x27;s Last Frontier" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>The Deep Ocean: Earth&#x27;s Last Frontier</h3>
-          <p>Below 650 feet, the ocean is pitch black, near freezing and crushed by pressure — yet full of life. In March 2025 a colossal squid was filmed alive there for the first time.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/deep-ocean-explained.html">Read Article &rarr;</a>
         </div>
       </article>
     </div>
@@ -2403,50 +2048,38 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <div class="feature-grid">
       <article class="feature-card" data-category="Space">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/nuclear-spaceship-hook.webp" srcset="https://theglobalsocialhub.com/nuclear-spaceship-hook-480w.webp 480w, https://theglobalsocialhub.com/nuclear-spaceship-hook-800w.webp 800w, https://theglobalsocialhub.com/nuclear-spaceship-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="NASA&#x27;s SR-1 Nuclear Ship to Mars, Explained" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/betapic-hook.webp" srcset="https://theglobalsocialhub.com/betapic-hook-480w.webp 480w, https://theglobalsocialhub.com/betapic-hook-800w.webp 800w, https://theglobalsocialhub.com/betapic-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Hubble's view of the edge-on debris disk around the young star Beta Pictoris" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Space</span>
-          <h3>NASA&#x27;s SR-1 Nuclear Ship to Mars, Explained</h3>
-          <p>NASA is building the first spacecraft that will ride a nuclear fission reactor to another planet. SR-1 Freedom launches for Mars in 2028 — and its design just took a leap forward.</p>
-          <div class="story-meta">Global Social Hub &middot; November 30, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/nuclear-spaceship-mars-sr1-freedom.html">Read Article &rarr;</a>
+          <h3>Webb Found a Hidden Planet Not by Seeing It — but by Reading Its Atmosphere</h3>
+          <p>A third planet hid in Beta Pictoris's glare for decades. Webb found it not as a point of light but as a chemical fingerprint in another planet's spectrum.</p>
+          <div class="story-meta">Global Social Hub &middot; December 9, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/beta-pictoris-d-hidden-planet-webb.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="Space">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/bepicolombo-hook.webp" srcset="https://theglobalsocialhub.com/bepicolombo-hook-480w.webp 480w, https://theglobalsocialhub.com/bepicolombo-hook-800w.webp 800w, https://theglobalsocialhub.com/bepicolombo-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/arbosat-hook.webp" srcset="https://theglobalsocialhub.com/arbosat-hook-480w.webp 480w, https://theglobalsocialhub.com/arbosat-hook-800w.webp 800w, https://theglobalsocialhub.com/arbosat-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="The International Space Station in orbit above Earth, photographed from the space shuttle Atlantis" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Space</span>
-          <h3>Eight Years, Nine Flybys, One Scare: BepiColombo Is Finally Orbiting Mercury</h3>
-          <p>After eight years and nine flybys, Europe and Japan&#x27;s BepiColombo is only the second spacecraft ever to orbit Mercury — and its arrival came with a software glitch, a safe mode, and a happy ending.</p>
-          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/bepicolombo-mercury-orbit.html">Read Article &rarr;</a>
+          <h3>Wooden Satellites? Swiss Wood Samples Are Spending Six Months Outside the Space Station</h3>
+          <p>Four pieces of densified Swiss wood are spending six months outside the ISS, facing vacuum, radiation and wild temperature swings. Can wood replace aluminum?</p>
+          <div class="story-meta">Global Social Hub &middot; December 8, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/wooden-satellite-arbosat-iss-test.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="Space">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/hera-hook.webp" srcset="https://theglobalsocialhub.com/hera-hook-480w.webp 480w, https://theglobalsocialhub.com/hera-hook-800w.webp 800w, https://theglobalsocialhub.com/hera-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage." loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/euclid-quasar-hook.webp" srcset="https://theglobalsocialhub.com/euclid-quasar-hook-480w.webp 480w, https://theglobalsocialhub.com/euclid-quasar-hook-800w.webp 800w, https://theglobalsocialhub.com/euclid-quasar-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Webb's First Deep Field: thousands of galaxies in a patch of sky the size of a grain of sand held at arm's length" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Space</span>
-          <h3>We Punched an Asteroid in 2022. Now a Spacecraft Has Gone Back to Inspect the Damage.</h3>
-          <p>In 2022, NASA&#x27;s DART slammed into the asteroid Dimorphos at 13,645 mph. Now ESA&#x27;s Hera has arrived to inspect the damage — a stadium-sized crater, a tumbling asteroid, and hundreds of mystery boulders.</p>
-          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/hera-dart-crater-dimorphos.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/artemis-hook.webp" srcset="https://theglobalsocialhub.com/artemis-hook-480w.webp 480w, https://theglobalsocialhub.com/artemis-hook-800w.webp 800w, https://theglobalsocialhub.com/artemis-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Back to the Moon: NASA&#x27;s Artemis Program Explained" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Back to the Moon: NASA&#x27;s Artemis Program Explained</h3>
-          <p>Apollo was a visit. Artemis is a move-in. NASA&#x27;s plan to return astronauts to the Moon — and stay there.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/artemis-back-to-the-moon.html">Read Article &rarr;</a>
+          <h3>The Most Distant Quasar Ever Seen Was Already a Monster 630 Million Years After the Big Bang</h3>
+          <p>Euclid found the most distant quasar ever seen — a 360-million-sun black hole shining when the universe was 630 million years old. Too big, too early.</p>
+          <div class="story-meta">Global Social Hub &middot; December 8, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/euclid-most-distant-quasar-dun-aonghasa.html">Read Article &rarr;</a>
         </div>
       </article>
     </div>
@@ -2459,50 +2092,38 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <div class="feature-grid">
       <article class="feature-card" data-category="Science">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/co2-fuel-hook.webp" srcset="https://theglobalsocialhub.com/co2-fuel-hook-480w.webp 480w, https://theglobalsocialhub.com/co2-fuel-hook-800w.webp 800w, https://theglobalsocialhub.com/co2-fuel-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/turkana-hook.webp" srcset="https://theglobalsocialhub.com/turkana-hook-480w.webp 480w, https://theglobalsocialhub.com/turkana-hook-800w.webp 800w, https://theglobalsocialhub.com/turkana-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="South Island, a volcanic island in Lake Turkana, Kenya, inside the East African Rift" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Science</span>
-          <h3>Turning Carbon Dioxide Into a Fuel Ingredient — Using Only Light</h3>
-          <p>Splitting carbon dioxide used to take furnace heat. Rice University scientists just did it with visible light, a copper antenna and an &#x27;oxygen sponge&#x27; — turning a pollutant into a product.</p>
-          <div class="story-meta">Global Social Hub &middot; December 1, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/turning-carbon-dioxide-into-fuel-with-light.html">Read Article &rarr;</a>
+          <h3>Africa Is Splitting Apart — and Scientists Just Measured the Tear</h3>
+          <p>Seismic images show the crust under Kenya's Turkana Rift has thinned from 22 miles to 8 — the 'necking' stage that primes a continent to break in two.</p>
+          <div class="story-meta">Global Social Hub &middot; December 12, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/africa-splitting-turkana-rift-necking.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="Science">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/crispr-hook.webp" srcset="https://theglobalsocialhub.com/crispr-hook-480w.webp 480w, https://theglobalsocialhub.com/crispr-hook-800w.webp 800w, https://theglobalsocialhub.com/crispr-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="CRISPR Explained: Editing the Code of Life" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/enceladus-hook.webp" srcset="https://theglobalsocialhub.com/enceladus-hook-480w.webp 480w, https://theglobalsocialhub.com/enceladus-hook-800w.webp 800w, https://theglobalsocialhub.com/enceladus-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Plumes of ice and water vapor erupting from fractures at the south pole of Saturn's moon Enceladus, photographed by Cassini" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Science</span>
-          <h3>CRISPR Explained: Editing the Code of Life</h3>
-          <p>CRISPR lets scientists rewrite DNA letter by letter — and in 2025 it became a treatment built for a single patient, baby KJ. Here is how gene editing works, and what it has already changed.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/crispr-gene-editing-explained.html">Read Article &rarr;</a>
+          <h3>Saturn's Ring Is Made of Shattered Ocean Droplets — and Each Grain Keeps One Secret</h3>
+          <p>Cassini tasted a thousand grains from Saturn's E ring. They are not frozen scoops of seawater — each is a shard of a bigger ocean droplet, sorted by salt.</p>
+          <div class="story-meta">Global Social Hub &middot; December 11, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/enceladus-e-ring-grains-ocean.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="Science">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/deep-ocean-hook.webp" srcset="https://theglobalsocialhub.com/deep-ocean-hook-480w.webp 480w, https://theglobalsocialhub.com/deep-ocean-hook-800w.webp 800w, https://theglobalsocialhub.com/deep-ocean-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="The Deep Ocean: Earth&#x27;s Last Frontier" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/bennu-hook.webp" srcset="https://theglobalsocialhub.com/bennu-hook-480w.webp 480w, https://theglobalsocialhub.com/bennu-hook-800w.webp 800w, https://theglobalsocialhub.com/bennu-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Asteroid Bennu, a rubble-covered, spinning-top-shaped asteroid photographed by NASA's OSIRIS-REx spacecraft" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Science</span>
-          <h3>The Deep Ocean: Earth&#x27;s Last Frontier</h3>
-          <p>Below 650 feet, the ocean is pitch black, near freezing and crushed by pressure — yet full of life. In March 2025 a colossal squid was filmed alive there for the first time.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/deep-ocean-explained.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/brain-hook.webp" srcset="https://theglobalsocialhub.com/brain-hook-480w.webp 480w, https://theglobalsocialhub.com/brain-hook-800w.webp 800w, https://theglobalsocialhub.com/brain-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="The Human Brain: 86 Billion Neurons at Work" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>The Human Brain: 86 Billion Neurons at Work</h3>
-          <p>The human brain holds about 86 billion neurons — a number scientists only settled in 2009. Here is how the brain is built, how much energy it burns, and what a 2025 blood test can reveal.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/human-brain-86-billion-neurons.html">Read Article &rarr;</a>
+          <h3>Life's Key Bond, Made Without Life: The Message in Asteroid Bennu's Dust</h3>
+          <p>Scientists found phosphoesters — the bond that links DNA and powers cells — formed without life in dust from asteroid Bennu. What the Nature study actually shows.</p>
+          <div class="story-meta">Global Social Hub &middot; December 7, 2026 &middot; 6 min read</div>
+          <a class="read-link" href="articles/asteroid-bennu-phosphoesters.html">Read Article &rarr;</a>
         </div>
       </article>
     </div>
@@ -2515,50 +2136,38 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <div class="feature-grid">
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/dinosaur-hook.webp" srcset="https://theglobalsocialhub.com/dinosaur-hook-480w.webp 480w, https://theglobalsocialhub.com/dinosaur-hook-800w.webp 800w, https://theglobalsocialhub.com/dinosaur-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/china-rocks-hook.webp" srcset="https://theglobalsocialhub.com/china-rocks-hook-480w.webp 480w, https://theglobalsocialhub.com/china-rocks-hook-800w.webp 800w, https://theglobalsocialhub.com/china-rocks-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="A sample of banded Acasta gneiss from Canada, at 4.03 billion years the oldest confirmed rock on Earth" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Discoveries</span>
-          <h3>Blood&#x27;s Fingerprint in Stone: A Blood Molecule Found in a 115-Million-Year-Old Dinosaur Bone</h3>
-          <p>Scientists have detected heme — the molecule at the heart of blood — inside a 115-million-year-old dinosaur bone. The fossil survived mine blasts and a museum fire to tell its story.</p>
-          <div class="story-meta">Global Social Hub &middot; November 29, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/dinosaur-blood-heme-fossil.html">Read Article &rarr;</a>
+          <h3>Earth's Second-Oldest Rock Says Plate Tectonics May Have Started Almost 4 Billion Years Ago</h3>
+          <p>A rock outcrop in China dated to 3.951 billion years hints that Earth's crust was already being buried and recycled like plate tectonics — with one big caveat.</p>
+          <div class="story-meta">Global Social Hub &middot; December 10, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/china-oldest-rocks-plate-tectonics.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/gobekli-hook.webp" srcset="https://theglobalsocialhub.com/gobekli-hook-480w.webp 480w, https://theglobalsocialhub.com/gobekli-hook-800w.webp 800w, https://theglobalsocialhub.com/gobekli-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Göbekli Tepe: The Temple Older Than the Pyramids" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/wallaby-hook.webp" srcset="https://theglobalsocialhub.com/wallaby-hook-480w.webp 480w, https://theglobalsocialhub.com/wallaby-hook-800w.webp 800w, https://theglobalsocialhub.com/wallaby-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Two agile wallabies standing in grassland in northern Australia" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Discoveries</span>
-          <h3>Göbekli Tepe: The Temple Older Than the Pyramids</h3>
-          <p>On a hill in southeastern Türkiye stand stone circles raised about 11,500 years ago — some 6,000 years before Stonehenge, by hunter-gatherers who had not yet invented farming.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/gobekli-tepe-oldest-temple.html">Read Article &rarr;</a>
+          <h3>42,000 Years Ago, Seafarers Loaded Live Wallabies Onto Boats — and Rewrote Human History</h3>
+          <p>Bones on an Indonesian island show humans ferried live wallabies 62 miles across open ocean 42,000 years ago — far earlier than anyone thought possible.</p>
+          <div class="story-meta">Global Social Hub &middot; December 9, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/wallabies-first-animal-transport-42000-years.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="Discoveries">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/k218b-hook.webp" srcset="https://theglobalsocialhub.com/k218b-hook-480w.webp 480w, https://theglobalsocialhub.com/k218b-hook-800w.webp 800w, https://theglobalsocialhub.com/k218b-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="K2-18b: A Distant World and the Search for Life" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/homo-erectus-hook.webp" srcset="https://theglobalsocialhub.com/homo-erectus-hook-480w.webp 480w, https://theglobalsocialhub.com/homo-erectus-hook-800w.webp 800w, https://theglobalsocialhub.com/homo-erectus-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Fossil skull of Homo erectus (Java Man)" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">Discoveries</span>
-          <h3>K2-18b: A Distant World and the Search for Life</h3>
-          <p>124 light-years away, the exoplanet K2-18b sits in its star&#x27;s habitable zone. In 2025 a Cambridge team reported possible hints of a gas linked to life — a claim other scientists are still testing.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/k2-18b-search-for-life.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="Discoveries">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/new-species-hook.webp" srcset="https://theglobalsocialhub.com/new-species-hook-480w.webp 480w, https://theglobalsocialhub.com/new-species-hook-800w.webp 800w, https://theglobalsocialhub.com/new-species-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="New to Science: Species Discovered in 2025" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Discoveries</span>
-          <h3>New to Science: Species Discovered in 2025</h3>
-          <p>A fuzzy flower called the woolly devil, a fish named after Darth Vader, a heron hiding in plain sight: the California Academy of Sciences alone described 72 new species in 2025.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/new-species-discovered-2025.html">Read Article &rarr;</a>
+          <h3>The Teeth That Rewrote the Story of Homo Erectus</h3>
+          <p>Nine teeth from two caves in southern China say Homo erectus survived 216,000 years longer than we thought — in tropical rainforest. And one tooth belongs to no one we know.</p>
+          <div class="story-meta">Global Social Hub &middot; December 2, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/homo-erectus-teeth-china-discovery.html">Read Article &rarr;</a>
         </div>
       </article>
     </div>
@@ -2571,38 +2180,26 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <div class="feature-grid">
       <article class="feature-card" data-category="AI &amp; Technology">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/chatbots-hook.webp" srcset="https://theglobalsocialhub.com/chatbots-hook-480w.webp 480w, https://theglobalsocialhub.com/chatbots-hook-800w.webp 800w, https://theglobalsocialhub.com/chatbots-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="How AI Chatbots Work: Inside the Machine That Talks" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/flip-hook.webp" srcset="https://theglobalsocialhub.com/flip-hook-480w.webp 480w, https://theglobalsocialhub.com/flip-hook-800w.webp 800w, https://theglobalsocialhub.com/flip-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Webb's NIRCam image of the exoplanet 51 Eridani b, a young Jupiter orbiting a star 96 light-years away" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">AI &amp; Technology</span>
-          <h3>How AI Chatbots Work: Inside the Machine That Talks</h3>
-          <p>Chatbots like ChatGPT feel like they understand you — but inside, a large language model is doing something simpler and stranger: predicting one token at a time. Here is how that trick works.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/how-ai-chatbots-work.html">Read Article &rarr;</a>
+          <h3>A Planet Was Hiding in Webb's Old Photos — New Software Just Found It</h3>
+          <p>A digital twin of the Webb telescope pulled a planet out of two-year-old data that standard processing missed. More worlds may be hiding in the archives.</p>
+          <div class="story-meta">Global Social Hub &middot; December 10, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/flip-software-finds-hidden-planet-webb-data.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="AI &amp; Technology">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/gps-hook.webp" srcset="https://theglobalsocialhub.com/gps-hook-480w.webp 480w, https://theglobalsocialhub.com/gps-hook-800w.webp 800w, https://theglobalsocialhub.com/gps-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="How GPS Works: The Satellites That Guide Your Day" loading="lazy" width="1600" height="900">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" srcset="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=480&amp;q=85 480w, https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=800&amp;q=85 800w, https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85 1200w" sizes="(max-width: 900px) 92vw, 381px" alt="Earth at night with glowing networks of light" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">AI &amp; Technology</span>
-          <h3>How GPS Works: The Satellites That Guide Your Day</h3>
-          <p>Your phone finds itself by timing radio signals from atomic clocks 12,550 miles overhead — a system so precise it must correct for Einstein&#x27;s relativity. Here is how GPS works.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 6 min read</div>
-          <a class="read-link" href="articles/how-gps-works.html">Read Article &rarr;</a>
-        </div>
-      </article>
-      <article class="feature-card" data-category="AI &amp; Technology">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/starlink-hook.webp" srcset="https://theglobalsocialhub.com/starlink-hook-480w.webp 480w, https://theglobalsocialhub.com/starlink-hook-800w.webp 800w, https://theglobalsocialhub.com/starlink-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="How Starlink Works: Internet From Orbit" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">AI &amp; Technology</span>
-          <h3>How Starlink Works: Internet From Orbit</h3>
-          <p>Starlink&#x27;s trick is altitude: thousands of satellites just 340 miles up, close enough for fast, low-lag internet — and, since 2025, a signal that reaches ordinary phones.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/how-starlink-works.html">Read Article &rarr;</a>
+          <h3>AI Data Centers in Space: The Plan for a Million Satellites</h3>
+          <p>The FCC has authorized SpaceX to put up to one million AI data-center satellites in orbit. Why data centers are heading to space — and why a million is such a startling number.</p>
+          <div class="story-meta">Global Social Hub &middot; December 3, 2026 &middot; 5 min read</div>
+          <a class="read-link" href="articles/ai-data-centers-in-space-starmind.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="AI &amp; Technology">
@@ -2627,26 +2224,26 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <div class="feature-grid">
       <article class="feature-card" data-category="World News">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/fusion-hook.webp" srcset="https://theglobalsocialhub.com/fusion-hook-480w.webp 480w, https://theglobalsocialhub.com/fusion-hook-800w.webp 800w, https://theglobalsocialhub.com/fusion-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Fusion Energy&#x27;s Record Run: Power Like the Sun" loading="lazy" width="1600" height="900">
+          <img src="https://theglobalsocialhub.com/rassvet-hook.webp" srcset="https://theglobalsocialhub.com/rassvet-hook-480w.webp 480w, https://theglobalsocialhub.com/rassvet-hook-800w.webp 800w, https://theglobalsocialhub.com/rassvet-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="A Soyuz rocket climbing into twilight, its exhaust plume lit by the sun — a 2019 launch from Baikonur" loading="lazy" width="1600" height="900">
         </div>
         <div class="story-content">
           <span class="category">World News</span>
-          <h3>Fusion Energy&#x27;s Record Run: Power Like the Sun</h3>
-          <p>In April 2025, a laser facility in California produced a record 8.6 megajoules of fusion energy. With ITER rising in France, fusion is having its biggest decade yet.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/fusion-energy-record-year.html">Read Article &rarr;</a>
+          <h3>Russia Just Launched Its Third Batch of 'Starlink Rival' Satellites</h3>
+          <p>A Soyuz rocket orbited the third batch of Rassvet broadband satellites on December 3, a day after Britain sanctioned their maker. The fleet now numbers about 46.</p>
+          <div class="story-meta">Global Social Hub &middot; December 11, 2026 &middot; 6 min read</div>
+          <a class="read-link" href="articles/russia-rassvet-starlink-rival-third-launch.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="World News">
         <div class="story-image">
-          <img src="https://theglobalsocialhub.com/chip-race-hook.webp" srcset="https://theglobalsocialhub.com/chip-race-hook-480w.webp 480w, https://theglobalsocialhub.com/chip-race-hook-800w.webp 800w, https://theglobalsocialhub.com/chip-race-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="The Great Chip Race: Why Nations Are Building Factories" loading="lazy" width="1600" height="900">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" srcset="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=480&amp;q=85 480w, https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=800&amp;q=85 800w, https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1200&amp;q=85 1200w" sizes="(max-width: 900px) 92vw, 381px" alt="Satellite view of a solar farm on the Carrizo Plain, with the headline 'Clean Energy Just Passed Coal.'" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">World News</span>
-          <h3>The Great Chip Race: Why Nations Are Building Factories</h3>
-          <p>Semiconductors run everything from phones to fighter jets — and most of the advanced ones come from one island. That is why nations are spending billions to build chip factories at home.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/global-chip-factories-race.html">Read Article &rarr;</a>
+          <h3>The Year Clean Energy Passed Coal</h3>
+          <p>For the first time in history, renewables generated more of the world's electricity than coal — 33.8% to 33.0%. Inside the record year, and the grid challenge that comes next.</p>
+          <div class="story-meta">Global Social Hub &middot; December 4, 2026 &middot; 6 min read</div>
+          <a class="read-link" href="articles/renewable-energy-passes-coal.html">Read Article &rarr;</a>
         </div>
       </article>
       <article class="feature-card" data-category="World News">
@@ -2661,57 +2258,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <a class="read-link" href="articles/moon-south-pole-space-race.html">Read Article &rarr;</a>
         </div>
       </article>
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/europa-hook.webp" srcset="https://theglobalsocialhub.com/europa-hook-480w.webp 480w, https://theglobalsocialhub.com/europa-hook-800w.webp 800w, https://theglobalsocialhub.com/europa-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Europa Clipper: Voyage to an Ocean Moon" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Europa Clipper: Voyage to an Ocean Moon</h3>
-          <p>NASA&#x27;s Europa Clipper is traveling 1.8 billion miles to Jupiter&#x27;s moon Europa, where a global ocean hides under the ice. It passes Earth in December 2026.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/europa-clipper-jupiter-mission.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-      <article class="feature-card" data-category="Space">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/kessler-hook.webp" srcset="https://theglobalsocialhub.com/kessler-hook-480w.webp 480w, https://theglobalsocialhub.com/kessler-hook-800w.webp 800w, https://theglobalsocialhub.com/kessler-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Kessler Syndrome: Space Junk Explained" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Space</span>
-          <h3>Kessler Syndrome: Space Junk Explained</h3>
-          <p>About 40,000 objects circle Earth at 17,500 mph, plus far more untracked fragments. How the Kessler Syndrome could spark a chain reaction of collisions.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/kessler-syndrome-space-junk.html">Read Article &rarr;</a>
-        </div>
-      </article>
-
-      <article class="feature-card" data-category="Science">
-        <div class="story-image">
-          <img src="https://theglobalsocialhub.com/supervolcano-hook.webp" srcset="https://theglobalsocialhub.com/supervolcano-hook-480w.webp 480w, https://theglobalsocialhub.com/supervolcano-hook-800w.webp 800w, https://theglobalsocialhub.com/supervolcano-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 381px" alt="Yellowstone Supervolcano, Explained" loading="lazy" width="1600" height="900">
-        </div>
-        <div class="story-content">
-          <span class="category">Science</span>
-          <h3>Yellowstone Supervolcano, Explained</h3>
-          <p>Yellowstone last erupted 640,000 years ago. What a supervolcano is, what USGS instruments actually show, and why scientists are not losing sleep over it.</p>
-          <div class="story-meta">Global Social Hub &middot; November 26, 2026 &middot; 5 min read</div>
-          <a class="read-link" href="articles/supervolcanoes-yellowstone-explained.html">Read Article &rarr;</a>
-        </div>
-      </article>
 
     </div>
   </section>
-  <section id="headlines">
-    <div class="section-heading">
-      <div>
-        <h2>Latest Headlines</h2>
-        <p class="headlines-note">Science headlines from established news sources, gathered automatically — follow the link to read the original reporting.</p>
-      </div>
-    </div>
-    <div class="story-grid" id="story-grid"></div>
-  </section>
-
   <section id="resources">
     <div class="section-heading">
       <div>
@@ -2790,11 +2339,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 <button id="to-top" aria-label="Back to top" title="Back to top">&uarr;</button>
 <script>
 
-/* ELEMENTS */
-
-const storyGrid = document.getElementById('story-grid');
-
-
 /* IMAGE FALLBACK */
 
 function setupImageFallback(img) {
@@ -2827,189 +2371,9 @@ document.getElementById('year').textContent =
   new Date().getFullYear();
 
 
-/* CREATE LIVE NEWS CARD */
-
-function createLiveNewsCard(story) {
-  const article = document.createElement('article');
-  article.className = 'story-card live-news-card';
-  article.dataset.category = story.category || 'Science';
-
-
-  /* IMAGE */
-
-  const imageBox = document.createElement('div');
-  imageBox.className = 'story-image';
-
-  if (
-    story.image &&
-    /^https?:\/\//i.test(story.image)
-  ) {
-    const img = document.createElement('img');
-
-    img.src = story.image;
-    img.alt = story.title || 'Science news image';
-    img.loading = 'lazy';
-
-    setupImageFallback(img);
-    imageBox.appendChild(img);
-
-  } else {
-    const fallback = document.createElement('div');
-
-    fallback.className = 'image-fallback';
-    fallback.textContent = '🔭';
-
-    imageBox.appendChild(fallback);
-  }
-
-
-  /* CONTENT */
-
-  const content = document.createElement('div');
-  content.className = 'story-content';
-
-  const category = document.createElement('span');
-  category.className = 'category';
-  category.textContent = story.category || 'Science';
-
-  const title = document.createElement('h3');
-  title.textContent = story.title || 'Science News';
-
-  const summary = document.createElement('p');
-
-  const cleanSummary =
-    (story.summary || '').replace(/\s+/g,' ').trim();
-
-  summary.textContent =
-    cleanSummary.length > 230
-      ? cleanSummary.slice(0,227).replace(/\s+\S*$/,'') + '…'
-      : cleanSummary;
-
-
-  /* SOURCE AND PUBLICATION DATE */
-
-  const meta = document.createElement('div');
-  meta.className = 'story-meta';
-
-  const publishedDate = story.published
-    ? new Date(story.published)
-    : null;
-
-  const validDate =
-    publishedDate &&
-    !Number.isNaN(publishedDate.getTime());
-
-  meta.textContent =
-    (story.source || 'News Source') +
-    (
-      validDate
-        ? ' · ' + publishedDate.toLocaleDateString('en-US', {
-            year:'numeric',
-            month:'short',
-            day:'numeric',
-            timeZone:'UTC'
-          })
-        : ''
-    );
-
-
-  /* ORIGINAL STORY LINK */
-
-  const link = document.createElement('a');
-
-  link.className = 'read-link';
-  link.href = story.url || '#';
-  link.target = '_blank';
-  link.rel = 'noopener noreferrer';
-  link.textContent = 'Read Original Story ↗️';
-
-
-  content.append(
-    category,
-    title,
-    summary,
-    meta,
-    link
-  );
-
-  article.append(
-    imageBox,
-    content
-  );
-
-  return article;
-}
-
-
-/* LOAD LIVE NEWS FROM news.json */
-
-async function loadLiveNews() {
-  try {
-    const response = await fetch('./news.json', {
-      cache:'no-store'
-    });
-
-    if (!response.ok) {
-      throw new Error(
-        'News file could not load: ' + response.status
-      );
-    }
-
-    const stories = await response.json();
-
-    if (!Array.isArray(stories)) {
-      throw new Error('News data format is invalid');
-    }
-
-
-    /* REMOVE OLD LIVE NEWS CARDS */
-
-    document.querySelectorAll('.live-news-card').forEach(card => {
-      card.remove();
-    });
-
-
-    /* VALIDATE NEWS DATA */
-
-    const validStories = stories.filter(story =>
-      story &&
-      typeof story === 'object'
-    );
-
-
-    /* INSERT NEWS BEFORE STATIC STORIES */
-
-    validStories.slice().reverse().forEach(story => {
-      const article = createLiveNewsCard(story);
-
-      storyGrid.insertBefore(
-        article,
-        storyGrid.firstElementChild
-      );
-    });
 
 
 
-    try { fillTicker(validStories); } catch (tickerError) {}
-
-    console.log(
-      'Live news successfully loaded:',
-      validStories.length
-    );
-
-  } catch (error) {
-    console.error(
-      'Live news loading failed:',
-      error
-    );
-
-  }
-}
-
-
-/* INITIALIZE */
-
-loadLiveNews();
 
 
 /* TODAY'S DATE IN HERO */
@@ -3024,71 +2388,6 @@ loadLiveNews();
 })();
 
 
-/* LATEST HEADLINES TICKER */
-
-let tickerStories = [];
-let tickerIndex = 0;
-let tickerTimer = null;
-
-function showTickerItem() {
-  const link = document.getElementById('ticker-text');
-  if (!link || !tickerStories.length) return;
-  const story = tickerStories[tickerIndex % tickerStories.length];
-  link.classList.add('fade');
-  setTimeout(function() {
-    link.textContent = story.title || '';
-    link.href = story.url || '#';
-    link.classList.remove('fade');
-  }, 360);
-  tickerIndex++;
-}
-
-function fillTicker(stories) {
-  const bar = document.getElementById('ticker');
-  if (!bar || !Array.isArray(stories)) return;
-
-  tickerStories = stories
-    .filter(story => story && story.title)
-    .slice(0, 8);
-
-  if (!tickerStories.length) return;
-
-  bar.hidden = false;
-
-  const link = document.getElementById('ticker-text');
-  link.textContent = tickerStories[0].title;
-  link.href = tickerStories[0].url || '#';
-  tickerIndex = 1;
-
-  const reducedMotion = window.matchMedia(
-    '(prefers-reduced-motion: reduce)'
-  ).matches;
-
-  if (!reducedMotion && tickerStories.length > 1) {
-    tickerTimer = setInterval(showTickerItem, 5000);
-    bar.addEventListener('mouseenter', function() {
-      clearInterval(tickerTimer);
-    });
-    bar.addEventListener('mouseleave', function() {
-      clearInterval(tickerTimer);
-      tickerTimer = setInterval(showTickerItem, 5000);
-    });
-  }
-}
-
-
-/* BACK TO TOP */
-
-(function() {
-  const btn = document.getElementById('to-top');
-  if (!btn) return;
-  window.addEventListener('scroll', function() {
-    btn.classList.toggle('show', window.scrollY > 600);
-  }, { passive:true });
-  btn.addEventListener('click', function() {
-    window.scrollTo({ top:0, behavior:'smooth' });
-  });
-})();
 
 </script>
 
