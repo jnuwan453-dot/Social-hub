@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://theglobalsocialhub.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://theglobalsocialhub.com/home-banner.webp</image:loc></image:image>
   </url>
   <url>
@@ -167,12 +167,12 @@
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/discoveries.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/ai-technology.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
   </url>
   <url>
@@ -457,5 +457,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://theglobalsocialhub.com/dubai-solar-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/kodiak-driverless-ikea-trucks-texas.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/kodiak-truck-hook.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/neanderthal-hand-abauntz-cave-spain.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/neanderthal-hand-hook.webp</image:loc></image:image>
   </url>
 </urlset>
