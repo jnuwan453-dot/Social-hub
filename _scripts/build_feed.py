@@ -36,6 +36,32 @@ COLOMBO = timezone(timedelta(hours=5, minutes=30))
 PUBLISH_TIME = time(6, 30)
 
 UA = {"User-Agent": "GSH-FeedBuilder/1.0 (+https://theglobalsocialhub.com/)"}
+ET.register_namespace("content", "http://purl.org/rss/1.0/modules/content/")
+ET.register_namespace("media", "http://search.yahoo.com/mrss/")
+ET.register_namespace("atom", "http://www.w3.org/2005/Atom")
+ET.register_namespace("dc", "http://purl.org/dc/elements/1.1/")
+
+import html as _html
+def _para_texts(html_text):
+    out=[]
+    for raw in re.findall(r"<p[^>]*>(.*?)</p>", html_text, re.S|re.I):
+        t=re.sub(r"<[^>]+>"," ",raw)
+        t=_html.unescape(t)
+        t=re.sub(r"\s+"," ",t).strip()
+        if len(t)>=60 and "Founder & Editor" not in t and not t.startswith("Updated "): out.append(t)
+    return out
+
+def feed_description(meta_desc, paras):
+    desc=re.sub(r"\s+"," ",_html.unescape(meta_desc or "")).strip()
+    for p in paras:
+        if len(desc)>=300: break
+        if p.lower()[:60] in desc.lower(): continue
+        desc=(desc+" "+p).strip() if desc else p
+    if len(desc)>450:
+        cut=desc[:450].rsplit(" ",1)[0].rstrip(" ,;:")
+        if len(cut)>=300: desc=cut
+    return desc
+
 
 
 def fetch(url, binary=False):
@@ -177,16 +203,10 @@ def parse_article(url):
 # ---------- feed building ----------
 
 def build_feed(items):
-    rss = ET.Element("rss", {
-        "version": "2.0",
-        "xmlns:content": "http://purl.org/rss/1.0/modules/content/",
-        "xmlns:media": "http://search.yahoo.com/mrss/",
-        "xmlns:atom": "http://www.w3.org/2005/Atom",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/",
-    })
+    rss = ET.Element("rss", {"version": "2.0"})
     ch = ET.SubElement(rss, "channel")
     ET.SubElement(ch, "title").text = CHANNEL_TITLE
-    ET.SubElement(ch, "link").text = SITE + "/"
+    ET.SubElement(ch, "link").text = FEED_URL
     ET.SubElement(ch, "description").text = CHANNEL_DESC
     ET.SubElement(ch, "language").text = "en-us"
     ET.SubElement(ch, "{http://www.w3.org/2005/Atom}link",
@@ -204,7 +224,8 @@ def build_feed(items):
         g = ET.SubElement(item, "guid", {"isPermaLink": "true"})
         g.text = it["link"]
         ET.SubElement(item, "pubDate").text = format_datetime(it["pub"].astimezone(timezone.utc))
-        ET.SubElement(item, "description").text = it["desc"]
+        ET.SubElement(item, "{http://purl.org/dc/elements/1.1/}creator").text = "Nuwan Janaka"
+        ET.SubElement(item, "description").text = feed_description(it["desc"], _para_texts(it["body"]))
         content = it["body"] or f"<p>{it['desc']}</p>"
         if it["hero"] and it["hero"] not in content:
             content = f'<p><img src="{it["hero"]}" alt=""/></p>' + content
@@ -214,9 +235,12 @@ def build_feed(items):
             ET.SubElement(item, "{http://search.yahoo.com/mrss/}content",
                           {"url": it["hero"], "medium": "image"})
             length, ctype = head_info(it["hero"])
-            if length and ctype and ctype.startswith("image/"):
-                ET.SubElement(item, "enclosure",
-                              {"url": it["hero"], "length": str(length), "type": ctype})
+            if not (ctype and ctype.startswith("image/")):
+                ext = it["hero"].rsplit(".", 1)[-1].lower().split("?")[0]
+                ctype = {"webp": "image/webp", "png": "image/png",
+                         "jpg": "image/jpeg", "jpeg": "image/jpeg"}.get(ext, "image/jpeg")
+            ET.SubElement(item, "enclosure",
+                          {"url": it["hero"], "length": str(length or 0), "type": ctype})
     return rss
 
 
