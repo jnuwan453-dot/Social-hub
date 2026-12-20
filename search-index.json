@@ -281,7 +281,7 @@
     "url": "articles/ai-finds-crack-post-quantum-encryption.html",
     "category": "AI & Technology",
     "description": "Anthropic's AI found a faster quantum attack on the math behind post-quantum encryption. At real key sizes it is slower than old attacks — nothing is broken.",
-    "image": "https://theglobalsocialhub.com/quantum-hook.webp",
+    "image": "https://theglobalsocialhub.com/post-quantum-encryption-hook.webp",
     "keywords": [
       "crack",
       "don",
@@ -989,7 +989,7 @@
   {
     "title": "Why Everyone Wants the Moon’s South Pole",
     "url": "articles/moon-south-pole-space-race.html",
-    "category": "World News",
+    "category": "Space",
     "description": "The United States, China and India are racing to the same frozen corner of the Moon. The prize: water ice in craters that never see sunlight.",
     "image": "https://theglobalsocialhub.com/moon-south-pole-hook.webp",
     "keywords": [
