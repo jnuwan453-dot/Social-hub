@@ -27,6 +27,15 @@ Each approved entry whose "date" is today or earlier
      publish flow previously never updated category pages, so the
      Dec 2-4 articles never appeared on theirs)
   5. The entry is marked "published" in _queue/queue.json
+  6. search-index.json gains the article (description + H2 headings read
+     from the published article file; any older empty entry is backfilled
+     the same way — 2026-12-21 Batch B fix: new entries used to be written
+     with an empty description and no headings)
+  7. feed.xml is rebuilt from the local sitemap + articles
+     (_scripts/build_feed.py --local) so the new article is in the feed
+     from the same commit; a failed rebuild aborts the run before the
+     queue is saved, so the next run retries instead of shipping a
+     stale feed (2026-12-21 Batch B fix: feed had stuck at 56/58)
 
 The script is idempotent: already-published entries, existing article
 files, existing homepage cards, existing category cards and existing
@@ -42,10 +51,12 @@ this, Latest grew by 2 cards a day forever (35 cards by 2026-12-19).
 For testing, set PUBLISH_DATE=YYYY-MM-DD to override "today".
 """
 
+import html
 import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 from datetime import date, datetime
 from pathlib import Path
@@ -442,6 +453,103 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
     return index_text, sitemap_text, category_text, changed
 
 
+def _clean_text(fragment: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", fragment or "")
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def article_search_fields(article_path: Path):
+    """(description, headings) for search-index.json, read from the
+    published article file itself: meta description (og:description
+    fallback) and every H2 heading (2026-12-21 Batch B fix)."""
+    if not article_path.exists():
+        return "", []
+    text = article_path.read_text(encoding="utf-8", errors="ignore")
+    description = ""
+    for pattern in (
+        r'<meta[^>]+name="description"[^>]+content="([^"]*)"',
+        r'<meta[^>]+content="([^"]*)"[^>]+name="description"',
+        r'<meta[^>]+property="og:description"[^>]+content="([^"]*)"',
+        r'<meta[^>]+content="([^"]*)"[^>]+property="og:description"',
+    ):
+        match = re.search(pattern, text)
+        if match and match.group(1).strip():
+            description = _clean_text(match.group(1))
+            break
+    headings = [_clean_text(h) for h in
+                re.findall(r"<h2[^>]*>(.*?)</h2>", text, re.S | re.I)]
+    return description, [h for h in headings if h]
+
+
+def update_search_index(queue: list) -> None:
+    """Add newly published articles to search-index.json and backfill
+    any entry with an empty description/headings from its article file,
+    so no entry is ever empty (2026-12-19 search fix; fields fixed
+    2026-12-21 Batch B — the old code read queue fields that do not
+    exist and hardcoded headings=[])."""
+    search_path = ROOT / "search-index.json"
+    try:
+        with open(search_path, encoding="utf-8") as fh:
+            search_index = json.load(fh)
+    except Exception:
+        search_index = []
+    have = {e.get("url") for e in search_index}
+    for entry in queue:
+        url = f"articles/{entry['file']}"
+        if entry.get("status") == "published" and url not in have:
+            description, headings = article_search_fields(ARTICLES_DIR / entry["file"])
+            if not description:
+                description = (entry.get("description") or entry.get("excerpt")
+                               or entry.get("card_text") or "")
+            if not headings and entry.get("title"):
+                headings = [entry["title"]]
+            search_index.insert(0, {
+                "title": entry.get("title", ""),
+                "url": url,
+                "category": entry.get("card_category", "Science"),
+                "description": description,
+                "image": entry.get("image", entry.get("hero", "")),
+                "keywords": sorted(set(re.findall(r"[a-z]{4,}", entry.get("title", "").lower()))),
+                "headings": headings,
+            })
+            have.add(url)
+    backfilled = 0
+    for item in search_index:
+        if (item.get("description") or "").strip() and item.get("headings"):
+            continue
+        description, headings = article_search_fields(ROOT / item.get("url", ""))
+        if description and not (item.get("description") or "").strip():
+            item["description"] = description
+        if headings and not item.get("headings"):
+            item["headings"] = headings
+        if description or headings:
+            backfilled += 1
+    if backfilled:
+        print(f"Backfilled description/headings for {backfilled} search-index entr"
+              f"{'y' if backfilled == 1 else 'ies'}")
+    with open(search_path, "w", encoding="utf-8") as fh:
+        json.dump(search_index, fh, indent=2, ensure_ascii=False)
+
+
+def rebuild_feed() -> None:
+    """Rebuild feed.xml from the local sitemap + articles beside the
+    search-index update (2026-12-21 Batch B). Runs build_feed.py as a
+    subprocess (no __pycache__ for the publish workflow's git add -A to
+    sweep up). A failed rebuild aborts before queue.json is saved, so
+    the next scheduled run retries the whole publish instead of
+    committing a stale feed."""
+    result = subprocess.run(
+        [sys.executable, str(ROOT / "_scripts" / "build_feed.py"),
+         "--local", "--root", str(ROOT), "--out", str(ROOT / "feed.xml")],
+        capture_output=True, text=True)
+    for line in (result.stdout + result.stderr).splitlines():
+        print(f"feed: {line}")
+    if result.returncode != 0:
+        print("ERROR: feed rebuild failed; aborting before queue save "
+              "so the next run retries")
+        sys.exit(1)
+
+
 def main() -> int:
     override = os.environ.get("PUBLISH_DATE")
     today = date.fromisoformat(override) if override else today_local()
@@ -510,34 +618,16 @@ def main() -> int:
     for page_name in sorted(category_dirty):
         with open(ROOT / page_name, "w", encoding="utf-8") as fh:
             fh.write(category_texts[page_name])
-    # 6. Add newly published articles to search-index.json (2026-12-19 fix:
-    # search previously missed every article after Dec 15)
-    search_path = ROOT / "search-index.json"
-    try:
-        with open(search_path, encoding="utf-8") as fh:
-            search_index = json.load(fh)
-    except Exception:
-        search_index = []
-    have = {e.get("url") for e in search_index}
-    for entry in queue:
-        url = f"articles/{entry['file']}"
-        if entry.get("status") == "published" and url not in have:
-            search_index.insert(0, {
-                "title": entry.get("title", ""),
-                "url": url,
-                "category": entry.get("card_category", "Science"),
-                "description": entry.get("description", entry.get("excerpt", "")),
-                "image": entry.get("image", entry.get("hero", "")),
-                "keywords": sorted(set(re.findall(r"[a-z]{4,}", entry.get("title", "").lower()))),
-                "headings": [],
-            })
-            have.add(url)
-    with open(search_path, "w", encoding="utf-8") as fh:
-        json.dump(search_index, fh, indent=2, ensure_ascii=False)
+    # 6. search-index.json: add new articles with description/headings
+    # from the article file + backfill any empty entry (2026-12-21).
+    update_search_index(queue)
+    # 7. feed.xml: rebuild from local sitemap + articles so the new
+    # article ships in the feed in the same commit (2026-12-21).
+    rebuild_feed()
     with open(QUEUE_JSON, "w", encoding="utf-8") as fh:
         json.dump(queue, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
-    saved = ["index.html", "sitemap.xml", "search-index.json", "_queue/queue.json"] + sorted(category_dirty)
+    saved = ["index.html", "sitemap.xml", "search-index.json", "feed.xml", "_queue/queue.json"] + sorted(category_dirty)
     print("Saved " + ", ".join(saved))
     # IndexNow ping (2026-12-19): tell Bing/Yandex about new URLs.
     # Failure must never break publishing. INDEXNOW_DISABLE=1 skips the

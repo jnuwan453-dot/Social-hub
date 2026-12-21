@@ -2,10 +2,17 @@
 """
 build_feed.py — Generate the Global Social Hub RSS 2.0 feed (feed.xml).
 
-Source of truth: the LIVE sitemap (https://theglobalsocialhub.com/sitemap.xml).
-Every URL under /articles/ is fetched once; title, description, publish date
-(JSON-LD datePublished) and hero image (og:image) are read from the page itself,
-so the feed can never drift from what is actually on the site.
+Source of truth: the sitemap. By default the LIVE sitemap
+(https://theglobalsocialhub.com/sitemap.xml) is fetched and every URL under
+/articles/ is fetched once. With --local, the repo's own sitemap.xml and
+articles/*.html files are read instead — publish_scheduled.py uses this mode
+so a just-published article (not yet live) is in the feed from the same
+commit (added 2026-12-21, Batch B: the feed had gone stale at 56/58 because
+nothing rebuilt it on publish). Title, description, publish date (JSON-LD
+datePublished) and hero image (og:image) are read from the page itself, so
+the feed can never drift from what is actually on the site. In --local mode
+any sitemap article that cannot be parsed fails the build (exit 1, feed.xml
+left untouched) rather than silently dropping it.
 
 Output: valid RSS 2.0 with content:encoded (full article body), media:content
 (hero image) and an enclosure when the image size/type can be confirmed.
@@ -13,12 +20,14 @@ Newest first, max 100 items. Stdlib only — runs anywhere, including GitHub Act
 
 Usage:
     python3 build_feed.py [--out feed.xml] [--sitemap URL] [--max 100]
+    python3 build_feed.py --local [--root DIR] [--out feed.xml] [--max 100]
 """
 import argparse
 import json
 import re
 import sys
 import urllib.request
+from pathlib import Path
 from datetime import datetime, time, timezone, timedelta
 from email.utils import format_datetime
 from html.parser import HTMLParser
@@ -161,8 +170,9 @@ def absolutize(html, base):
     return html
 
 
-def parse_article(url):
-    html = fetch(url)
+def parse_article(url, html=None):
+    if html is None:
+        html = fetch(url)
     mp = MetaParser()
     mp.feed(html)
     title = (mp.meta.get("og:title") or mp.title_tag).strip()
@@ -234,7 +244,11 @@ def build_feed(items):
         if it["hero"]:
             ET.SubElement(item, "{http://search.yahoo.com/mrss/}content",
                           {"url": it["hero"], "medium": "image"})
-            length, ctype = head_info(it["hero"])
+            if it.get("hero_length") is not None:
+                # --local mode: exact size of the hero file in the repo.
+                length, ctype = it["hero_length"], None
+            else:
+                length, ctype = head_info(it["hero"])
             if not (ctype and ctype.startswith("image/")):
                 ext = it["hero"].rsplit(".", 1)[-1].lower().split("?")[0]
                 ctype = {"webp": "image/webp", "png": "image/png",
@@ -249,16 +263,36 @@ def main():
     ap.add_argument("--out", default="feed.xml")
     ap.add_argument("--sitemap", default=SITE + "/sitemap.xml")
     ap.add_argument("--max", type=int, default=100)
+    ap.add_argument("--local", action="store_true",
+                    help="read sitemap.xml + articles/ from the repo "
+                         "instead of fetching the live site")
+    ap.add_argument("--root", default=None,
+                    help="repo root for --local (default: parent of _scripts/)")
     args = ap.parse_args()
 
-    sm = fetch(args.sitemap)
+    root = Path(args.root).resolve() if args.root else Path(__file__).resolve().parent.parent
+    if args.local:
+        sm = (root / "sitemap.xml").read_text(encoding="utf-8")
+    else:
+        sm = fetch(args.sitemap)
     urls = [u for u in re.findall(r"<loc>(.*?)</loc>", sm) if "/articles/" in u]
     print(f"sitemap: {len(urls)} article URLs", file=sys.stderr)
 
     items, failed = [], []
     for u in urls:
         try:
-            items.append(parse_article(u))
+            if args.local:
+                article_path = root / "articles" / u.rsplit("/", 1)[-1]
+                item = parse_article(
+                    u, article_path.read_text(encoding="utf-8", errors="ignore"))
+                hero = item.get("hero", "")
+                if hero.startswith(SITE + "/"):
+                    hero_path = root / hero[len(SITE) + 1:]
+                    if hero_path.exists():
+                        item["hero_length"] = hero_path.stat().st_size
+                items.append(item)
+            else:
+                items.append(parse_article(u))
         except Exception as e:
             failed.append((u, str(e)))
     items.sort(key=lambda x: x["pub"], reverse=True)
@@ -266,6 +300,12 @@ def main():
     print(f"parsed: {len(items)} items; failed: {len(failed)}", file=sys.stderr)
     for u, e in failed:
         print(f"  SKIP {u}: {e}", file=sys.stderr)
+    if args.local and failed:
+        # Fail closed on publish: never overwrite feed.xml with a feed
+        # that is missing sitemap articles.
+        print("ERROR: local feed build incomplete; feed.xml left untouched",
+              file=sys.stderr)
+        return 1
 
     xml_bytes = ET.tostring(build_feed(items), encoding="utf-8")
     pretty = minidom.parseString(xml_bytes).toprettyxml(indent="  ", encoding="UTF-8")
