@@ -157,6 +157,44 @@ def with_srcset(entry: dict) -> dict:
     return entry
 
 
+def refresh_category_itemlist(entry: dict, page_text: str) -> str:
+    """Rebuild the category page's ItemList JSON-LD from its article cards
+    (2026-12-21, SEO Batch 1) so the schema never goes stale on publish.
+    Article order = order of first appearance on the page (newest first).
+    No-op when the page has no ItemList block."""
+    block = re.search(
+        r'<script type="application/ld\+json">\s*(\{.*?"@type":\s*"ItemList".*?\})\s*</script>',
+        page_text, re.S)
+    if not block:
+        return page_text
+    try:
+        current = json.loads(block.group(1))
+    except Exception:
+        return page_text
+    seen, items = [], []
+    for m in re.finditer(r'href="articles/([a-z0-9-]+)\.html"', page_text):
+        slug = m.group(1)
+        if slug in seen:
+            continue
+        seen.append(slug)
+        title = slug.replace("-", " ").title()
+        if slug + ".html" == entry.get("file"):
+            title = entry.get("title", title)
+        else:
+            apath = ARTICLES_DIR / (slug + ".html")
+            if apath.exists():
+                tm = re.search(r"<title>(.*?)</title>", apath.read_text(encoding="utf-8"), re.S)
+                if tm:
+                    title = re.split(r"\s*[—|]\s*", tm.group(1))[0].strip()
+        items.append({"@type": "ListItem", "position": len(items) + 1,
+                      "name": title, "url": f"{SITE}/articles/{slug}.html"})
+    current["itemListElement"] = items
+    new_block = ('<script type="application/ld+json">\n'
+                 + json.dumps(current, indent=2, ensure_ascii=False)
+                 + "\n</script>")
+    return page_text[:block.start()] + new_block + page_text[block.end():]
+
+
 def insert_category_card(entry: dict, page_text: str):
     """Insert the article's card into its category page's "All stories"
     grid (newest first) and increment the "N original explainers" count.
@@ -188,6 +226,7 @@ def insert_category_card(entry: dict, page_text: str):
     # are still valid in the updated text.
     new_count = int(match.group(1)) + 1
     page_text = page_text[: match.start(1)] + str(new_count) + page_text[match.end(1) :]
+    page_text = refresh_category_itemlist(entry, page_text)
     print(f"Added category card for {fname} (explainers count -> {new_count})")
     return page_text, True
 
