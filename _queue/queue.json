@@ -605,11 +605,12 @@
     "image": "https://theglobalsocialhub.com/colorado-shrew-hook.webp",
     "image_alt": "Illustration of a tiny dark gray-brown shrew with a long pointed nose on moss in a Colorado mountain forest, with the words America's First New Mammal in 88 Years",
     "read_time": 7,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-18",
-    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue both Dec 22 articles, 2026-12-18 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue both Dec 22 articles, 2026-12-18 Asia/Colombo.",
+    "published_on": "2026-12-22"
   },
   {
     "date": "2026-12-22",
@@ -621,11 +622,12 @@
     "image": "https://theglobalsocialhub.com/claude-conjectures-hook.webp",
     "image_alt": "Illustration of a gloved hand with a pipette in a dark laboratory as glowing DNA strands rise from a sample tray, with the words 270 Biology Secrets an AI Wants Tested",
     "read_time": 8,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-18",
-    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue both Dec 22 articles, 2026-12-18 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero + title in chat and said Ok — queue both Dec 22 articles, 2026-12-18 Asia/Colombo.",
+    "published_on": "2026-12-22"
   },
   {
     "date": "2026-12-23",
