@@ -82,7 +82,8 @@
     "approved": false,
     "approved_by": null,
     "approved_on": null,
-    "approval_note": "FLAGGED: published 2026-12-04 06:31 by the GitHub workflow AFTER the review hold — Nuwan never reviewed/OK'd this article individually. approved left FALSE to record that. Keep-or-remove is Nuwan's pending decision."
+    "approval_note": "FLAGGED: published 2026-12-04 06:31 by the GitHub workflow AFTER the review hold — Nuwan never reviewed/OK'd this article individually. approved left FALSE to record that. Keep-or-remove is Nuwan's pending decision.",
+    "record_note_2026_12_21": "Batch C record clean: status/published_on verified against live article file articles/renewable-energy-passes-coal.html (exists in repo). approved remains FALSE on purpose — published without Nuwan's individual review (see approval_note); keep-or-remove is still his pending decision. Do not flip approved to true without his word."
   },
   {
     "date": "2026-12-07",

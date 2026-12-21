@@ -245,18 +245,15 @@ main {
 .hero-art {
   min-height:370px;
   position:relative;
-  background:
-    linear-gradient(90deg,#101d3040,transparent),
-    url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=90")
-    center/cover no-repeat;
+  background:radial-gradient(120% 120% at 80% 0%,#1d3a5f 0%,#101d30 62%);
 }
+.hero-collage{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:18px;align-content:center}
+.hero-collage a{position:relative;display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 10px 26px rgba(0,0,0,.35);background:#0a1220}
+.hero-collage .hc-main{grid-column:1/-1}
+.hero-collage img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block;background:#0a1220}
+.hero-collage span{position:absolute;left:10px;bottom:10px;background:rgba(10,18,38,.88);color:#f3d27a;border:1px solid rgba(243,210,122,.5);padding:4px 10px;border-radius:999px;font-size:10.5px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase}
+@media(max-width:700px){.hero{grid-template-columns:1fr!important}.hero-copy,.hero-collage{grid-column:1/-1;min-width:0;width:100%;box-sizing:border-box}.hero-collage{padding:14px;gap:8px;min-height:0}}
 
-.hero-art:after {
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(0deg,#101d3040,transparent 70%);
-}
 
 /* EDITORIAL INTRO */
 
@@ -869,6 +866,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 <style>/* Print: clean article text only */
 @media print{header,nav,footer,form,button,aside,.site-header,.main-nav,.site-footer{display:none!important}body{background:#fff!important;color:#000!important}main,article{max-width:100%!important;width:100%!important;margin:0!important;padding:0!important;box-shadow:none!important}img{max-width:100%!important;height:auto!important}a{color:#000!important;text-decoration:underline}@page{margin:18mm}}
 </style>
+<style id="batchc-mobile-nav">/* Batch C 2026-12-21: at 390px the nowrap scrolling nav cut "AI & Technology" mid-word at the screen edge. Wrap instead so every nav word is fully visible (rule 99). */@media(max-width:700px){nav{flex-wrap:wrap;overflow-x:visible;justify-content:center;padding:4px 6px}nav a{padding:9px 7px;font-size:12px}}</style>
 </head>
 
 <body>
@@ -950,7 +948,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
     </div>
 
-    <div class="hero-art" role="img" aria-label="Deep space and distant galaxies"></div>
+    <div class="hero-art hero-collage" role="group" aria-label="Featured stories: Space, Discoveries and Science">
+      <a class="hc-main" href="articles/phantom-galaxy-m74-doubled-in-size.html"><img src="m74-hook.webp" srcset="m74-hook-480w.webp 480w, m74-hook-800w.webp 800w, m74-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 500px" alt="The Phantom Galaxy doubled in size — M74, seen deeper than ever" width="1600" height="900" fetchpriority="high"></a>
+      <a href="articles/neanderthal-hand-abauntz-cave-spain.html"><img src="neanderthal-hand-hook.webp" srcset="neanderthal-hand-hook-480w.webp 480w, neanderthal-hand-hook-800w.webp 800w, neanderthal-hand-hook.webp 1600w" sizes="(max-width: 900px) 46vw, 245px" alt="A 46,000-year-old Neanderthal hand" width="1600" height="900" loading="lazy"></a>
+      <a href="articles/quantum-computing-explained.html"><img src="quantum-hook.webp" srcset="quantum-hook-480w.webp 480w, quantum-hook-800w.webp 800w, quantum-hook.webp 1600w" sizes="(max-width: 900px) 46vw, 245px" alt="Quantum computing explained" width="1600" height="900" loading="lazy"></a>
+    </div>
 
   
     <div class="hero-stories">
