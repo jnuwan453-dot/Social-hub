@@ -639,11 +639,12 @@
     "image": "https://theglobalsocialhub.com/what-is-dark-matter-hook.webp",
     "image_alt": "Illustration of a spiral galaxy surrounded by a faint glowing halo of invisible mass, with the words 27% INVISIBLE?",
     "read_time": 8,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
-    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo.",
+    "published_on": "2026-12-23"
   },
   {
     "date": "2026-12-23",
@@ -655,11 +656,12 @@
     "image": "https://theglobalsocialhub.com/webb-hebe-first-stars-hook.webp",
     "image_alt": "Illustration of two bright blue-white star clusters in pink and teal primordial gas in the early universe, with the words FIRST STARS FOUND?",
     "read_time": 9,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
-    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo."
+    "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 7, 2026-12-19 Asia/Colombo.",
+    "published_on": "2026-12-23"
   },
   {
     "date": "2026-12-24",
