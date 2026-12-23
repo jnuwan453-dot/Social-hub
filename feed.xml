@@ -414,7 +414,7 @@
       <enclosure url="https://theglobalsocialhub.com/black-hole-hook.webp" length="101010" type="image/webp"/>
     </item>
     <item>
-      <title>WEST Tokamak Sets 38-Minute Fusion Plasma Record</title>
+      <title>WEST Sets Nearly 39-Minute Plasma Record</title>
       <link>https://theglobalsocialhub.com/articles/west-tokamak-39-minute-plasma-record.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/west-tokamak-39-minute-plasma-record.html</guid>
       <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
@@ -735,7 +735,7 @@
 &lt;h2 id=&quot;3-an-ai-found-a-crack-in-quantum-proof-codes&quot;&gt;3. An AI found a crack in quantum-proof codes&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;What happened.&lt;/strong&gt; Anthropic published four theoretical papers on lattice cryptography — the mathematics behind ML-KEM and ML-DSA, the U.S. post-quantum encryption standards finalized in August 2024. The headline result is a quantum algorithm that solves some of the underlying math problems faster than any previously known method. The twist: the results were discovered by an unreleased internal Claude model, with proofs written by AI and checked by computer in the Lean 4 proof language. The papers are not yet peer-reviewed.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Why it matters.&lt;/strong&gt; This is exactly the kind of headline that can mislead, so here is the calm version. The new method is faster only at problem sizes far larger than anything in real use. At the key sizes ML-KEM and ML-DSA actually use, it is dramatically slower than attacks that already existed — outside reviewers estimate its cost at more than 2^1000 quantum operations for the smallest parameter sets. Anthropic shared the work with outside cryptographers on November 16, and both sides give the same advice: keep migrating to post-quantum encryption. RSA, the older encryption behind much of the web, is not affected at all.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What's next.&lt;/strong&gt; Peer review will test the proofs, and by December 2026 AI-assisted mathematics was clearly part of how cryptography gets stress-tested. &lt;a href=&quot;https://theglobalsocialhub.com/articles/ai-finds-crack-post-quantum-encryption.html&quot; style=&quot;color:var(--blue);font-weight:600&quot;&gt;Read the full story: AI Finds Theoretical Flaw in Quantum-Proof Encryption — Nothing Is Broken&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What's next.&lt;/strong&gt; Peer review will test the proofs, and by December 2026 AI-assisted mathematics was clearly part of how cryptography gets stress-tested. &lt;a href=&quot;https://theglobalsocialhub.com/articles/ai-finds-crack-post-quantum-encryption.html&quot; style=&quot;color:var(--blue);font-weight:600&quot;&gt;Read the full story: AI Finds Crack in Post-Quantum Encryption&lt;/a&gt;.&lt;/p&gt;
 
 &lt;h2 id=&quot;4-we-threw-away-32-billion-of-batteries&quot;&gt;4. We threw away $32 billion of batteries&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;What happened.&lt;/strong&gt; The first Global Batteries Monitor, published by the UN agency UNITAR and tracking battery flows across 193 countries, put hard numbers on the battery boom. The world put 28.4 million tons of batteries on the market in 2024 — 2.3 times the 2010 figure — and discarded 17.2 million tons of spent batteries the same year. Inside that waste sat about $32 billion worth of metals: roughly $19 billion in critical raw materials plus $11.5 billion of lead. UNITAR is careful to note this is the value contained, not what could actually be recovered and sold.&lt;/p&gt;
@@ -790,7 +790,7 @@
       <enclosure url="https://theglobalsocialhub.com/lemon-planet-hook.webp" length="123306" type="image/webp"/>
     </item>
     <item>
-      <title>Dead Stars Meet for 46 Minutes, Then Part for 79 Days</title>
+      <title>Dead Stars Meet for 46 Minutes Every 79 Days</title>
       <link>https://theglobalsocialhub.com/articles/neutron-stars-46-minute-meeting-psr-j0653.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/neutron-stars-46-minute-meeting-psr-j0653.html</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
@@ -904,7 +904,7 @@
       <enclosure url="https://theglobalsocialhub.com/turkana-hook.webp" length="143688" type="image/webp"/>
     </item>
     <item>
-      <title>AI Finds Theoretical Flaw in Quantum-Proof Encryption — Nothing Is Broken</title>
+      <title>AI Finds Crack in Post-Quantum Encryption</title>
       <link>https://theglobalsocialhub.com/articles/ai-finds-crack-post-quantum-encryption.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/ai-finds-crack-post-quantum-encryption.html</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
@@ -973,7 +973,7 @@
       <enclosure url="https://theglobalsocialhub.com/rassvet-hook.webp" length="60726" type="image/webp"/>
     </item>
     <item>
-      <title>Earth's Second-Oldest Rock Hints Plate Tectonics Began Early</title>
+      <title>Earth's Old Rocks Hint at Plate Tectonics</title>
       <link>https://theglobalsocialhub.com/articles/china-oldest-rocks-plate-tectonics.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/china-oldest-rocks-plate-tectonics.html</guid>
       <pubDate>Thu, 10 Dec 2026 01:00:00 +0000</pubDate>
@@ -1195,7 +1195,7 @@
       <enclosure url="https://theglobalsocialhub.com/renewables-hook.webp" length="173752" type="image/webp"/>
     </item>
     <item>
-      <title>AI Data Centers in Space: A Million-Satellite Plan</title>
+      <title>AI Data Centers in Space: The Starmind Plan</title>
       <link>https://theglobalsocialhub.com/articles/ai-data-centers-in-space-starmind.html</link>
       <guid isPermaLink="true">https://theglobalsocialhub.com/articles/ai-data-centers-in-space-starmind.html</guid>
       <pubDate>Thu, 03 Dec 2026 01:00:00 +0000</pubDate>
@@ -1474,7 +1474,7 @@
 &lt;h2 id=&quot;why-this-decade-is-different&quot;&gt;Why is this decade different?&lt;/h2&gt;
 &lt;p&gt;Fusion's eternal joke — always thirty years away — assumed progress would crawl. Instead, the field now has demonstrated ignition, a reactor-scale experiment under construction, and a private industry racing both. Obstacles remain formidable: materials that survive years of neutron bombardment, breeding the tritium fuel, and doing it all cheaply enough to compete. But for the first time, the question has shifted from whether fusion can work to who will make it work first — and that is what a record run looks like.&lt;/p&gt;
   &lt;h2 id=&quot;three-different-finish-lines&quot;&gt;Three different finish lines&lt;/h2&gt;&lt;p&gt;Keep three scoreboards separate. NIF measures target gain — fusion energy out of the fuel pellet versus laser energy in. ITER measures sustained burning-plasma control at power-plant scale, without selling electricity. Private companies must clear a third bar: net power to the grid, at a price utilities will pay. A record on one scoreboard does not settle the other two.&lt;/p&gt;&lt;h2 id=&quot;what-still-stands-in-the-way&quot;&gt;What still stands in the way?&lt;/h2&gt;&lt;p&gt;The remaining problems are engineering endurance, not just peak performance: wall materials under years of neutron bombardment, breeding tritium fuel inside the machine, and cost per kilowatt-hour. That is why long, steady runs matter as much as brief records — endurance, not just peak yield, is what a power plant would need every day. It is also the yardstick that matters against the competition: &lt;a href=&quot;https://theglobalsocialhub.com/articles/renewable-energy-passes-coal.html&quot;&gt;renewable energy has already passed coal&lt;/a&gt; in global generation, so fusion must eventually beat a moving, cheapening target, not just its own past records.&lt;/p&gt;
-&lt;h2 id=&quot;update-december-2026&quot;&gt;Update — December 2026&lt;/h2&gt;&lt;p&gt;Since this article's 2025 record year, the endurance race moved again: on December 10, 2026, WEST sustained a deuterium plasma for 2,322 seconds at about 72 million °F, injecting 4.6 gigajoules — a world record for energy injected into a tokamak plasma. It does not make fusion power commercial, but it strengthens the case that magnetic confinement can be held steady for the long runs a power plant would need. Full story: &lt;a href=&quot;https://theglobalsocialhub.com/articles/west-tokamak-39-minute-plasma-record.html&quot;&gt;WEST Tokamak Sets 38-Minute Fusion Plasma Record&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;update-december-2026&quot;&gt;Update — December 2026&lt;/h2&gt;&lt;p&gt;Since this article's 2025 record year, the endurance race moved again: on December 10, 2026, WEST sustained a deuterium plasma for 2,322 seconds at about 72 million °F, injecting 4.6 gigajoules — a world record for energy injected into a tokamak plasma. It does not make fusion power commercial, but it strengthens the case that magnetic confinement can be held steady for the long runs a power plant would need. Full story: &lt;a href=&quot;https://theglobalsocialhub.com/articles/west-tokamak-39-minute-plasma-record.html&quot;&gt;WEST Sets Nearly 39-Minute Plasma Record&lt;/a&gt;.&lt;/p&gt;
 &lt;h2&gt;Sources &amp;amp; Further Reading&lt;/h2&gt;
     &lt;ul&gt;
       &lt;li&gt;&lt;a href=&quot;https://annual.llnl.gov/fy-2025/national-ignition-facility-2025&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;LLNL — National Ignition Facility 2025 Annual Report&lt;/a&gt;&lt;/li&gt;
