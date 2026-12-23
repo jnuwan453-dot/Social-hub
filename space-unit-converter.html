@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Space Unit Converter: Light-Years, AU, Kelvin | Global Social Hub</title>
+<meta name="description" content="Convert light-years, parsecs, AU, kilometers and miles — and Kelvin, Celsius and Fahrenheit — with plain-English comparisons that make cosmic scale feel real.">
+<meta name="theme-color" content="#101d30">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://theglobalsocialhub.com/space-unit-converter.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Space Unit Converter: Light-Years, AU, Kelvin | Global Social Hub">
+<meta property="og:description" content="Convert light-years, parsecs, AU, kilometers and miles — and Kelvin, Celsius and Fahrenheit — with plain-English comparisons.">
+<meta property="og:url" content="https://theglobalsocialhub.com/space-unit-converter.html">
+<meta property="og:image" content="https://theglobalsocialhub.com/images/features/converter-hero.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Space Unit Converter","url":"https://theglobalsocialhub.com/space-unit-converter.html","applicationCategory":"EducationalApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Global Social Hub","url":"https://theglobalsocialhub.com/"}}</script>
+<meta name="author" content="Global Social Hub">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--navy:#101d30;--navy2:#172d49;--blue:#24547e;--red:#d94b52;--gold:#e9b85d;--paper:#f4f6f9;--ink:#172436;--muted:#68788c;--line:#e3e9f0;--shadow:0 5px 22px rgba(16,29,48,.07);--radius:13px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.topline{height:4px;background:linear-gradient(90deg,var(--red),var(--gold),#3679a7)}
+header{background:var(--navy);color:white}
+.header-inner{max-width:1240px;margin:auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand-row{display:flex;align-items:center;gap:15px}
+.logo{width:50px;height:50px;flex:0 0 50px;border-radius:12px;display:grid;place-items:center;background:var(--red);color:white;font:bold 17px Georgia,serif}
+.brand{font:bold clamp(24px,3.5vw,33px)/1.1 Georgia,serif}
+.brand-accent{color:var(--gold)}
+.tagline{margin-top:5px;color:#bdcbd9;font-size:10.5px;letter-spacing:1.2px}
+.header-label{color:#bdcbd9;font-size:12.5px;letter-spacing:.6px}
+.nav-wrap{background:var(--navy2);position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(16,29,48,.25)}
+nav{max-width:1240px;margin:auto;padding:0 24px;display:flex;gap:4px;overflow-x:auto}
+nav a{color:#d7e2ed;font-size:13.5px;font-weight:600;padding:13px 12px;border-bottom:3px solid transparent;white-space:nowrap}
+nav a:hover{color:white;border-bottom-color:var(--gold)}
+nav a.active{color:white;border-bottom-color:var(--gold)}
+main{max-width:860px;margin:auto;padding:34px 24px 55px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--blue);font-weight:600}
+.category{display:inline-block;padding:5px 10px;border-radius:4px;font-size:10.5px;font-weight:bold;letter-spacing:.7px;text-transform:uppercase;color:#1c5682;background:#e8f1f9}
+.sample-pill{display:inline-block;padding:5px 10px;border-radius:999px;font-size:10.5px;font-weight:bold;letter-spacing:.7px;text-transform:uppercase;color:#7a1d22;background:#fdecec;margin-left:8px}
+h1{font:bold clamp(29px,4.6vw,42px)/1.18 Georgia,serif;color:var(--navy);margin:14px 0 12px}
+.meta{color:var(--muted);font-size:13px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.lede{font-size:17px;color:#2c3e52;margin:0 0 22px}
+.hero{margin:0 0 26px}
+.hero img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:var(--shadow)}
+.hero figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
+.toolbox{background:white;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:24px;margin:0 0 30px}
+.toolbox h2{font:bold 19px Georgia,serif;color:var(--navy);margin:0 0 6px}
+.toolbox .sub{font-size:14px;color:#43536a;margin:0 0 16px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.preset{border:1.5px solid var(--line);background:#fbfcfe;color:var(--navy);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:bold;font-family:inherit;cursor:pointer;min-height:40px}
+.preset:hover{border-color:var(--gold);background:#fdf6e3}
+.preset.active{background:var(--gold);border-color:var(--gold);color:#231a05}
+.conv-row{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:end}
+.field label{display:block;font-size:13px;font-weight:bold;color:var(--navy);margin-bottom:6px;letter-spacing:.3px}
+.field input,.field select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:9px;font-size:16px;font-family:inherit;color:var(--ink);background:#fbfcfe}
+.field input{font-weight:bold}
+.field input:focus,.field select:focus{outline:none;border-color:var(--blue);background:white}
+.field select{margin-top:8px}
+.swap-btn{width:48px;height:48px;border-radius:50%;border:none;background:var(--navy);color:var(--gold);font-size:20px;font-weight:bold;cursor:pointer;margin-bottom:52px}
+.swap-btn:hover{background:var(--navy2)}
+.result-banner{background:linear-gradient(135deg,#101d30,#172d49 65%,#3d2c07 130%);color:white;border-radius:14px;padding:22px 26px;margin:20px 0 6px;box-shadow:var(--shadow)}
+.result-banner .rb-label{color:var(--gold);font-size:11.5px;font-weight:bold;letter-spacing:1px;text-transform:uppercase}
+.result-banner .rb-big{font:bold clamp(21px,3.6vw,30px)/1.3 Georgia,serif;margin:7px 0 6px;overflow-wrap:anywhere}
+.result-banner p{margin:0;color:#c6d4e4;font-size:14.5px}
+.all-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:16px}
+.all-card{border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:11px;padding:13px 15px;background:#fbfcfe}
+.all-card .lbl{font-size:11px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.all-card .val{font-size:17px;font-weight:bold;color:var(--navy);line-height:1.35}
+.all-card .exact{font-size:11.5px;color:var(--muted);margin-top:3px;overflow-wrap:anywhere;line-height:1.45}
+.hint{font-size:13px;color:var(--muted);margin-top:12px}
+.article-body p{font-size:16.5px;color:#2c3e52;margin:0 0 18px}
+.article-body h2{font:bold 21px Georgia,serif;color:var(--navy);margin:32px 0 12px}
+.article-body h3{font:bold 16.5px Georgia,serif;color:var(--navy);margin:22px 0 8px}
+.fact-table{width:100%;border-collapse:collapse;margin:6px 0 20px;font-size:14.5px}
+.fact-table th{text-align:left;background:var(--navy);color:white;padding:9px 12px;font-size:13px}
+.fact-table td{padding:8px 12px;border-bottom:1px solid var(--line);background:white;overflow-wrap:anywhere}
+.keyfacts{background:white;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:20px 24px;margin:26px 0;box-shadow:var(--shadow)}
+.keyfacts h2{font:bold 17px Georgia,serif;color:var(--navy);margin:0 0 10px}
+.keyfacts ul{margin:0;padding-left:20px}
+.keyfacts li{margin:6px 0;font-size:14.5px}
+.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.more-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);transition:transform .2s;display:block}
+.more-card:hover{transform:translateY(-3px)}
+.more-card h3{font:bold 17px/1.3 Georgia,serif;color:var(--navy);margin:9px 0 7px}
+.more-card p{color:#59697c;font-size:13px;margin:0}
+.more-card .go{color:#1c5682;font-size:13px;font-weight:bold;display:inline-block;margin-top:10px}
+footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
+.footer-inner{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;font-size:13px}
+.footer-brand{color:white;font:bold 19px Georgia,serif}
+.footer-inner p{margin:5px 0 0;color:#aebfd0;font-size:12px}
+.footer-bottom{max-width:1240px;margin:23px auto 0;padding-top:17px;border-top:1px solid rgba(255,255,255,.13);color:#9eb0c3;font-size:11px}
+.footer-bottom a{color:var(--gold)}
+@media(max-width:700px){nav{flex-wrap:wrap;overflow-x:visible;justify-content:center;padding:4px 6px}nav a{padding:9px 7px;font-size:12px;min-height:48px;display:inline-flex;align-items:center}footer a{min-height:48px;display:inline-flex;align-items:center;padding:12px 8px;margin:2px 0}}
+@media(max-width:640px){.more-grid{grid-template-columns:1fr}main{padding:26px 17px 45px}.conv-row{grid-template-columns:1fr;gap:6px}.swap-btn{margin:2px auto;transform:rotate(90deg)}.header-label{display:none}.toolbox{padding:19px 16px}.result-banner{padding:19px 18px}}
+@media print{header,nav,footer,button,.presets{display:none!important}body{background:#fff!important}}
+
+/* V2 rule 102: image-led hero, normal words */
+.hero{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 16px 40px rgba(16,29,48,.28)}
+.hero img{border-radius:0;height:380px;object-fit:cover}
+.hero figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:44px 22px 18px;color:#e6eef8;font-size:14px;line-height:1.6;background:linear-gradient(180deg,transparent,rgba(8,20,38,.92))}
+.hero figcaption strong{color:#fff;font:bold 20px Georgia,serif;display:block;margin-bottom:5px}
+.toolbox{border-radius:16px;padding:26px}
+@media(max-width:620px){.hero img{height:320px}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P5NH506GM0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P5NH506GM0');
+</script>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="header-inner">
+    <div class="brand-row">
+      <a href="https://theglobalsocialhub.com/" aria-label="Global Social Hub home"><div class="logo">GSH</div></a>
+      <div>
+        <div class="brand">Global Social <span class="brand-accent">Hub</span></div>
+        <div class="tagline">SPACE &middot; SCIENCE &middot; DISCOVERIES &middot; AI &amp; TECHNOLOGY &middot; WORLD NEWS</div>
+      </div>
+    </div>
+    <div class="header-label">Curiosity &middot; Context &middot; Discovery</div>
+  </div>
+</header>
+<div class="nav-wrap">
+  <nav aria-label="Main navigation">
+    <a href="https://theglobalsocialhub.com/">Home</a>
+    <a href="https://theglobalsocialhub.com/#articles">Latest Stories</a>
+    <a href="https://theglobalsocialhub.com/about.html">About Us</a>
+    <a href="https://theglobalsocialhub.com/privacy-policy.html">Privacy Policy</a>
+    <a href="https://theglobalsocialhub.com/terms.html">Terms &amp; Disclaimer</a>
+    <a href="https://theglobalsocialhub.com/contact.html">Contact</a>
+  </nav>
+</div>
+
+<main>
+  <div class="crumb"><a href="https://theglobalsocialhub.com/">Home</a> &rsaquo; Interactive Tools &rsaquo; Space Unit Converter</div>
+  <span class="category">Interactive Tool</span>
+  <h1>Space Unit Converter: How Far Is a Light-Year, Really?</h1>
+  <div class="meta">By Global Social Hub &middot; Free interactive tool &middot; Nothing you type leaves your browser</div>
+  <p class="lede">Astronomy runs on units built for a universe that does not fit on a road sign. A light-year is not a measure of time, an AU is the Earth&ndash;Sun distance in disguise, and Kelvin starts where temperature itself runs out. Convert any of them below — then read the plain-English line that puts the number next to something familiar.</p>
+
+  <figure class="hero">
+    <img src="images/features/converter-hero.webp" alt="The band of the Milky Way galaxy stretching across a dark sky" width="1200" height="396" fetchpriority="high">
+    <figcaption><strong>Distances too big for everyday words</strong>The numbers in space news only make sense once you can swap between light-years, astronomical units, kilometers and miles — and temperatures between Kelvin, Celsius and Fahrenheit. Use the converters below, then read the plain-English line that puts each number next to something familiar, like the distance to the nearest star or the surface of the Sun. (Image: Global Social Hub)</figcaption>
+  </figure>
+
+  <!-- ============ DISTANCE ============ -->
+  <section class="toolbox" aria-labelledby="dist-title">
+    <h2 id="dist-title">Distance Converter</h2>
+    <p class="sub">Type in either box — the other side updates as you go. Use the round button to swap units.</p>
+    <div class="presets" role="group" aria-label="Distance examples">
+      <button type="button" class="preset" data-dist-preset="proxima">Proxima Centauri — 4.246 ly</button>
+      <button type="button" class="preset" data-dist-preset="au">Earth to Sun — 1 AU</button>
+      <button type="button" class="preset" data-dist-preset="moon">Earth to Moon — 384,400 km</button>
+    </div>
+    <div class="conv-row">
+      <div class="field">
+        <label for="dist-from-value">From</label>
+        <input id="dist-from-value" type="text" inputmode="decimal" value="4.246" autocomplete="off" aria-label="Distance value to convert from">
+        <select id="dist-from-unit" aria-label="Unit to convert from">
+          <option value="ly" selected>Light-years (ly)</option>
+          <option value="pc">Parsecs (pc)</option>
+          <option value="au">AU — astronomical units</option>
+          <option value="km">Kilometers (km)</option>
+          <option value="mi">Miles (mi)</option>
+        </select>
+      </div>
+      <button type="button" class="swap-btn" id="dist-swap" aria-label="Swap distance units" title="Swap units">&#8646;</button>
+      <div class="field">
+        <label for="dist-to-value">To</label>
+        <input id="dist-to-value" type="text" inputmode="decimal" value="" autocomplete="off" aria-label="Converted distance value">
+        <select id="dist-to-unit" aria-label="Unit to convert to">
+          <option value="ly">Light-years (ly)</option>
+          <option value="pc">Parsecs (pc)</option>
+          <option value="au">AU — astronomical units</option>
+          <option value="km" selected>Kilometers (km)</option>
+          <option value="mi">Miles (mi)</option>
+        </select>
+      </div>
+    </div>
+    <div class="result-banner" aria-live="polite">
+      <div class="rb-label">In plain English</div>
+      <div class="rb-big" id="dist-headline">—</div>
+      <p id="dist-scale">—</p>
+    </div>
+    <div class="all-grid" id="dist-all" aria-label="This distance in every unit"></div>
+    <p class="hint">Tip: you can type large numbers with commas, or use scientific notation such as 4.2e13.</p>
+  </section>
+
+  <!-- ============ TEMPERATURE ============ -->
+  <section class="toolbox" aria-labelledby="temp-title">
+    <h2 id="temp-title">Temperature Converter</h2>
+    <p class="sub">Kelvin, Celsius and Fahrenheit, converted both ways as you type.</p>
+    <div class="presets" role="group" aria-label="Temperature examples">
+      <button type="button" class="preset" data-temp-preset="sun">Sun’s surface — 5,778 K</button>
+      <button type="button" class="preset" data-temp-preset="boil">Water boils — 100 °C</button>
+      <button type="button" class="preset" data-temp-preset="crossover">The crossover — −40 °C</button>
+    </div>
+    <div class="conv-row">
+      <div class="field">
+        <label for="temp-from-value">From</label>
+        <input id="temp-from-value" type="text" inputmode="decimal" value="5778" autocomplete="off" aria-label="Temperature value to convert from">
+        <select id="temp-from-unit" aria-label="Temperature unit to convert from">
+          <option value="k" selected>Kelvin (K)</option>
+          <option value="c">Celsius (°C)</option>
+          <option value="f">Fahrenheit (°F)</option>
+        </select>
+      </div>
+      <button type="button" class="swap-btn" id="temp-swap" aria-label="Swap temperature units" title="Swap units">&#8646;</button>
+      <div class="field">
+        <label for="temp-to-value">To</label>
+        <input id="temp-to-value" type="text" inputmode="decimal" value="" autocomplete="off" aria-label="Converted temperature value">
+        <select id="temp-to-unit" aria-label="Temperature unit to convert to">
+          <option value="k">Kelvin (K)</option>
+          <option value="c" selected>Celsius (°C)</option>
+          <option value="f">Fahrenheit (°F)</option>
+        </select>
+      </div>
+    </div>
+    <div class="result-banner" aria-live="polite">
+      <div class="rb-label">In plain English</div>
+      <div class="rb-big" id="temp-headline">—</div>
+      <p id="temp-scale">—</p>
+    </div>
+    <div class="all-grid" id="temp-all" aria-label="This temperature in every unit"></div>
+    <p class="hint">Kelvin has no degree symbol and no negative values in the real universe: 0 K is absolute zero.</p>
+  </section>
+
+  <div class="article-body">
+  <h2>What each unit actually means</h2>
+  <p>A <strong>light-year</strong> is the distance light travels in one year. Light moves at 299,792.458 kilometers per second, so in a year of 365.25 days it covers 9,460,730,472,580.8 kilometers — about 5.88 trillion miles. That is why astronomers reach for it: the nearest star, Proxima Centauri, sits 4.246 light-years away, a friendly little number, instead of roughly 40 trillion kilometers, which is not.</p>
+  <p>An <strong>astronomical unit (AU)</strong> is the average distance from Earth to the Sun: 149,597,870.7 kilometers, or about 93 million miles. It is the natural ruler inside our solar system. Jupiter orbits at about 5.2 AU, Neptune at about 30 AU, and one light-year holds about 63,241 AU — which shows you how abruptly the solar system ends and interstellar space begins.</p>
+  <p>A <strong>parsec</strong> is the unit astronomers themselves use most. It comes from parallax, the tiny apparent shift of a nearby star as Earth moves around its orbit, and it equals 648,000 divided by pi AU — about 3.26 light-years. When a research paper gives a distance in parsecs, multiply by roughly three and a quarter to get light-years.</p>
+  <p><strong>Kelvin</strong> is the temperature scale of physics. It starts at absolute zero, the coldest temperature possible, and each kelvin is the same size as one Celsius degree. Water freezes at 273.15 K and boils at 373.15 K. The surface of the Sun is about 5,778 K, while the space between the stars sits near 2.7 K, chilled almost to the floor by the expansion of the universe.</p>
+
+  <h2>The exact numbers behind this tool</h2>
+  <table class="fact-table">
+    <tr><th>Unit</th><th>Equals</th><th>Where the number comes from</th></tr>
+    <tr><td>1 light-year</td><td>9,460,730,472,580.8 km</td><td>Speed of light × one Julian year (365.25 days)</td></tr>
+    <tr><td>1 AU</td><td>149,597,870.7 km</td><td>Defined value set by the International Astronomical Union</td></tr>
+    <tr><td>1 parsec</td><td>About 3.0857 × 10<sup>13</sup> km (3.26156 ly)</td><td>648,000 ÷ π AU, by definition</td></tr>
+    <tr><td>1 mile</td><td>1.609344 km</td><td>Exact definition of the international mile</td></tr>
+    <tr><td>0 °C</td><td>32 °F = 273.15 K</td><td>Freezing point of water</td></tr>
+    <tr><td>100 °C</td><td>212 °F = 373.15 K</td><td>Boiling point of water at sea level</td></tr>
+  </table>
+
+  <div class="keyfacts">
+    <h2>Quick scale checks</h2>
+    <ul>
+      <li>Light from the Sun takes about 8 minutes 20 seconds to reach Earth — 1 AU at light speed.</li>
+      <li>Light from Proxima Centauri left 4.246 years ago. We always see the nearest star as it was.</li>
+      <li>−40 is the one temperature where Celsius and Fahrenheit agree: −40 °C = −40 °F.</li>
+      <li>The Sun’s surface (5,778 K) is about 5,505 °C or 9,941 °F. Its core reaches about 15 million Kelvin.</li>
+    </ul>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <h3>Is a light-year a measure of time?</h3>
+  <p>No. Despite the name, a light-year measures distance — how far light travels in a year. Saying a star is 100 light-years away also tells you its light left 100 years ago, which is where the confusion starts.</p>
+  <h3>How many AU are in a light-year?</h3>
+  <p>About 63,241. Type 1 light-year into the converter above and choose AU to see the full figure. It is a useful shock: our whole planetary neighborhood is a tiny fraction of the gap to the next star.</p>
+  <h3>Why do scientists use Kelvin instead of Celsius?</h3>
+  <p>Because Kelvin starts at a real physical floor, absolute zero, ratios work properly. Something at 600 K genuinely holds twice the thermal energy of something at 300 K. That is not true of 600 °C versus 300 °C, because Celsius zero is just where water happens to freeze.</p>
+  <h3>Which is bigger, a parsec or a light-year?</h3>
+  <p>A parsec, by about 3.26 times. Proxima Centauri is 4.246 light-years away, which is about 1.30 parsecs.</p>
+  </div>
+
+  <h2 style="font:bold 21px Georgia,serif;color:var(--navy);margin:36px 0 4px">Try Another Tool</h2>
+  <div class="more-grid">
+    <a class="more-card" href="https://theglobalsocialhub.com/age-on-other-planets.html"><span class="category">Interactive Tool</span><h3>Your Age and Weight on Other Planets</h3><p>Enter your birth date to see your age in Mercury, Mars and Jupiter years — plus what you would weigh on the Moon and every planet.</p><span class="go">Open the tool &rarr;</span></a>
+    <a class="more-card" href="https://theglobalsocialhub.com/space-travel-time-calculator.html"><span class="category">Interactive Tool</span><h3>Space Travel Time Calculator</h3><p>Pick a destination and a speed — from a walk to light speed — and see how long the trip to the Moon, Mars or the nearest star would really take.</p><span class="go">Open the tool &rarr;</span></a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">GLOBAL SOCIAL HUB</div>
+      <p>Curiosity &middot; Context &middot; Credible Sources</p>
+    </div>
+    <div>
+      <strong>Explore the world with us.</strong>
+      <p>Space &middot; Science &middot; AI &middot; Technology &middot; World News</p>
+    </div>
+    <div>&copy; <span id="year"></span> Global Social Hub</div>
+  </div>
+  <div class="footer-bottom">
+    Informative stories and links to original sources.<br><br>
+    <a href="https://theglobalsocialhub.com/about.html">About Us</a> &nbsp;&middot;&nbsp; <a href="https://theglobalsocialhub.com/author.html">Author: Nuwan Janaka</a> &nbsp;&middot;&nbsp; <a href="https://theglobalsocialhub.com/editorial-policy.html">Editorial Policy</a> &nbsp;&middot;&nbsp; <a href="https://theglobalsocialhub.com/fact-checking-policy.html">Fact-Checking Policy</a> &nbsp;&middot;&nbsp; <a href="https://theglobalsocialhub.com/privacy-policy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="https://theglobalsocialhub.com/terms.html">Terms &amp; Disclaimer</a> &nbsp;&middot;&nbsp; <a href="https://theglobalsocialhub.com/contact.html">Contact</a>
+    <br><br>
+    Follow our Facebook page: <a href="https://www.facebook.com/TheGlobalSocialHub1" target="_blank" rel="noopener noreferrer">Global Social Hub</a> &mdash; daily space, science and AI videos.
+  </div>
+</footer>
+
+<script src="assets/space-unit-converter.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.GSHConverter;
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function parseInput(el) {
+    var raw = el.value.replace(/,/g, '').trim();
+    if (raw === '' || raw === '-' || raw === '.') return NaN;
+    return Number(raw);
+  }
+  function $(id) { return document.getElementById(id); }
+
+  /* ---------- Distance ---------- */
+  var dFrom = $('dist-from-value'), dTo = $('dist-to-value'),
+      dFromU = $('dist-from-unit'), dToU = $('dist-to-unit');
+
+  function renderDistance(km, fromVal, fromUnit, toVal, toUnit) {
+    if (!isFinite(km)) {
+      $('dist-headline').textContent = 'Enter a distance to convert it.';
+      $('dist-scale').textContent = 'Try one of the examples above, or type any number.';
+      $('dist-all').innerHTML = '';
+      return;
+    }
+    $('dist-headline').textContent =
+      C.formatNumber(fromVal) + ' ' + C.DISTANCE_SHORT[fromUnit] + '  =  ' +
+      C.formatNumber(toVal) + ' ' + C.DISTANCE_SHORT[toUnit];
+    $('dist-scale').textContent = C.distanceScaleLine(km);
+    var order = ['ly', 'pc', 'au', 'km', 'mi'];
+    $('dist-all').innerHTML = order.map(function (u) {
+      var val = C.convertDistance(km, 'km', u);
+      return '<div class="all-card"><div class="lbl">' + C.DISTANCE_LABEL[u] + '</div>' +
+             '<div class="val">' + C.formatCard(val) + ' ' + C.DISTANCE_SHORT[u] + '</div>' +
+             (C.formatCard(val) !== C.formatNumber(val) ? '<div class="exact">' + C.formatNumber(val) + ' ' + C.DISTANCE_SHORT[u] + '</div>' : '') + '</div>';
+    }).join('');
+  }
+  function distanceFrom(source) {
+    var v, km, other;
+    if (source === 'to') {
+      v = parseInput(dTo);
+      km = C.distanceInKm(v, dToU.value);
+      other = C.convertDistance(v, dToU.value, dFromU.value);
+      if (isFinite(other)) dFrom.value = C.plainNumber(other);
+      renderDistance(km, other, dFromU.value, v, dToU.value);
+    } else {
+      v = parseInput(dFrom);
+      km = C.distanceInKm(v, dFromU.value);
+      other = C.convertDistance(v, dFromU.value, dToU.value);
+      dTo.value = isFinite(other) ? C.plainNumber(other) : '';
+      renderDistance(km, v, dFromU.value, other, dToU.value);
+    }
+  }
+  dFrom.addEventListener('input', function () { clearPresets('dist'); distanceFrom('from'); });
+  dTo.addEventListener('input', function () { clearPresets('dist'); distanceFrom('to'); });
+  dFromU.addEventListener('change', function () { distanceFrom('from'); });
+  dToU.addEventListener('change', function () { distanceFrom('from'); });
+  $('dist-swap').addEventListener('click', function () {
+    var u = dFromU.value; dFromU.value = dToU.value; dToU.value = u;
+    var v = dFrom.value; dFrom.value = dTo.value; dTo.value = v;
+    distanceFrom('from');
+  });
+
+  /* ---------- Temperature ---------- */
+  var tFrom = $('temp-from-value'), tTo = $('temp-to-value'),
+      tFromU = $('temp-from-unit'), tToU = $('temp-to-unit');
+
+  function renderTemperature(kelvin, fromVal, fromUnit, toVal, toUnit) {
+    if (!isFinite(kelvin)) {
+      $('temp-headline').textContent = 'Enter a temperature to convert it.';
+      $('temp-scale').textContent = 'Try one of the examples above, or type any number.';
+      $('temp-all').innerHTML = '';
+      return;
+    }
+    $('temp-headline').textContent =
+      C.formatNumber(fromVal) + ' ' + C.TEMP_SHORT[fromUnit] + '  =  ' +
+      C.formatNumber(toVal) + ' ' + C.TEMP_SHORT[toUnit];
+    $('temp-scale').textContent = C.temperatureScaleLine(kelvin);
+    $('temp-all').innerHTML = ['k', 'c', 'f'].map(function (u) {
+      var tval = C.fromKelvin(kelvin, u);
+      return '<div class="all-card"><div class="lbl">' + C.TEMP_LABEL[u] + '</div>' +
+             '<div class="val">' + C.formatCard(tval) + ' ' + C.TEMP_SHORT[u] + '</div>' +
+             (C.formatCard(tval) !== C.formatNumber(tval) ? '<div class="exact">' + C.formatNumber(tval) + ' ' + C.TEMP_SHORT[u] + '</div>' : '') + '</div>';
+    }).join('');
+  }
+  function temperatureFrom(source) {
+    var v, kelvin, other;
+    if (source === 'to') {
+      v = parseInput(tTo);
+      kelvin = C.toKelvin(v, tToU.value);
+      other = C.convertTemperature(v, tToU.value, tFromU.value);
+      if (isFinite(other)) tFrom.value = C.plainNumber(other);
+      renderTemperature(kelvin, other, tFromU.value, v, tToU.value);
+    } else {
+      v = parseInput(tFrom);
+      kelvin = C.toKelvin(v, tFromU.value);
+      other = C.convertTemperature(v, tFromU.value, tToU.value);
+      tTo.value = isFinite(other) ? C.plainNumber(other) : '';
+      renderTemperature(kelvin, v, tFromU.value, other, tToU.value);
+    }
+  }
+  tFrom.addEventListener('input', function () { clearPresets('temp'); temperatureFrom('from'); });
+  tTo.addEventListener('input', function () { clearPresets('temp'); temperatureFrom('to'); });
+  tFromU.addEventListener('change', function () { temperatureFrom('from'); });
+  tToU.addEventListener('change', function () { temperatureFrom('from'); });
+  $('temp-swap').addEventListener('click', function () {
+    var u = tFromU.value; tFromU.value = tToU.value; tToU.value = u;
+    var v = tFrom.value; tFrom.value = tTo.value; tTo.value = v;
+    temperatureFrom('from');
+  });
+
+  /* ---------- Presets ---------- */
+  function clearPresets(kind) {
+    document.querySelectorAll('[data-' + kind + '-preset]').forEach(function (b) { b.classList.remove('active'); });
+  }
+  var DIST_PRESETS = {
+    proxima: { value: '4.246', from: 'ly', to: 'km' },
+    au:      { value: '1', from: 'au', to: 'km' },
+    moon:    { value: '384400', from: 'km', to: 'mi' }
+  };
+  document.querySelectorAll('[data-dist-preset]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var p = DIST_PRESETS[btn.getAttribute('data-dist-preset')];
+      clearPresets('dist'); btn.classList.add('active');
+      dFrom.value = p.value; dFromU.value = p.from; dToU.value = p.to;
+      distanceFrom('from');
+    });
+  });
+  var TEMP_PRESETS = {
+    sun:       { value: '5778', from: 'k', to: 'c' },
+    boil:      { value: '100', from: 'c', to: 'f' },
+    crossover: { value: '-40', from: 'c', to: 'f' }
+  };
+  document.querySelectorAll('[data-temp-preset]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var p = TEMP_PRESETS[btn.getAttribute('data-temp-preset')];
+      clearPresets('temp'); btn.classList.add('active');
+      tFrom.value = p.value; tFromU.value = p.from; tToU.value = p.to;
+      temperatureFrom('from');
+    });
+  });
+
+  /* Initial state: Proxima Centauri + Sun surface presets */
+  document.querySelector('[data-dist-preset="proxima"]').classList.add('active');
+  document.querySelector('[data-temp-preset="sun"]').classList.add('active');
+  distanceFrom('from');
+  temperatureFrom('from');
+}());
+</script>
+</body>
+</html>

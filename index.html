@@ -870,7 +870,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 <style>/* Homepage: story images first on phone, clearer date line */
 @media(max-width:700px){.hero-art{order:-1}}
 .hero-meta{color:#e7eef6!important;font-weight:600}
-</style></head>
+</style><link rel="stylesheet" href="assets/gsh-features.css">
+</head>
 
 <body>
 
@@ -1078,7 +1079,28 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       </article>
     </div>
   </section>
-  <section id="latest">
+  <section class="otd" id="on-this-day" aria-live="polite" style="max-width:1100px;margin:30px auto 35px">
+  <div class="otd-art" id="otd-art" data-theme="moon">
+    <img class="otd-photo" src="images/features/on-this-day.webp" alt="Earth rising above the cratered surface of the Moon, illustrative artwork" width="1600" height="761" loading="lazy">
+    <span class="otd-cap">Illustrative artwork</span>
+    <span class="otd-kicker">On This Day</span>
+    <span class="otd-year" id="otd-year">1968</span>
+  </div>
+  <div class="otd-body">
+    <div class="otd-date" id="otd-date">December 24</div>
+    <h2 id="otd-title">Loading…</h2>
+    <p id="otd-summary"></p>
+    <p class="otd-intro">Every day has a story like this one. On This Day brings back a verified moment from space and science history, checked against its original source, so there is always a reason to come back tomorrow.</p>
+    <div class="otd-src" id="otd-src"></div>
+    <div class="otd-nav">
+      <button type="button" id="otd-prev">← Previous day</button>
+      <button type="button" id="otd-next">Next day →</button>
+      <button type="button" id="otd-today">Today</button>
+    </div>
+    <div class="otd-note" id="otd-note"></div>
+  </div>
+</section>
+<section id="latest">
     <div class="section-heading" id="articles">
       <div>
         <h2>Latest Articles</h2>
@@ -2313,6 +2335,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 </main>
 
 <section style="max-width:1100px;margin:30px auto;padding:0 24px"><a href="free-resources.html" style="display:block;background:#101d30;color:#fff;border-radius:16px;padding:24px;text-decoration:none"><strong style="font-size:22px;color:#e9b85d">Free 2027 Night Sky Calendar + 12 Space Wallpapers</strong><br><span style="color:#d7e3f2">Meteor showers, eclipses, supermoons and planet highlights of 2027 — direct download, no email required. Get the free pack &rarr;</span></a></section>
+<section style="max-width:1100px;margin:30px auto;padding:0 24px"><a href="space-unit-converter.html" style="display:block;background:#101d30;color:#fff;border-radius:16px;padding:24px;text-decoration:none"><strong style="font-size:22px;color:#e9b85d">Space Unit Converter — Light-Years, AU &amp; Kelvin</strong><br><span style="color:#d7e3f2">How far is 4.246 light-years in miles? Convert cosmic distances and temperatures with plain-English comparisons. Try the free converter &rarr;</span></a></section>
+
 <footer>
 
   <div class="footer-inner">
@@ -2500,5 +2524,45 @@ document.getElementById('year').textContent =
 </script>
 <style id="tap-targets">/* Mobile tap targets >=48px (2026-12-19) */@media (max-width:700px){nav a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box}footer a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box;padding:12px 8px;margin:2px 0}}</style>
 <!--XMAS2026--><style id="xmas-gsh">body::before{content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;background:repeating-linear-gradient(90deg,#c9a227 0 18px,#7a1f2b 18px 36px,#14532d 36px 54px,#e8e3d5 54px 72px)}.xmas-badge{position:fixed;bottom:16px;right:76px;z-index:9998;background:rgba(10,18,38,.92);color:#f3d27a;border:1px solid rgba(243,210,122,.55);padding:8px 14px;border-radius:999px;font:600 13px system-ui;letter-spacing:.04em;box-shadow:0 8px 24px rgba(0,0,0,.25)}.xmas-badge::before{content:"✦ "}.xmas-snow{position:fixed;inset:0;pointer-events:none;z-index:9997;background-image:radial-gradient(circle,rgba(255,255,255,.9) 1.2px,transparent 1.6px),radial-gradient(circle,rgba(255,255,255,.6) 1px,transparent 1.4px);background-size:180px 180px,260px 260px;background-position:20px 30px,90px 120px;opacity:.35}@media(max-width:600px){.xmas-badge{display:none}}</style><div class="xmas-snow"></div><div class="xmas-badge">Merry Christmas</div><script>if(Date.now()>Date.parse("2026-12-26T23:59:59+05:30")){document.querySelectorAll("#xmas-gsh,#xmas-ts,.xmas-badge,.xmas-snow,.xmas-dots").forEach(function(e){e.remove()});document.body.style.setProperty("--xmas-off","1");var s=document.createElement("style");s.textContent="body::before{display:none!important}";document.head.appendChild(s)}</script><!--/XMAS2026-->
+<script src="assets/on-this-day-data.js"></script>
+<script>
+(function(){
+  var MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var DAYS=[31,29,31,30,31,30,31,31,30,31,30,31];
+  var data=window.GSH_ON_THIS_DAY, byDate={};
+  data.entries.forEach(function(e){byDate[e.date]=e;});
+  function pad(n){return (n<10?"0":"")+n;}
+  function key(m,d){return pad(m)+"-"+pad(d);}
+  function parseParam(){
+    var q=new URLSearchParams(location.search).get("date");
+    if(q){var m=/^(\d{2})-(\d{2})$/.exec(q); if(m){var mo=+m[1],da=+m[2];
+      if(mo>=1&&mo<=12&&da>=1&&da<=DAYS[mo-1]) return {m:mo,d:da,override:true};}}
+    var now=new Date(); return {m:now.getMonth()+1,d:now.getDate(),override:false};
+  }
+  var cur=parseParam();
+  function shift(delta){var m=cur.m,d=cur.d+delta;
+    if(d>DAYS[m-1]){d=1;m=m%12+1;} if(d<1){m=(m+10)%12+1;d=DAYS[m-1];}
+    cur={m:m,d:d,override:true}; render(true);}
+  function dayOfYear(m,d){var s=0;for(var i=0;i<m-1;i++)s+=DAYS[i];return s+d;}
+  function render(push){
+    var k=key(cur.m,cur.d), e=byDate[k], isFallback=!e;
+    if(isFallback) e=data.fallbacks[dayOfYear(cur.m,cur.d)%data.fallbacks.length];
+    document.getElementById("otd-art").dataset.theme=e.theme||"moon";
+    document.getElementById("otd-year").textContent=isFallback?"★":e.year;
+    document.getElementById("otd-date").textContent=MONTHS[cur.m-1]+" "+cur.d+(isFallback?" · From the archive":(" · "+e.year));
+    document.getElementById("otd-title").textContent=e.title;
+    document.getElementById("otd-summary").textContent=e.summary;
+    document.getElementById("otd-src").innerHTML='Source: <a href="'+e.source.url+'" target="_blank" rel="noopener noreferrer">'+e.source.name+'</a>';
+    document.getElementById("otd-note").textContent=isFallback
+      ? "No dated entry for this day yet, so an evergreen archive pick is shown and labelled as such. More dates are being added."
+      : "Verified against the source above.";
+    if(push) history.replaceState(null,"","?date="+k);
+  }
+  document.getElementById("otd-prev").addEventListener("click",function(){shift(-1);});
+  document.getElementById("otd-next").addEventListener("click",function(){shift(1);});
+  document.getElementById("otd-today").addEventListener("click",function(){var n=new Date();cur={m:n.getMonth()+1,d:n.getDate(),override:false};render(true);});
+  render(false);
+})();
+</script>
 </body>
 </html>
