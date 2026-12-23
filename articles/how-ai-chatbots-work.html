@@ -120,7 +120,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   "articleSection": "AI & Technology",
   "description": "Chatbots like ChatGPT feel like they understand you — inside, a language model is predicting one token at a time. How tokens and training create conversation.",
   "datePublished": "2026-11-26",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-24"
 }
 </script>
 <script type="application/ld+json">
@@ -149,7 +149,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       "name": "How should I use one safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Treat it like a brilliant, well-read assistant that cannot cite its sources and struggles to say \"I don't know.\" Double-check anything that matters — because fluency is the native skill, and accuracy is a side effect."
+        "text": "Treat the underlying model like a brilliant, well-read assistant that by itself cannot cite its sources and struggles to say \"I don't know.\" Double-check anything that matters — because fluency is the native skill, and accuracy is a side effect."
       }
     }
   ]
@@ -212,7 +212,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <figure class="hero-figure" style="margin:0 0 6px"><img loading="eager" class="hero-img" src="https://theglobalsocialhub.com/chatbots-hook.webp" srcset="https://theglobalsocialhub.com/chatbots-hook-480w.webp 480w, https://theglobalsocialhub.com/chatbots-hook-800w.webp 800w, https://theglobalsocialhub.com/chatbots-hook.webp 1600w" sizes="(max-width: 700px) 92vw, 714px" alt="A robotic hand reaching toward a human hand, symbolizing artificial intelligence" width="1600" height="900" fetchpriority="high" style="max-height:none"><figcaption class="img-cap">A robotic hand reaching toward a human hand. (Credit: Unsplash)</figcaption></figure>
   <span class="category cat-AITech">AI & Technology</span>
   <h1>How AI Chatbots Work, Explained</h1>
-  <div class="meta">By <a href="../author.html" style="color:var(--blue);font-weight:600">Nuwan Janaka</a> &middot; Founder &amp; Editor &middot; <time datetime="2026-11-26">November 26, 2026</time> &middot; 5 min read</div>
+  <div class="meta">By <a href="../author.html" style="color:var(--blue);font-weight:600">Nuwan Janaka</a> &middot; Founder &amp; Editor &middot; <time datetime="2026-11-26">November 26, 2026</time> &middot; Updated <time datetime="2026-12-24">December 24, 2026</time> &middot; 5 min read</div>
 <section class="gsh-tools" aria-label="Reader tools">
 <div class="gsh-tools-hero"><img src="../images/features/reader-tools.webp" alt="A reader with a tablet beside a window looking out at the Milky Way over mountains at night" width="1600" height="900" loading="lazy">
 <div class="gsh-tools-head"><span class="gsh-tools-label">Reader tools</span><h2>Read it your way, keep it for later</h2>
@@ -235,9 +235,9 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <div class="keyfacts key-takeaways">
     <h2>Key Takeaways</h2>
     <ul>
-      <li>A chatbot does not search a database of answers — it generates each reply piece by piece, predicting what token is most likely to come next.</li>
+      <li>The underlying language model does not search a database of answers — it generates each reply piece by piece, predicting what token is most likely to come next, though products built on it may add search, memory and citations.</li>
       <li>Text is chopped into "tokens" — chunks of a few characters. As a rough guide, one token is about three-quarters of an English word.</li>
-      <li>The design behind modern chatbots is the transformer, introduced by Google researchers in a 2017 paper, "Attention Is All You Need."</li>
+      <li>The design behind modern chatbots is the transformer, introduced by mostly Google researchers in a 2017 paper, "Attention Is All You Need."</li>
     </ul>
   </div>
   <nav class="toc" aria-label="Table of contents" style="margin:0 0 26px;display:flex;flex-wrap:wrap;gap:8px;align-items:center">
@@ -258,14 +258,14 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
 <p>A large language model is built in two stages. In pretraining, it is fed a vast library of text — books, articles, websites, code — and set a single endless homework task: hide a token and guess it. Every wrong guess nudges its internal parameters, the adjustable numbers that define the model. GPT-3, a landmark model released in 2020, had 175 billion of them, and the largest models as of 2026 are bigger still. Out of this simple exercise emerge surprising abilities: translation, summarizing, writing code, and reasoning through problems step by step.</p>
 <p>Raw pretraining produces a model that continues text, not one that chats helpfully. So developers add a second stage: fine-tuning with human feedback. Human reviewers rank example answers — helpful over harmful, honest over evasive — and the model is adjusted to favor the better style. This process, called RLHF, is why a chatbot answers your question instead of simply continuing your sentence with more questions of its own.</p>
 <h2 id="why-it-sometimes-sounds-sure-but-is-wrong">Why does it sound sure but get things wrong?</h2>
-<p>Here is the crucial limitation. The model is not consulting a database of verified facts; it is producing the most plausible-sounding continuation. Usually plausibility and truth coincide, because true statements dominated its training material. But when its knowledge runs out, the machinery does not stop — it keeps generating smooth, confident text anyway. Researchers call these inventions hallucinations — a failure mode that matters most when the same underlying technology is put to serious work, from <a href="ai-finds-crack-post-quantum-encryption.html">probing post-quantum encryption</a> to <a href="ai-names-unknown-molecules-iceberg.html">naming unknown molecules</a>, where outputs must be checked rather than trusted. It is the single most important thing to understand about chatbots: fluency is their native skill; accuracy is a side effect. Treat them like a brilliant, well-read assistant that cannot cite its sources and struggles to say "I don't know" — impressive, genuinely useful, and always worth double-checking.</p>
+<p>Here is the crucial limitation. The underlying model itself is not consulting a database of verified facts; it is producing the most plausible-sounding continuation, though products built on it may add search, memory and citations. Usually plausibility and truth coincide, because true statements dominated its training material. But when its knowledge runs out, the machinery does not stop — it keeps generating smooth, confident text anyway. Researchers call these inventions hallucinations — a failure mode that matters most when the same underlying technology is put to serious work, from <a href="ai-finds-crack-post-quantum-encryption.html">probing post-quantum encryption</a> to <a href="ai-names-unknown-molecules-iceberg.html">naming unknown molecules</a>, where outputs must be checked rather than trusted. It is the single most important thing to understand about chatbots: fluency is their native skill; accuracy is a side effect. Treat the underlying model like a brilliant, well-read assistant that by itself cannot cite its sources and struggles to say "I don't know" — impressive, genuinely useful, and always worth double-checking.</p>
 <h2 id="a-worked-example-start-to-finish">A worked example, start to finish</h2>
 <p>Try a concrete prompt: "Write a haiku about autumn rain." The model does not plan the poem and then type it. It generates one token at a time, each time scoring thousands of possible continuations and picking from the likely ones. After "Autumn rain on the," words like "roof," "window" and "pavement" score highly; "banana" scores near zero. A degree of randomness in that pick — a setting engineers call temperature — is why asking the same question twice can produce two different haikus, and why lowering it makes answers more predictable but blander.</p>
-<p>Two practical consequences follow. First, the model has no memory beyond the conversation you feed it: everything it "knows" about your chat sits in a context window of tokens, and when that window fills, early parts of the conversation fall out of view — which is why long chats can seem to forget their beginning. Second, because each token is chosen for plausibility rather than verified truth, a fluent answer about a real person or date deserves the same check you would give a confident stranger. The machinery is remarkable; the checking is still your job.</p>
+<p>Two practical consequences follow. First, the underlying model itself has no memory beyond the conversation you feed it (some products add persistent memory around it): everything it "knows" about your chat sits in a context window of tokens, and when that window fills, early parts of the conversation fall out of view — which is why long chats can seem to forget their beginning. Second, because each token is chosen for plausibility rather than verified truth, a fluent answer about a real person or date deserves the same check you would give a confident stranger. The machinery is remarkable; the checking is still your job.</p>
   <h2>Questions readers ask</h2>
 <p><strong>Does a chatbot understand what it says?</strong> Not in the human sense. It tracks patterns in how words relate to one another across an enormous amount of training text. The result can read like understanding, which is exactly why it deserves both use and caution.</p>
 <p><strong>What are parameters, in plain terms?</strong> They are the adjustable internal settings tuned during training — every wrong guess nudges them. GPT-3 had 175 billion of them in 2020, and the largest models as of 2026 are bigger still.</p>
-<p><strong>How should I use one safely?</strong> Treat it like a brilliant, well-read assistant that cannot cite its sources and struggles to say "I don't know." Double-check anything that matters — because fluency is the native skill, and accuracy is a side effect.</p>
+<p><strong>How should I use one safely?</strong> Treat the underlying model like a brilliant, well-read assistant that by itself cannot cite its sources and struggles to say "I don't know." Double-check anything that matters — because fluency is the native skill, and accuracy is a side effect.</p>
 
   </div>
   <div class="sources">
@@ -381,6 +381,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
             fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/takel")
         </script>
 
+<p style="font-size:15px;color:#2c3e52;margin:22px 0 0"><strong>Correction, December 24, 2026:</strong> Absolute statements about chatbots have been qualified: the underlying language model itself does not search a database, remember beyond the conversation or cite sources, but products built on it may add search, memory and citations.</p>
 <section class="gsh-sources" aria-label="Sources and references">
 <div class="src-hero"><img src="https://theglobalsocialhub.com/chatbots-hook.webp" alt="Lead image for this article, shown above its sources" width="1600" height="900" loading="lazy"><div class="src-hero-head"><span class="src-pill">2 sources listed</span><h2>Sources &amp; Further Reading</h2></div></div>
 <p class="src-cap">Header image: this article’s lead image, shown again above its sources.</p>
@@ -469,7 +470,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
 <button type="button" class="gsh-modal-close" id="gsh-modal-close" aria-label="Close saved reads">✕</button></div></div>
 <div id="gsh-saved-body"></div></div></div>
 <div class="gsh-toast" id="gsh-toast" role="status" aria-live="polite"></div>
-<script>window.GSH_ARTICLE={"title": "How AI Chatbots Work, Explained", "url": "https://theglobalsocialhub.com/articles/how-ai-chatbots-work.html", "author": "Nuwan Janaka", "dateLabel": "November 26, 2026", "fact": "A chatbot does not search a database of answers — it generates each reply piece by piece, predicting what token is most likely to come next.", "image": "https://theglobalsocialhub.com/chatbots-hook.webp", "slug": "how-ai-chatbots-work"};</script>
+<script>window.GSH_ARTICLE={"title": "How AI Chatbots Work, Explained", "url": "https://theglobalsocialhub.com/articles/how-ai-chatbots-work.html", "author": "Nuwan Janaka", "dateLabel": "November 26, 2026", "fact": "The underlying language model does not search a database of answers — it generates each reply piece by piece, predicting what token is most likely to come next, though products built on it may add search, memory and citations.", "image": "https://theglobalsocialhub.com/chatbots-hook.webp", "slug": "how-ai-chatbots-work"};</script>
 <script src="../assets/gsh-features.js" defer></script>
 </body>
 </html>
