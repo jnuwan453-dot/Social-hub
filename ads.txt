@@ -1,0 +1,2 @@
+# No advertising sellers are authorized to sell advertising inventory on this domain.
+# This file will be updated with the authorized seller record if and when advertising is enabled.
