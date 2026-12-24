@@ -390,7 +390,12 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
         if not src.exists():
             print(f"ERROR: queued file missing: {src}")
             sys.exit(1)
-        dst.write_text(ensure_photo_first(src.read_text(encoding="utf-8")), encoding="utf-8")
+        text = ensure_photo_first(src.read_text(encoding="utf-8"))
+        if "outbound-tracking.js" not in text and "</body>" in text:
+            text = text.replace(
+                "</body>",
+                '<script src="../assets/outbound-tracking.js" defer></script>\n</body>', 1)
+        dst.write_text(text, encoding="utf-8")
         changed = True
         print(f"Copied {fname} -> articles/")
 
