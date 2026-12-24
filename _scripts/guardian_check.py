@@ -28,6 +28,35 @@ def fetch(url, method="GET", limit=None):
         except Exception as e:
             status, body = f"ERROR: {e}", b""
     return status, body
+def head_problems(html):
+    """2026-12-24 audit guards on the live head: exactly one canonical,
+    og:url, og:image (+truthful 1200x630 dims) and twitter card set, and
+    no duplicate attributes (the voicebox duplicate-srcset 404 class)."""
+    problems = []
+    for key in ("og:title", "og:description", "og:image", "og:type",
+                "og:url", "og:image:width", "og:image:height",
+                "twitter:card", "twitter:title", "twitter:description",
+                "twitter:image"):
+        count = len(re.findall(r'(?:name|property)="' + re.escape(key) + r'"', html))
+        if count != 1:
+            problems.append(f"meta {key} appears {count} times (must be 1)")
+    canon = re.findall(r'rel="canonical"[^>]*href="([^"]+)"', html)
+    if len(canon) != 1:
+        problems.append(f"canonical appears {len(canon)} times (must be 1)")
+    og_url = re.search(r'property="og:url" content="([^"]+)"', html)
+    if canon and og_url and canon[0] != og_url.group(1):
+        problems.append("canonical != og:url")
+    for key, want in (("og:image:width", "1200"), ("og:image:height", "630")):
+        m = re.search(r'property="' + re.escape(key) + r'" content="([^"]+)"', html)
+        if m and m.group(1) != want:
+            problems.append(f"{key} declares {m.group(1)} (must be {want})")
+    for tag in re.findall(r"<(?:img|meta|link)\b[^>]*>", html, re.I):
+        attrs = re.findall(r'\s([a-zA-Z-]+)=', tag)
+        for attr in set(attrs):
+            if attrs.count(attr) > 1:
+                problems.append(f"duplicate attribute {attr} in {tag[:80]}")
+    return problems
+
 def check_page(url):
     problems = []
     status, body = fetch(url, limit=400000)
@@ -35,6 +64,7 @@ def check_page(url):
         problems.append(f"page returns {status}")
         return problems
     html = body.decode("utf-8", "ignore")
+    problems.extend(head_problems(html))
     imgs = set()
     m = re.search(r'og:image"\s+content="([^"]+)"', html)
     if m:

@@ -399,6 +399,21 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
         changed = True
         print(f"Copied {fname} -> articles/")
 
+    # PRE-PUBLISH GUARD (2026-12-24 audit permanent fix): fail closed
+    # before homepage/sitemap changes if the article head or references
+    # carry any audited defect class (duplicate attrs/meta, missing
+    # canonical/og/twitter, broken refs, og:image not real 1200x630,
+    # schema headline != H1, UK spelling).
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import prepublish_guard
+    guard_problems = prepublish_guard.validate_html(
+        dst.read_text(encoding="utf-8"), f"articles/{fname}", SITE, ROOT)
+    if guard_problems:
+        print(f"ERROR: pre-publish guard failed for articles/{fname}:")
+        for prob in guard_problems:
+            print(f"  - {prob}")
+        sys.exit(1)
+
     # 2. Insert the homepage card at the top of the Latest Articles grid.
     # The grid is found inside the id="latest" section specifically:
     # the first feature-grid on the page is Start Here, not Latest.
