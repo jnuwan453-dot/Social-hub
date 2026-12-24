@@ -94,7 +94,7 @@ CATEGORY_PAGES = {
 
 CARD_TEMPLATE = """      <article class="feature-card" data-category="{card_category}">
         <div class="story-image">
-          <img src="{image}"{srcset_attrs} alt="{image_alt}" loading="lazy">
+          <img src="{image}" width="1600" height="900"{srcset_attrs} alt="{image_alt}" loading="lazy">
         </div>
         <div class="story-content">
           <span class="category">{card_category}</span>
