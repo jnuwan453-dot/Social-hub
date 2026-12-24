@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large"><title>Moon Phase Calculator — Phase, Age and Illumination for Any Date | Global Social Hub</title><meta name="description" content="Pick a date and estimate the Moon phase, age in days, and illumination, using the 29.53-day synodic month. Method and limits explained honestly."><style>:root{--navy:#0b1e3a;--gold:#f2b544;--teal:#1b9aaa;--ink:#1a2433;--mut:#5a6a7d;--bg:#f4f7fb;--line:#d7e0ec}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;color:var(--ink);background:var(--bg);line-height:1.65}
+h1,h2,h3,.sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;line-height:1.2}
+a{color:#0d5c8c}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+header.site{background:var(--navy);color:#fff;padding:14px 0}header.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.brand{font-family:-apple-system,sans-serif;font-weight:800;letter-spacing:.06em}.brand span{color:var(--gold)}
+nav a{color:#dbe6f5;text-decoration:none;margin-left:16px;font-family:-apple-system,sans-serif;font-size:15px}
+.hero{background:var(--navy);color:#fff}.hero img{width:100%;height:auto;display:block;max-height:560px;object-fit:contain;background:#071426}
+.hero .panel{padding:32px 20px 40px}.kicker{color:var(--gold);font-family:-apple-system,sans-serif;font-weight:800;letter-spacing:.13em;font-size:13px}
+h1{font-size:clamp(32px,5vw,52px);margin:10px 0 14px;max-width:860px}.lede{font-size:19px;color:#dbe6f5;max-width:820px;margin:0}
+section{padding:42px 0 10px}h2{font-size:clamp(26px,3.6vw,36px);color:var(--navy);margin:0 0 10px}
+.intro{max-width:840px;color:var(--mut);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 6px 22px rgba(11,30,58,.07);display:flex;flex-direction:column}
+.card .imgbox{background:#071426}.card img{width:100%;height:220px;object-fit:contain;display:block;background:#071426}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.meta{font-family:-apple-system,sans-serif;font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--teal);text-transform:uppercase}
+.card h3{margin:0;font-size:21px;color:var(--navy)}.card p{margin:0;color:var(--mut);flex:1}
+.btn{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;border-radius:999px;padding:11px 22px;font-family:-apple-system,sans-serif;font-weight:700;border:0;cursor:pointer;font-size:15px}
+.btn.gold{background:var(--gold);color:var(--navy)!important}.btn:disabled{opacity:.45;cursor:not-allowed}
+.panel-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 6px 22px rgba(11,30,58,.07);margin:24px 0}
+.progress{height:12px;background:#e6edf6;border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.opt{display:block;width:100%;text-align:left;background:#f4f7fb;border:2px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;font-size:17px;cursor:pointer;font-family:-apple-system,sans-serif}
+.opt:hover{border-color:var(--teal)}.opt.correct{background:#e2f4e5;border-color:#2e8b57}.opt.wrong{background:#fde8e8;border-color:#c0392b}.opt:disabled{cursor:default;color:var(--ink)}
+.explain{background:#fff8e6;border-left:5px solid var(--gold);padding:14px 18px;border-radius:8px;margin:16px 0}
+label{font-family:-apple-system,sans-serif;font-weight:700;color:var(--navy);display:block;margin:14px 0 6px}
+input,select{font-size:18px;padding:12px 14px;border:2px solid var(--line);border-radius:10px;width:100%;max-width:360px;background:#fff}
+table{width:100%;border-collapse:collapse;font-family:-apple-system,sans-serif;font-size:16px}
+th,td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--navy);color:#fff}
+tr:nth-child(even) td{background:#eef3fa}.bar{height:10px;background:#e6edf6;border-radius:99px;min-width:90px}.bar i{display:block;height:100%;background:var(--teal);border-radius:99px}
+.big{font-size:34px;font-family:-apple-system,sans-serif;font-weight:800;color:var(--navy)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-family:-apple-system,sans-serif;font-weight:700;color:var(--navy);cursor:pointer}
+footer{background:var(--navy);color:#dbe6f5;padding:34px 0;margin-top:52px}footer a{color:var(--gold)}
+.note{color:var(--mut);font-size:15px}.score{font-size:22px;font-family:-apple-system,sans-serif;font-weight:800;color:var(--navy)}
+@media(max-width:700px){.card img{height:190px}nav a{margin:0 12px 0 0}table{font-size:14px}.bar{display:none}}
+</style><meta name="author" content="Nuwan Janaka">
+<link rel="canonical" href="https://theglobalsocialhub.com/moon-phase-calculator.html">
+<link rel="alternate" type="application/rss+xml" title="Global Social Hub" href="https://theglobalsocialhub.com/feed.xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Global Social Hub">
+<meta property="og:title" content="Moon Phase Calculator — Phase, Age and Illumination for Any Date | Global Social Hub">
+<meta property="og:description" content="Pick a date and estimate the Moon phase, age in days, and illumination, using the 29.53-day synodic month. Method and limits explained honestly.">
+<meta property="og:url" content="https://theglobalsocialhub.com/moon-phase-calculator.html">
+<meta property="og:image" content="https://theglobalsocialhub.com/education-moon-phase-calculator-og-1200x630.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moon Phase Calculator — Phase, Age and Illumination for Any Date | Global Social Hub">
+<meta name="twitter:description" content="Pick a date and estimate the Moon phase, age in days, and illumination, using the 29.53-day synodic month. Method and limits explained honestly.">
+<meta name="twitter:image" content="https://theglobalsocialhub.com/education-moon-phase-calculator-og-1200x630.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theglobalsocialhub.com/"}, {"@type": "ListItem", "position": 2, "name": "Education", "item": "https://theglobalsocialhub.com/education.html"}, {"@type": "ListItem", "position": 3, "name": "Moon Phase Calculator \u2014 Phase, Age and Illumination for Any Date", "item": "https://theglobalsocialhub.com/moon-phase-calculator.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the moon phase calculator work?", "acceptedAnswer": {"@type": "Answer", "text": "It counts the days since a known new moon on 6 January 2000, divides by the average synodic month of 29.530588853 days, and uses the remainder as the Moon's age."}}, {"@type": "Question", "name": "How accurate is the moon phase estimate?", "acceptedAnswer": {"@type": "Answer", "text": "Real phases can differ by several hours because the Moon's orbit is not a perfect circle. Treat the result as a good estimate for learning and planning, not as an official almanac."}}, {"@type": "Question", "name": "Does the Moon look the same in the Southern Hemisphere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The diagram is a Northern-Hemisphere-style sketch; in the Southern Hemisphere the lit side appears mirrored."}}]}</script>
+</head><body>
+
+<header class="site"><div class="wrap"><div class="brand">GLOBAL SOCIAL <span>HUB</span></div><nav><a href="education.html">Education Hub</a><a href="https://theglobalsocialhub.com/space.html">Space</a><a href="https://theglobalsocialhub.com/free-resources.html">Free Resources</a></nav></div></header>
+<div class="hero"><img src="education-moon-phase-calculator.webp" width="1792" height="1344" alt="Moon phases in an arc over a lake at night, from crescent to full moon"><div class="wrap panel"><div class="kicker">CALCULATOR · AGES 8–18</div><h1>Moon Phase Calculator</h1><p class="lede">Was the Moon full on your birthday? Will it be a crescent for your school trip? Choose a date and see the phase, its age, and how much of the Moon is lit.</p></div></div>
+<main class="wrap"><section><h2>What phase is the Moon in on your date?</h2>
+<p class="intro">The Moon's phases repeat every <strong>29.53 days</strong> (one synodic month) as the Sun lights different parts of the side facing Earth. Pick any date — a birthday, a school trip, tonight — and this calculator estimates the phase, the Moon's age in days since the last new moon, and how much of its face is lit.</p>
+<div class="panel-card"><label for="d">Choose a date</label><input id="d" type="date">
+<p><button class="btn gold" id="calc">Show the Moon phase</button> <button class="btn" id="today">Use today</button></p>
+<div style="display:flex;gap:28px;flex-wrap:wrap;align-items:center">
+<svg width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="Diagram of the Moon phase"><circle cx="90" cy="90" r="78" fill="#22344f"/><path id="lit" fill="#f4e9c8"/></svg>
+<div><div class="big" id="phase">—</div><p class="intro" id="detail" aria-live="polite"></p></div></div>
+<p class="note">Diagram is a simple Northern-Hemisphere-style sketch, not a photograph. In the Southern Hemisphere the lit side appears mirrored.</p></div>
+<h2>How does this calculator work?</h2>
+<p class="intro">It counts the days since a known new moon on <strong>6 January 2000</strong>, divides by the average synodic month of <strong>29.530588853 days</strong>, and uses the remainder as the Moon's age. Illumination is approximated with (1 − cos(2π × age ÷ 29.53)) ÷ 2. Real phases can differ by several hours because the Moon's orbit is not a perfect circle, so treat the result as a good estimate for learning and planning a look at the sky — not as an official almanac.</p>
+<p class="note"><strong>Sources:</strong> synodic month length and phase definitions as used by NASA Moon pages, checked December 2026. Check: 6 January 2000 gives a new moon at about 0% illumination, and about 14.8 days later the Moon is full at about 100%.</p></section>
+<script>
+const SYN=29.530588853,KNOWN=Date.UTC(2000,0,6,18,14);
+const NAMES=["New Moon","Waxing Crescent","First Quarter","Waxing Gibbous","Full Moon","Waning Gibbous","Last Quarter","Waning Crescent"];
+function moonPhase(date){const days=(date-KNOWN)/86400000;let age=days%SYN;if(age<0)age+=SYN;
+const illum=(1-Math.cos(2*Math.PI*age/SYN))/2;const idx=Math.floor(((age/SYN)*8)+0.5)%8;
+return{age:age,illum:illum,name:NAMES[idx]};}
+function draw(age){const f=age/SYN,k=Math.cos(2*Math.PI*f),r=78,cx=90,cy=90,rx=Math.abs(k)*r;
+let d;if(f<0.5){d='M '+cx+' '+(cy-r)+' A '+r+' '+r+' 0 0 1 '+cx+' '+(cy+r)+' A '+rx+' '+r+' 0 0 '+(k>0?0:1)+' '+cx+' '+(cy-r)+' Z';}
+else{d='M '+cx+' '+(cy-r)+' A '+r+' '+r+' 0 0 0 '+cx+' '+(cy+r)+' A '+rx+' '+r+' 0 0 '+(k>0?1:0)+' '+cx+' '+(cy-r)+' Z';}
+document.getElementById('lit').setAttribute('d',d);}
+function show(){const v=document.getElementById('d').value;if(!v)return;const p=v.split('-').map(Number);
+const date=Date.UTC(p[0],p[1]-1,p[2],12,0);const m=moonPhase(date);
+document.getElementById('phase').textContent=m.name;
+const toFull=((SYN/2-m.age)%SYN+SYN)%SYN,toNew=(SYN-m.age)%SYN;
+document.getElementById('detail').innerHTML='Moon age: about <strong>'+m.age.toFixed(1)+' days</strong> since new moon.<br>Illumination: about <strong>'+Math.round(m.illum*100)+'%</strong> of the face lit.<br>Next full moon in about <strong>'+toFull.toFixed(1)+' days</strong>; next new moon in about <strong>'+toNew.toFixed(1)+' days</strong> (approximate).';
+draw(m.age);}
+const inp=document.getElementById('d');function setToday(){const t=new Date();
+inp.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');show();}
+document.getElementById('calc').onclick=show;inp.onchange=show;document.getElementById('today').onclick=setToday;setToday();
+</script><section class="faq"><h2>Frequently asked questions</h2><details><summary>How does the moon phase calculator work?</summary><p>It counts the days since a known new moon on 6 January 2000, divides by the average synodic month of 29.530588853 days, and uses the remainder as the Moon&#x27;s age.</p></details><details><summary>How accurate is the moon phase estimate?</summary><p>Real phases can differ by several hours because the Moon&#x27;s orbit is not a perfect circle. Treat the result as a good estimate for learning and planning, not as an official almanac.</p></details><details><summary>Does the Moon look the same in the Southern Hemisphere?</summary><p>No. The diagram is a Northern-Hemisphere-style sketch; in the Southern Hemisphere the lit side appears mirrored.</p></details></section><section><h2>Keep learning on the Education Hub</h2><p class="intro">More free quizzes and calculators for students, teachers, and parents — every page explains its answers or method, names its sources, and needs no student account. Print the matching worksheets from the <a href="education.html">Education Hub</a> to keep learning away from the screen.</p><div class="grid"><article class="card"><div class="imgbox"><img src="education-black-holes-quiz.webp" alt="Black Holes Quiz — Global Social Hub Education" width="1600" height="900" loading="lazy"></div><div class="body"><div class="meta">Quiz · Ages 10–18 · 10 questions</div><h3>Black Holes Quiz</h3><p>Event horizons, Sagittarius A*, accretion disks, and spaghettification — with an explanation after every answer and a final score.</p><a class="btn gold" href="black-holes-quiz.html">Take the quiz</a></div></article><article class="card"><div class="imgbox"><img src="education-human-body-quiz.webp" alt="Human Body Quiz — Global Social Hub Education" width="1600" height="900" loading="lazy"></div><div class="body"><div class="meta">Quiz · Ages 8–13 · 10 questions</div><h3>Human Body Quiz</h3><p>Heart, lungs, brain, bones, and blood: ten friendly questions about the body you live in, each with a clear explanation.</p><a class="btn gold" href="human-body-quiz.html">Take the quiz</a></div></article><article class="card"><div class="imgbox"><img src="education-weight-planets.webp" alt="Weight on Planets Calculator — Global Social Hub Education" width="2288" height="1088" loading="lazy"></div><div class="body"><div class="meta">Calculator · Ages 8–18</div><h3>Weight on Planets Calculator</h3><p>Enter your Earth weight and compare the Moon and all eight planets using approximate NASA gravity ratios, with the method explained.</p><a class="btn gold" href="weight-on-planets-calculator.html">Calculate my weight</a></div></article></div></section></main>
+<footer><div class="wrap"><p><strong>Global Social Hub Education</strong> — by Nuwan Janaka · Founder &amp; Editor. Free learning for students, teachers, and parents. No student accounts and no children's data collected.</p>
+<p><a href="education.html">Education Hub</a> · <a href="https://theglobalsocialhub.com/">theglobalsocialhub.com</a></p>
+<p class="note" style="color:#b9cbe2">Facts checked December 2026 against the sources named on this page.</p></div></footer><script async src="https://www.googletagmanager.com/gtag/js?id=G-P5NH506GM0"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P5NH506GM0');</script><script src="assets/outbound-tracking.js" defer></script></body></html>
