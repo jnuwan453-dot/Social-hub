@@ -28,7 +28,7 @@
 {"@type":"Question","name":"Are these science worksheets really free to print?","acceptedAnswer":{"@type":"Answer","text":"Yes. The worksheets, chart, and answer keys on this page are free to print for classroom and home learning. Please keep the Global Social Hub source line on printed copies."}},
 {"@type":"Question","name":"What ages are these space resources for?","acceptedAnswer":{"@type":"Answer","text":"Every resource is labeled by age. Most worksheets suit ages 8 to 13, the eclipse worksheet suits ages 10 to 18, and the quiz, calculators, and calendar work for all ages with adult help for younger children."}},
 {"@type":"Question","name":"Do students need an account?","acceptedAnswer":{"@type":"Answer","text":"No. There are no student accounts and we do not collect children's data. Download, print, and start learning."}},
-{"@type":"Question","name":"Where do the facts come from?","acceptedAnswer":{"@type":"Answer","text":"Planet and Moon facts are checked against NASA planetary fact sheets and NASA Solar System pages. Each printable names its sources, and artwork that is not to scale is labeled honestly."}},{"@type": "Question", "name": "How accurate are the calculators?", "acceptedAnswer": {"@type": "Answer", "text": "The weight calculator uses rounded NASA surface-gravity ratios and the Moon calculator uses the average 29.53-day synodic month. Both pages state their method and limits honestly; results are good learning estimates, not official almanac or engineering values."}},{"@type": "Question", "name": "Will these worksheets guarantee exam results?", "acceptedAnswer": {"@type": "Answer", "text": "No, and we will never claim that. They support understanding and practice; teachers should check fit with their own curriculum."}}]}
+{"@type":"Question","name":"Where do the facts come from?","acceptedAnswer":{"@type":"Answer","text":"Planet and Moon facts are checked against NASA planetary fact sheets and NASA Solar System pages. Each printable names its sources, and artwork that is not to scale is labeled honestly."}},{"@type": "Question", "name": "How accurate are the calculators?", "acceptedAnswer": {"@type": "Answer", "text": "The weight calculator uses rounded NASA surface-gravity ratios and the Moon calculator uses the average 29.53-day synodic month. Both pages state their method and limits honestly; results are good learning estimates, not official almanac or engineering values."}},{"@type": "Question", "name": "Will these worksheets guarantee exam results?", "acceptedAnswer": {"@type": "Answer", "text": "No, and we will never claim that. They support understanding and practice; teachers should check fit with their own curriculum."}},{"@type":"Question","name":"How can I get new free lessons when they are added?","acceptedAnswer":{"@type":"Answer","text":"Subscribe free with your email in the subscription box on this page. When new worksheets, quizzes, calculators, or deep lessons are published, and when important corrections update existing material, we email you the link. You can unsubscribe at any time."}},{"@type":"Question","name":"Can I request a topic to learn about?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use the topic request box on this page to tell us what you want to learn. Requests are read by our team and help choose future lessons, worksheets, and quizzes, although we cannot promise every topic. Children should ask a parent or teacher to send the request, and no personal details should be included."}}]}
 </script>
 <style>
 :root{--navy:#0b1e3a;--navy2:#12294d;--gold:#f2b544;--teal:#1b9aaa;--ink:#1a2433;--mut:#5a6a7d;--bg:#f4f7fb;--line:#d7e0ec;--card:#fff}
@@ -71,6 +71,27 @@ section{padding:44px 0 8px}h2{font-size:clamp(26px,3.6vw,36px);color:var(--navy)
 footer{background:var(--navy);color:#dbe6f5;padding:36px 0;margin-top:52px;font-size:15px}
 footer a{color:var(--gold)}
 @media(max-width:760px){.split{grid-template-columns:1fr}nav a{margin-left:0;margin-right:14px}.hero .panel{padding-top:26px;padding-bottom:32px}}
+
+.deep{padding:52px 0}.deep .lesson{background:#fff;border:1px solid #d7e0ec;border-radius:20px;overflow:hidden;margin:28px 0;box-shadow:0 10px 28px rgba(11,30,58,.08)}
+.deep .lesson img{width:100%;height:auto;display:block}
+.deep .lesson .in{padding:30px}.deep h3{font-size:clamp(24px,3vw,34px);margin:6px 0 14px;color:#0b1e3a;line-height:1.2}
+.deep h4{font-family:system-ui,sans-serif;color:#0b1e3a;margin:24px 0 8px;font-size:19px}
+.deep p,.deep li{font-size:17px}.deep .k{font-family:system-ui,sans-serif;font-weight:800;letter-spacing:.1em;color:#0e7c7b;text-transform:uppercase;font-size:13px}
+.tip{background:#fff7e6;border:1px solid #f0d9a8;border-radius:14px;padding:18px 22px;margin:20px 0}
+.practice2{background:#eef8f7;border:1px solid #bfe3e0;border-radius:14px;padding:18px 22px;margin:20px 0}
+.takeaway{background:#0b1e3a;color:#fff;border-radius:14px;padding:20px 24px;margin:20px 0}.takeaway strong{color:#f2b544}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
+.cta-card{border-radius:20px;padding:32px;box-shadow:0 12px 32px rgba(11,30,58,.14)}
+.cta-card.sub{background:linear-gradient(135deg,#0b1e3a,#0b3b4f);color:#fff}
+.cta-card.req{background:#fff;border:2px solid #0e7c7b;color:#172b3a}
+.cta-card h3{font-size:28px;margin:8px 0 12px;line-height:1.2}.cta-card.sub h3{color:#fff}
+.cta-card label{display:block;font-family:system-ui,sans-serif;font-weight:700;margin:16px 0 6px}
+.cta-card input[type=email],.cta-card input[type=text],.cta-card textarea,.cta-card select{width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #b9c9d8;font:inherit;font-size:16px;background:#fff;color:#172b3a}
+.cta-card textarea{min-height:130px;resize:vertical}
+.cta-card button{width:100%;margin-top:16px;padding:14px;border:0;border-radius:999px;background:#f2b544;color:#0b1e3a;font-weight:800;font-size:16px;cursor:pointer;font-family:system-ui,sans-serif}
+.cta-card.req button{background:#0e7c7b;color:#fff}
+.cta-card .small{font-size:14px;opacity:.88}.honey{display:none!important}
+@media(max-width:820px){.cta-grid{grid-template-columns:1fr}.deep .lesson .in{padding:22px}.cta-card{padding:24px}}
 </style>
 </head>
 <body>
@@ -241,6 +262,94 @@ footer a{color:var(--gold)}
 <a class="btn" href="https://theglobalsocialhub.com/free-resources.html" style="background:#fff;color:var(--navy)">Free calendar &amp; wallpapers</a>
 </div></div></section>
 
+<section class="deep" id="deep-lessons">
+<h2>What deeper science lessons can you learn here?</h2>
+<p class="intro">Worksheets test what you know. These lessons build the understanding underneath — the ideas many students never get told clearly, explained step by step with a worked example, a practice task, the common mistake to avoid, and one takeaway to remember. Read one lesson, do the practice, then try the matching quiz or worksheet above.</p>
+
+<article class="lesson"><img src="education-moon-phases.webp" alt="Moon phases in an arc over a lake at night" width="1792" height="1344" loading="lazy"><div class="in"><div class="k">Deep lesson 1 · Ages 10–18</div><h3>Why does the Moon change shape if it never really changes?</h3>
+<p>The Moon does not change shape, and Earth's shadow is not what makes the phases. Half of the Moon is always lit by the Sun, just as half of Earth is always in daylight. What changes is <strong>how much of that lit half we can see</strong> from where we stand. When the Moon is roughly between Earth and the Sun, its lit half faces away from us and we see a new moon. About two weeks later Earth is between the Sun and the Moon, the lit half faces us, and we see a full moon. In between, we see crescents and quarters — the same round Moon, viewed from a changing angle.</p>
+<h4>The tip most people never hear</h4>
+<p>You can tell whether the Moon is waxing (growing) or waning (shrinking) without any app. In the Northern Hemisphere, if the lit part is on the <strong>right</strong>, the Moon is waxing toward full; if the lit part is on the <strong>left</strong>, it is waning toward new. In the Southern Hemisphere it is reversed. Another quiet clue: a waxing crescent is an evening Moon, visible after sunset, while a waning crescent belongs to the early morning sky. Astronomers use these two facts to plan a whole night of observing.</p>
+<div class="tip"><strong>Worked example.</strong> You see a crescent Moon low in the west just after sunset, lit on its right side. Right-lit means waxing, evening means young — so this Moon is only a few days old, and each following evening it will appear higher, later, and fatter until full moon about two weeks after new.</div>
+<div class="practice2"><strong>Practice.</strong> For seven evenings, sketch the Moon at the same time, note which side is lit, and predict tomorrow's shape before you look. Then check your prediction with our Moon Phase Calculator above. Predicting first is what turns looking into learning.</div>
+<p><strong>Common mistake:</strong> saying Earth's shadow causes phases. Earth's shadow only touches the Moon during a lunar eclipse, a few times a year at most — not every month.</p>
+<div class="takeaway"><strong>Takeaway:</strong> phases are a viewing-angle effect. Half the Moon is always sunlit; we simply see more or less of that half as it orbits us in about 29.5 days.</div>
+</div></article>
+
+<article class="lesson"><img src="education-hero-solar-system.webp" alt="The eight planets orbiting the Sun in order, artwork not to scale" width="1600" height="761" loading="lazy"><div class="in"><div class="k">Deep lesson 2 · Ages 10–18</div><h3>Why is summer hot if Earth is not closest to the Sun?</h3>
+<p>Here is a fact that surprises almost everyone: Earth is actually slightly <strong>closer</strong> to the Sun in early January — during Northern Hemisphere winter. Distance is not what makes the seasons. The real cause is the tilt of Earth's axis, about 23.5 degrees, which stays pointing the same way as Earth orbits. For half the year the Northern Hemisphere leans toward the Sun, so sunlight arrives more directly and days are longer. Six months later it leans away, sunlight spreads over a larger area, and days shorten. The Southern Hemisphere gets the opposite season at the same moment, which is why December is summer in Australia.</p>
+<h4>The tip most people never hear</h4>
+<p>Two effects add together, and the second one is easy to miss. Direct sunlight heats each square meter more strongly <em>and</em> the longer day gives that heating more hours to work. That double effect is why summer warmth builds so strongly — and why the hottest weeks usually come <strong>after</strong> the longest day, not on it. Land and oceans need time to warm up, so temperature lags behind sunlight by several weeks. The same lag is why the coldest mornings often arrive after the shortest day has passed.</p>
+<div class="tip"><strong>Worked example.</strong> Hold a torch straight above a sheet of paper: the light makes a small, bright circle. Tilt the paper and the same light spreads into a larger, dimmer patch. That spreading is exactly what winter sunlight does to a hemisphere leaning away from the Sun — same sunlight, less heating per square meter.</div>
+<div class="practice2"><strong>Practice.</strong> Stand a pencil upright on paper outdoors and mark its shadow tip every hour on a sunny day. The shortest shadow points you to solar noon. Repeat a month later and compare — you are measuring Earth's tilt changing your sunlight, the same measurement behind Worksheet 6.</div>
+<p><strong>Common mistake:</strong> blaming the seasons on Earth's distance from the Sun. If distance were the cause, both hemispheres would have summer at the same time. They do not.</p>
+<div class="takeaway"><strong>Takeaway:</strong> seasons come from axial tilt plus day length, with a warming lag of several weeks — not from Earth moving closer to or farther from the Sun.</div>
+</div></article>
+
+<article class="lesson"><img src="education-black-holes-quiz.webp" alt="A black hole surrounded by a glowing orange accretion disk" width="1600" height="900" loading="lazy"><div class="in"><div class="k">Deep lesson 3 · Ages 10–18</div><h3>How do astronomers weigh a black hole they cannot see?</h3>
+<p>A black hole emits no light of its own, so astronomers never weigh it directly. They weigh it by watching what its gravity does to things they <em>can</em> see. Stars orbiting the centre of our galaxy, for example, move on fast, tight paths around an invisible point. From a star's orbital speed and the size of its orbit, gravity's mathematics gives the mass inside that orbit — and for Sagittarius A*, the answer is about four million times the mass of the Sun, packed into a region smaller than our Solar System. Gas spiralling inward also glows as it heats, forming the bright accretion disk in pictures like the one above; the dark centre is the shadow of the event horizon, not a photograph of a solid surface.</p>
+<h4>The tip most people never hear</h4>
+<p>A black hole is not a cosmic vacuum cleaner. If our Sun were replaced by a black hole of exactly the same mass, Earth would keep orbiting exactly as it does now — we would freeze in the dark, but we would not be pulled in. Gravity at a distance depends on mass, not on what the mass is made of. Black holes only become extreme very close in, where the same mass is squeezed into a tiny volume. That is also why astronomers are careful with the word "suck": objects fall in only if their path takes them close enough, just as comets fall toward the Sun.</p>
+<div class="tip"><strong>Worked example.</strong> Imagine two merry-go-rounds. On one, riders near the centre move slowly; on the other, riders the same distance from the centre must hold on much harder because they are whipping around far faster. Faster orbits at the same distance mean more mass in the middle. That is the whole weighing method, scaled up to stars.</div>
+<div class="practice2"><strong>Practice.</strong> Try the Black Holes Quiz above, then write two sentences: one explaining how we know Sagittarius A* is there, and one explaining why Earth would not be sucked in if the Sun became a same-mass black hole. If both sentences are clear, you understand this lesson.</div>
+<p><strong>Common mistake:</strong> thinking the glowing ring in black-hole images is the black hole itself. The glow is hot gas around it; the black hole is the dark region the gas orbits.</p>
+<div class="takeaway"><strong>Takeaway:</strong> we detect and weigh black holes through gravity's effect on visible stars and gas — evidence first, picture second.</div>
+</div></article>
+
+<article class="lesson"><img src="education-study-gaia.webp" alt="The Milky Way galaxy mapped by the Gaia mission" width="1600" height="900" loading="lazy"><div class="in"><div class="k">Deep lesson 4 · Ages 8–18</div><h3>How can you check a science claim like a scientist?</h3>
+<p>Every week a headline announces a discovery. Some are real breakthroughs, some are early hints, and some are misunderstandings. Scientists separate them with a short checklist you can use too. First, <strong>who measured it?</strong> A space agency, university, or journal paper carries more weight than an unnamed post. Second, <strong>how was it measured?</strong> A real result names its instrument and method. Third, <strong>how big is the uncertainty?</strong> Honest science states error bars; a claim with no uncertainty is usually a claim with no measurement. Fourth, <strong>has anyone else confirmed it?</strong> One team's result is a beginning, not a verdict. Fifth, <strong>does the headline match the study?</strong> "May help explain" in a paper often becomes "scientists prove" in a headline.</p>
+<h4>The tip most people never hear</h4>
+<p>Check the date and the sample size before the conclusion. A study of twelve people, or telescope data from one night, can point in an interesting direction but cannot settle a big question. Also watch for the quiet word <em>average</em>: an average Moon cycle, an average temperature, or an average gravity ratio is a useful estimate, not an exact promise for every case — which is why our calculators state their method and limits beside every result.</p>
+<div class="tip"><strong>Worked example.</strong> A post claims "Scientists found life on a distant planet!" Applying the checklist: the source is a university press release, the method is a telescope spectrum, the uncertainty is large, no second team has confirmed it, and the paper says "a possible biosignature." Verdict: interesting hint, not a discovery of life — yet.</div>
+<div class="practice2"><strong>Practice.</strong> Pick one science headline this week and score it against the five questions. Then read the sources section of any Global Social Hub article and see how the original study is named. That habit protects you far beyond astronomy.</div>
+<p><strong>Common mistake:</strong> treating a beautiful artist's impression as a photograph. Real images say which telescope took them; illustrations are labeled as artwork, honestly, on this site and by NASA.</p>
+<div class="takeaway"><strong>Takeaway:</strong> source, method, uncertainty, confirmation, headline match — five questions that turn a reader into a checker.</div>
+</div></article>
+</section>
+
+<section class="deep" id="subscribe-request">
+<h2>How can you keep learning free, as new lessons are added?</h2>
+<p class="intro">This education hub keeps growing: new worksheets, quizzes, calculators, and deep lessons are added over time, and existing pages are corrected and updated when better evidence arrives. Subscribe free and we will email you when new learning material is published, so you never miss a lesson. And if there is a topic you want to learn that is not here yet, tell us in the request box — reader requests help decide what we build next.</p>
+<div class="cta-grid">
+<div class="cta-card sub">
+<div class="k" style="color:#f2b544">Free subscription</div>
+<h3>Get new free lessons by email</h3>
+<p>Join the free Global Social Hub learning list. When a new worksheet, quiz, calculator, or deep lesson is added — and when important corrections update what you already learned — we will send you a short email with the link. The knowledge here keeps updating, and your subscription keeps you current. It is free, and you can unsubscribe at any time.</p>
+<form action="https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/subscribe" method="post" target="_blank">
+<label for="gsh-sub-email">Your email address</label>
+<input id="gsh-sub-email" aria-label="email" aria-required="true" type="email" name="fields[email]" placeholder="Email" autocomplete="email" required>
+<input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
+<button type="submit">Subscribe free</button>
+</form>
+<p class="small">Free forever for readers. No student accounts, and we do not collect children's data — a parent, teacher, or adult learner should subscribe. Unsubscribe any time from any email.</p>
+</div>
+<div class="cta-card req">
+<div class="k">Topic request box</div>
+<h3>What do you want to learn next?</h3>
+<p>Tell us the topic you wish we would explain — a planet, the human body, how telescopes work, anything in space and science. Requests are read by our team and help choose future lessons, worksheets, and quizzes. We cannot promise every topic, but every request is seen.</p>
+<form id="gshRequestForm" method="post">
+<input type="hidden" name="_subject" value="New learning topic request — Global Social Hub Education">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="source_page" value="education.html">
+<label for="gsh-req-who">Who is asking?</label>
+<select id="gsh-req-who" name="who_is_asking" required>
+<option value="">Please choose</option><option>Student (with an adult's help)</option><option>Teacher</option><option>Parent</option><option>Adult learner</option>
+</select>
+<label for="gsh-req-topic">I want to learn about…</label>
+<textarea id="gsh-req-topic" name="requested_topic" placeholder="Example: Why do we see the same side of the Moon? A worksheet for ages 10–13 would help." required></textarea>
+<label for="gsh-req-email">Your email (optional, only if you want a reply)</label>
+<input id="gsh-req-email" type="email" name="email" placeholder="Optional" autocomplete="email">
+<input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit">Send my topic request</button>
+</form>
+<noscript><p class="small">Please enable JavaScript to send this form, or reach us through our contact page instead.</p></noscript>
+<p class="small">Please do not include personal details, school names, or passwords. Children should ask a parent or teacher to send the request.</p>
+</div>
+</div>
+</section>
+<script>
+document.getElementById('gshRequestForm').addEventListener('submit',function(){this.action='https://formsubmit.co/'+'moc.liamg@354nawunj'.split('').reverse().join('');});
+</script>
 <section class="faq">
 <h2>Frequently asked questions</h2>
 <p class="intro">Honest answers about cost, ages, accounts, and sources — the same answers search engines see in this page's structured data.</p>
@@ -250,6 +359,8 @@ footer a{color:var(--gold)}
 <details><summary>Where do the facts come from?</summary><p>Planet and Moon facts are checked against NASA planetary fact sheets and NASA Solar System pages. Each printable names its sources, and artwork that is not to scale is labeled honestly.</p></details>
 <details><summary>How accurate are the calculators?</summary><p>The weight calculator uses rounded NASA surface-gravity ratios and the Moon calculator uses the average 29.53-day synodic month. Both pages state their method and limits honestly; results are good learning estimates, not official almanac or engineering values.</p></details>
 <details><summary>Will these worksheets guarantee exam results?</summary><p>No, and we will never claim that. They support understanding and practice; teachers should check fit with their own curriculum.</p></details>
+<details><summary>How can I get new free lessons when they are added?</summary><p>Subscribe free with your email in the subscription box on this page. When new worksheets, quizzes, calculators, or deep lessons are published, and when important corrections update existing material, we email you the link. You can unsubscribe at any time.</p></details>
+<details><summary>Can I request a topic to learn about?</summary><p>Yes. Use the topic request box on this page to tell us what you want to learn. Requests are read by our team and help choose future lessons, worksheets, and quizzes, although we cannot promise every topic. Children should ask a parent or teacher to send the request, and no personal details should be included.</p></details>
 </section>
 </main>
 
