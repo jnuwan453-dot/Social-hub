@@ -107,6 +107,18 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
 .hero figcaption strong{color:#fff;font:bold 20px Georgia,serif;display:block;margin-bottom:5px}
 .toolbox{border-radius:16px;padding:26px}
 @media(max-width:620px){.hero img{height:320px}}
+.explore{margin-top:38px;background:linear-gradient(135deg,#101d30,#172d49 70%,#3d2c07 135%);border-radius:16px;padding:28px;box-shadow:0 16px 40px rgba(16,29,48,.25);color:#e6eef8}
+.explore h2{font:bold 24px Georgia,serif;color:#fff;margin:0 0 8px}
+.explore>p{margin:0 0 20px;color:#c6d4e4;font-size:15.5px}
+.explore-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.explore-card{background:#fff;color:var(--ink);border-radius:13px;overflow:hidden;display:block;box-shadow:var(--shadow);transition:transform .2s}
+.explore-card:hover{transform:translateY(-3px)}
+.explore-card img{width:100%;height:150px;object-fit:cover;display:block}
+.explore-card .pad{padding:16px}
+.explore-card h3{font:bold 17px/1.3 Georgia,serif;color:var(--navy);margin:0 0 7px}
+.explore-card p{color:#59697c;font-size:13.5px;margin:0}
+.explore-card .go{color:#1c5682;font-size:13px;font-weight:bold;display:inline-block;margin-top:10px}
+@media(max-width:760px){.explore-grid{grid-template-columns:1fr}.explore{padding:22px 18px}.explore-card img{height:180px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5NH506GM0"></script>
 <script>
@@ -279,6 +291,25 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
     <a class="more-card" href="https://theglobalsocialhub.com/age-on-other-planets.html"><span class="category">Interactive Tool</span><h3>Your Age and Weight on Other Planets</h3><p>Enter your birth date to see your age in Mercury, Mars and Jupiter years — plus what you would weigh on the Moon and every planet.</p><span class="go">Open the tool &rarr;</span></a>
     <a class="more-card" href="https://theglobalsocialhub.com/space-travel-time-calculator.html"><span class="category">Interactive Tool</span><h3>Space Travel Time Calculator</h3><p>Pick a destination and a speed — from a walk to light speed — and see how long the trip to the Moon, Mars or the nearest star would really take.</p><span class="go">Open the tool &rarr;</span></a>
   </div>
+
+  <section class="explore" aria-labelledby="explore-title">
+    <h2 id="explore-title">Keep Exploring the Scale of Space</h2>
+    <p>Now that light-years, astronomical units and Kelvin feel a little less abstract, put them to work. Follow the missions crossing those distances in our <a href="space.html" style="color:var(--gold);font-weight:bold">Space hub</a>, plan what to look for in the real night sky with the free 2027 calendar, or test how much of the universe you can already picture in our space and science quiz.</p>
+    <div class="explore-grid">
+      <a class="explore-card" href="space.html">
+        <img src="m74-hook-800w.webp" srcset="m74-hook-480w.webp 480w, m74-hook-800w.webp 800w, m74-hook.webp 1600w" sizes="(max-width:760px) 92vw, 260px" alt="The Phantom Galaxy M74, a grand-design spiral galaxy seen face-on" width="1600" height="900" loading="lazy">
+        <div class="pad"><h3>Space: Missions, Moons and Beyond</h3><p>Stories from the solar system and deep space, where distances are measured in the very units you just converted.</p><span class="go">Explore Space &rarr;</span></div>
+      </a>
+      <a class="explore-card" href="free-resources.html">
+        <img src="free-2027-night-sky-pack-800w.webp" srcset="free-2027-night-sky-pack-480w.webp 480w, free-2027-night-sky-pack-800w.webp 800w, free-2027-night-sky-pack.webp 1600w" sizes="(max-width:760px) 92vw, 260px" alt="2027 Night Sky Calendar free pack cover with a meteor shower over mountains" width="1600" height="1200" loading="lazy">
+        <div class="pad"><h3>Free 2027 Night Sky Calendar</h3><p>Download the free calendar and wallpaper pack: eclipses, meteor showers, full moons and the best nights to look up.</p><span class="go">Get the free pack &rarr;</span></div>
+      </a>
+      <a class="explore-card" href="space-science-quiz.html">
+        <img src="europa-hook-800w.webp" srcset="europa-hook-480w.webp 480w, europa-hook-800w.webp 800w, europa-hook.webp 1600w" sizes="(max-width:760px) 92vw, 260px" alt="Europa Clipper on its long voyage to Jupiter's ocean moon Europa (illustration)" width="1600" height="900" loading="lazy">
+        <div class="pad"><h3>Space and Science Quiz</h3><p>Ten questions on planets, moons, light and the strange scale of the universe. How many can you get right?</p><span class="go">Take the quiz &rarr;</span></div>
+      </a>
+    </div>
+  </section>
 </main>
 
 <footer>
