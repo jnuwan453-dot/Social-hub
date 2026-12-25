@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://theglobalsocialhub.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://theglobalsocialhub.com/home-banner.webp</image:loc></image:image>
   </url>
   <url>
@@ -161,12 +161,12 @@
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/space.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/science.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
   </url>
   <url>
@@ -544,5 +544,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://theglobalsocialhub.com/climate-fund-first-payment-discover-og-1200x630.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/how-many-cells-are-in-the-human-body.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/how-many-cells-hook-og-1200x630.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/artemis-iii-explained.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/artemis-iii-explained-hook-og-1200x630.webp</image:loc></image:image>
   </url>
 </urlset>

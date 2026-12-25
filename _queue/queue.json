@@ -933,8 +933,9 @@
     "image": "https://theglobalsocialhub.com/how-many-cells-hook.webp",
     "image_alt": "Glowing human profile made of cells and neurons, with red blood cells flowing through the body, under the headline How Many Cells Are in the Human Body?",
     "read_time": 16,
-    "status": "queued",
-    "approved": true
+    "status": "published",
+    "approved": true,
+    "published_on": "2026-12-26"
   },
   {
     "date": "2026-12-26",
@@ -946,8 +947,9 @@
     "image": "https://theglobalsocialhub.com/artemis-iii-explained-hook.webp",
     "image_alt": "Illustrative artwork of an Orion-style capsule approaching a tall lunar lander above Earth's glowing dawn limb, with the Moon in the distance and the headline Artemis III, the rehearsal before the Moon landing",
     "read_time": 14,
-    "status": "queued",
-    "approved": true
+    "status": "published",
+    "approved": true,
+    "published_on": "2026-12-26"
   },
   {
     "date": "2026-12-27",
