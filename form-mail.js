@@ -1,5 +1,3 @@
-// Drop-in replacement for the FormSubmit action on every form.
-// Usage: <form data-form-mail="learn-toolstack"> ...same fields... </form>
 //        <script src="/form-mail.js" defer></script>
 // Shows a premium thank-you state in place; on failure shows an honest
 // error with the direct email, never a fake success.
