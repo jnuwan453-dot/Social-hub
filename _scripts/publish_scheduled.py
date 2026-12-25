@@ -48,6 +48,13 @@ row shows 3 same-category articles that appear nowhere else on the
 homepage (newest first, backfilled from the category pages). Without
 this, Latest grew by 2 cards a day forever (35 cards by 2026-12-19).
 
+Per-article isolation (2026-12-25): one due article failing the
+pre-publish guard (or any per-entry error) is HELD — left queued,
+rolled back, reported — and the day's other article still publishes.
+Exit 2 means "state saved, but article(s) held" (workflow commits the
+good publish, then fails the run so 04:35 verification sees it);
+exit 1 remains catastrophic (nothing committed, next run retries).
+
 For testing, set PUBLISH_DATE=YYYY-MM-DD to override "today".
 """
 
@@ -218,13 +225,13 @@ def insert_category_card(entry: dict, page_text: str):
 
     match = re.search(r"(\d+) original explainers, newest first\.", page_text)
     if not match:
-        print(f"ERROR: explainers count line not found in category page for {fname}")
-        sys.exit(1)
+        raise RuntimeError(
+            f"explainers count line not found in category page for {fname}")
     anchor = '<div class="feature-grid">'
     pos = page_text.find(anchor, match.end())
     if pos == -1:
-        print(f"ERROR: All-stories feature-grid not found in category page for {fname}")
-        sys.exit(1)
+        raise RuntimeError(
+            f"All-stories feature-grid not found in category page for {fname}")
     insert_at = pos + len(anchor) + 1  # just after the newline
 
     # Category pages escape the ampersand in "AI & Technology" as &amp;
@@ -388,8 +395,7 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
     dst = ARTICLES_DIR / fname
     if not dst.exists():
         if not src.exists():
-            print(f"ERROR: queued file missing: {src}")
-            sys.exit(1)
+            raise RuntimeError(f"queued file missing: {src}")
         text = ensure_photo_first(src.read_text(encoding="utf-8"))
         if "outbound-tracking.js" not in text and "</body>" in text:
             text = text.replace(
@@ -409,10 +415,9 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
     guard_problems = prepublish_guard.validate_html(
         dst.read_text(encoding="utf-8"), f"articles/{fname}", SITE, ROOT)
     if guard_problems:
-        print(f"ERROR: pre-publish guard failed for articles/{fname}:")
-        for prob in guard_problems:
-            print(f"  - {prob}")
-        sys.exit(1)
+        raise RuntimeError(
+            f"pre-publish guard failed for articles/{fname}: "
+            + "; ".join(guard_problems))
 
     # 2. Insert the homepage card at the top of the Latest Articles grid.
     # The grid is found inside the id="latest" section specifically:
@@ -422,8 +427,7 @@ def publish_entry(entry: dict, index_text: str, sitemap_text: str, category_text
     anchor = '<div class="feature-grid">'
     pos = index_text.find(anchor, latest_at) if latest_at != -1 else -1
     if pos == -1:
-        print("ERROR: Latest Articles grid not found in index.html")
-        sys.exit(1)
+        raise RuntimeError("Latest Articles grid not found in index.html")
     grid_end = index_text.find("<section", pos)
     if href not in index_text[pos:grid_end]:
         insert_at = pos + len(anchor) + 1  # just after the newline
@@ -592,6 +596,7 @@ def main() -> int:
 
     published_any = False
     published_urls = []
+    held = []  # (file, error) per-article isolation 2026-12-25
     for entry in queue:
         if entry.get("status") != "queued":
             continue
@@ -609,9 +614,23 @@ def main() -> int:
                     category_texts[page_name] = fh.read()
             category_text = category_texts[page_name]
 
-        index_text, sitemap_text, category_text, _ = publish_entry(
-            entry, index_text, sitemap_text, category_text
-        )
+        dst_existed = (ARTICLES_DIR / entry["file"]).exists()
+        try:
+            index_text, sitemap_text, category_text, _ = publish_entry(
+                entry, index_text, sitemap_text, category_text
+            )
+        except Exception as exc:
+            # Per-article isolation: a defective article is HELD (left
+            # queued, reported, exit 2) and must not block the day's
+            # other article. Roll back the copied article file; the
+            # in-memory homepage/sitemap/category texts were not yet
+            # reassigned, so they are already unchanged.
+            dst = ARTICLES_DIR / entry["file"]
+            if not dst_existed and dst.exists():
+                dst.unlink()
+            held.append((entry["file"], str(exc)))
+            print(f"HELD (not published): {entry['file']} - {exc}")
+            continue
         if page_name is not None:
             if category_text != category_texts[page_name]:
                 category_dirty.add(page_name)
@@ -624,6 +643,10 @@ def main() -> int:
         print(f"PUBLISHED: {entry['date']} - {entry['title']}")
 
     if not published_any:
+        if held:
+            print(f"HELD {len(held)} article(s), none published: "
+                  + ", ".join(f for f, _ in held))
+            return 2
         print("No article due today.")
         return 0
 
@@ -654,7 +677,7 @@ def main() -> int:
     # ping (publish simulations must never ping).
     if os.environ.get("INDEXNOW_DISABLE") == "1":
         print("IndexNow ping skipped (INDEXNOW_DISABLE=1)")
-        return 0
+        return 2 if held else 0
     try:
         import urllib.request
         payload = json.dumps({"host": "theglobalsocialhub.com", "key": "448293e748fb8f1d555f2dea8271c6cb",
@@ -666,6 +689,10 @@ def main() -> int:
             print(f"IndexNow ping: HTTP {resp.status} for {len(published_urls)} URL(s)")
     except Exception as exc:
         print(f"IndexNow ping failed (publishing unaffected): {exc}")
+    if held:
+        print(f"HELD {len(held)} article(s) this run: "
+              + ", ".join(f for f, _ in held))
+        return 2
     return 0
 
 

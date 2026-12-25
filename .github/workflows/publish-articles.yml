@@ -27,7 +27,17 @@ jobs:
           python-version: "3.x"
 
       - name: Publish any article due today
-        run: python _scripts/publish_scheduled.py
+        id: publish
+        run: |
+          set +e
+          python _scripts/publish_scheduled.py
+          rc=$?
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          # rc=2: good article(s) published, defective one HELD by the
+          # guard - let the Save step commit, final step fails run.
+          # rc=1: catastrophic - fail here, nothing is committed.
+          if [ "$rc" -eq 1 ]; then exit 1; fi
+          exit 0
 
       - name: Save published article
         run: |
@@ -40,3 +50,9 @@ jobs:
           else
             echo "No article due today - nothing to save."
           fi
+
+      - name: Fail run if an article was held
+        if: steps.publish.outputs.rc == '2'
+        run: |
+          echo "::error::A due article was HELD by the pre-publish guard (see Publish step log). The other article published; fix the held article before its next run."
+          exit 1
