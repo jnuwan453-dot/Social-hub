@@ -147,9 +147,7 @@ form button:hover{background:var(--blue)}
       <li><strong>Advertising &amp; partnerships</strong> — working with Global Social Hub.</li>
     </ul>
     <h2>Send Us a Message</h2>
-    <form id="contactForm" method="post">
-      <input type="hidden" name="_subject" value="New message from Global Social Hub contact form">
-      <input type="hidden" name="_captcha" value="true">
+    <form id="contactForm" data-form-mail="contact-gsh" method="post">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label for="name">Your name</label>
       <input id="name" name="name" type="text" required>
@@ -162,12 +160,6 @@ form button:hover{background:var(--blue)}
       <button type="submit">Send Message</button>
       <noscript><p>Please enable JavaScript to send this form, or reach us through our Facebook page instead.</p></noscript>
     </form>
-    <script>
-      // Form endpoint is assembled in the browser so the destination address
-      // never appears as plain text in the page source (spam-scraper protection).
-      document.getElementById('contactForm').action =
-        'https://formsubmit.co/' + 'moc.liamg@354nawunj'.split('').reverse().join('');
-    </script>
   </div>
 </main>
 <footer>
@@ -193,5 +185,5 @@ form button:hover{background:var(--blue)}
 <style id="tap-targets">/* Mobile tap targets >=48px (2026-12-19) */@media (max-width:700px){nav a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box}footer a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box;padding:12px 8px;margin:2px 0}}</style>
 <!--XMAS2026--><style id="xmas-gsh">body::before{content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;background:repeating-linear-gradient(90deg,#c9a227 0 18px,#7a1f2b 18px 36px,#14532d 36px 54px,#e8e3d5 54px 72px)}.xmas-badge{position:fixed;bottom:16px;right:76px;z-index:9998;background:rgba(10,18,38,.92);color:#f3d27a;border:1px solid rgba(243,210,122,.55);padding:8px 14px;border-radius:999px;font:600 13px system-ui;letter-spacing:.04em;box-shadow:0 8px 24px rgba(0,0,0,.25)}.xmas-badge::before{content:"✦ "}.xmas-snow{position:fixed;inset:0;pointer-events:none;z-index:9997;background-image:radial-gradient(circle,rgba(255,255,255,.9) 1.2px,transparent 1.6px),radial-gradient(circle,rgba(255,255,255,.6) 1px,transparent 1.4px);background-size:180px 180px,260px 260px;background-position:20px 30px,90px 120px;opacity:.35}@media(max-width:600px){.xmas-badge{display:none}}</style><div class="xmas-snow"></div><div class="xmas-badge">Merry Christmas</div><script>if(Date.now()>Date.parse("2026-12-26T23:59:59+05:30")){document.querySelectorAll("#xmas-gsh,#xmas-ts,.xmas-badge,.xmas-snow,.xmas-dots").forEach(function(e){e.remove()});document.body.style.setProperty("--xmas-off","1");var s=document.createElement("style");s.textContent="body::before{display:none!important}";document.head.appendChild(s)}</script><!--/XMAS2026-->
 <script src="assets/outbound-tracking.js" defer></script>
-</body>
+<script src="/form-mail.js" defer></script></body>
 </html>

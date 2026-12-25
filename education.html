@@ -327,9 +327,7 @@ footer a{color:var(--gold)}
 <div class="k">Topic request box</div>
 <h3>What do you want to learn next?</h3>
 <p>Tell us the topic you wish we would explain — a planet, the human body, how telescopes work, anything in space and science. Requests are read by our team and help choose future lessons, worksheets, and quizzes. We cannot promise every topic, but every request is seen.</p>
-<form id="gshRequestForm" method="post">
-<input type="hidden" name="_subject" value="New learning topic request — Global Social Hub Education">
-<input type="hidden" name="_template" value="table">
+<form id="gshRequestForm" data-form-mail="learn-gsh" method="post">
 <input type="hidden" name="source_page" value="education.html">
 <label for="gsh-req-who">Who is asking?</label>
 <select id="gsh-req-who" name="who_is_asking" required>
@@ -347,9 +345,7 @@ footer a{color:var(--gold)}
 </div>
 </div>
 </section>
-<script>
-document.getElementById('gshRequestForm').addEventListener('submit',function(){this.action='https://formsubmit.co/'+'moc.liamg@354nawunj'.split('').reverse().join('');});
-</script>
+
 <section class="faq">
 <h2>Frequently asked questions</h2>
 <p class="intro">Honest answers about cost, ages, accounts, and sources — the same answers search engines see in this page's structured data.</p>
@@ -391,5 +387,5 @@ apply('all');
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5NH506GM0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P5NH506GM0');</script>
 <script src="assets/outbound-tracking.js" defer></script>
-</body>
+<script src="/form-mail.js" defer></script></body>
 </html>
