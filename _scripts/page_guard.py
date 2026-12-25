@@ -90,6 +90,11 @@ def main():
         for line in out.splitlines():
             parts = line.split("\t")
             if len(parts) >= 2:
+                # _queue/ holds scheduled articles whose canonical/links
+                # already point at their future /articles/ URL; the
+                # queue guard owns those, page guard checks live pages.
+                if parts[-1].startswith("_queue/"):
+                    continue
                 pages.append(parts[-1])
                 if parts[0].startswith("A"):
                     new_pages.add(parts[-1])
