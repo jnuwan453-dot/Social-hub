@@ -149,7 +149,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       "name": "How should I use one safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Treat the underlying model like a brilliant, well-read assistant that by itself cannot cite its sources and struggles to say \"I don't know.\" Double-check anything that matters — because fluency is the native skill, and accuracy is a side effect."
+        "text": "Treat the underlying model like a brilliant, well-read assistant that by itself cannot cite its sources and struggles to say \"I don't know.\" Double-check anything that matters, because fluency is the native skill, and accuracy is a side effect."
       }
     }
   ]
@@ -234,7 +234,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
 </section>
   <p style="font-size:1.18rem;line-height:1.55;margin:14px 0 22px;color:var(--ink,#1a2332)">Chatbots like ChatGPT feel like they understand you — inside, a language model is predicting one token at a time.</p>
   <div class="keyfacts key-takeaways">
-    <h2>Key Takeaways</h2>
+    <h2>The short version</h2>
     <ul>
       <li>The underlying language model does not search a database of answers — it generates each reply piece by piece, predicting what token is most likely to come next, though products built on it may add search, memory and citations.</li>
       <li>Text is chopped into "tokens" — chunks of a few characters. As a rough guide, one token is about three-quarters of an English word.</li>
@@ -254,19 +254,19 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
 <h2 id="step-one-chopping-language-into-tokens">Step one: chopping language into tokens</h2>
 <p>A chatbot never sees words the way you do. Before any processing, your text is split into tokens — small chunks of characters. A short word like "cat" is one token. A longer word like "unbelievable" might be split into three. Punctuation, spaces and common letter combinations all become tokens too. A rough rule of thumb published by OpenAI is that one token equals about three-quarters of an English word, so a 100-word question works out to roughly 130 tokens. Everything the model knows, it knows about sequences of these tokens.</p>
 <h2 id="the-transformer-paying-attention">What is a transformer?</h2>
-<p>The breakthrough that made today's chatbots possible came in 2017, when Google researchers published a paper with a famous title: "Attention Is All You Need." It introduced the transformer, a design built around a mechanism called attention. As the model processes a sentence, attention lets it weigh which other words matter most to each word. In "The animal didn't cross the street because it was too tired," attention is what links "it" to "animal" rather than "street." Stack dozens of these layers on top of each other, and the model builds a rich, context-sensitive picture of what a passage is doing — not by understanding it, but by tracking patterns in how words relate to one another.</p>
+<p>The breakthrough that made today's chatbots possible came in 2017, when Google researchers published a paper with a famous title: "Attention Is All You Need." It introduced the transformer, a design built around a mechanism called attention. As the model processes a sentence, attention lets it weigh which other words matter most to each word. In "The animal didn't cross the street because it was too tired," attention is what links "it" to "animal" rather than "street." Stack dozens of these layers on top of each other, and the model builds a rich, context-sensitive picture of what a passage is doing, not by understanding it, but by tracking patterns in how words relate to one another.</p>
 <h2 id="training-read-first-then-finishing-school">Training: read first, then finishing school</h2>
-<p>A large language model is built in two stages. In pretraining, it is fed a vast library of text — books, articles, websites, code — and set a single endless homework task: hide a token and guess it. Every wrong guess nudges its internal parameters, the adjustable numbers that define the model. GPT-3, a landmark model released in 2020, had 175 billion of them, and the largest models as of 2026 are bigger still. Out of this simple exercise emerge surprising abilities: translation, summarizing, writing code, and reasoning through problems step by step.</p>
-<p>Raw pretraining produces a model that continues text, not one that chats helpfully. So developers add a second stage: fine-tuning with human feedback. Human reviewers rank example answers — helpful over harmful, honest over evasive — and the model is adjusted to favor the better style. This process, called RLHF, is why a chatbot answers your question instead of simply continuing your sentence with more questions of its own.</p>
+<p>A large language model is built in two stages. In pretraining, it is fed a vast library of text — books, articles, websites, code, and set a single endless homework task: hide a token and guess it. Every wrong guess nudges its internal parameters, the adjustable numbers that define the model. GPT-3, a landmark model released in 2020, had 175 billion of them, and the largest models as of 2026 are bigger still. Out of this simple exercise emerge surprising abilities: translation, summarizing, writing code, and reasoning through problems step by step.</p>
+<p>Raw pretraining produces a model that continues text, not one that chats helpfully. So developers add a second stage: fine-tuning with human feedback. Human reviewers rank example answers — helpful over harmful, honest over evasive, and the model is adjusted to favor the better style. This process, called RLHF, is why a chatbot answers your question instead of simply continuing your sentence with more questions of its own.</p>
 <h2 id="why-it-sometimes-sounds-sure-but-is-wrong">Why does it sound sure but get things wrong?</h2>
 <p>Here is the crucial limitation. The underlying model itself is not consulting a database of verified facts; it is producing the most plausible-sounding continuation, though products built on it may add search, memory and citations. Usually plausibility and truth coincide, because true statements dominated its training material. But when its knowledge runs out, the machinery does not stop — it keeps generating smooth, confident text anyway. Researchers call these inventions hallucinations — a failure mode that matters most when the same underlying technology is put to serious work, from <a href="ai-finds-crack-post-quantum-encryption.html">probing post-quantum encryption</a> to <a href="ai-names-unknown-molecules-iceberg.html">naming unknown molecules</a>, where outputs must be checked rather than trusted. It is the single most important thing to understand about chatbots: fluency is their native skill; accuracy is a side effect. Treat the underlying model like a brilliant, well-read assistant that by itself cannot cite its sources and struggles to say "I don't know" — impressive, genuinely useful, and always worth double-checking.</p>
 <h2 id="a-worked-example-start-to-finish">A worked example, start to finish</h2>
 <p>Try a concrete prompt: "Write a haiku about autumn rain." The model does not plan the poem and then type it. It generates one token at a time, each time scoring thousands of possible continuations and picking from the likely ones. After "Autumn rain on the," words like "roof," "window" and "pavement" score highly; "banana" scores near zero. A degree of randomness in that pick — a setting engineers call temperature — is why asking the same question twice can produce two different haikus, and why lowering it makes answers more predictable but blander.</p>
-<p>Two practical consequences follow. First, the underlying model itself has no memory beyond the conversation you feed it (some products add persistent memory around it): everything it "knows" about your chat sits in a context window of tokens, and when that window fills, early parts of the conversation fall out of view — which is why long chats can seem to forget their beginning. Second, because each token is chosen for plausibility rather than verified truth, a fluent answer about a real person or date deserves the same check you would give a confident stranger. The machinery is remarkable; the checking is still your job.</p>
+<p>Two practical consequences follow. First, the underlying model itself has no memory beyond the conversation you feed it (some products add persistent memory around it): everything it "knows" about your chat sits in a context window of tokens, and when that window fills, early parts of the conversation fall out of view, which is why long chats can seem to forget their beginning. Second, because each token is chosen for plausibility rather than verified truth, a fluent answer about a real person or date deserves the same check you would give a confident stranger. The machinery is remarkable; the checking is still your job.</p>
   <h2>Questions readers ask</h2>
 <p><strong>Does a chatbot understand what it says?</strong> Not in the human sense. It tracks patterns in how words relate to one another across an enormous amount of training text. The result can read like understanding, which is exactly why it deserves both use and caution.</p>
 <p><strong>What are parameters, in plain terms?</strong> They are the adjustable internal settings tuned during training — every wrong guess nudges them. GPT-3 had 175 billion of them in 2020, and the largest models as of 2026 are bigger still.</p>
-<p><strong>How should I use one safely?</strong> Treat the underlying model like a brilliant, well-read assistant that by itself cannot cite its sources and struggles to say "I don't know." Double-check anything that matters — because fluency is the native skill, and accuracy is a side effect.</p>
+<p><strong>How should I use one safely?</strong> Treat the underlying model like a brilliant, well-read assistant that by itself cannot cite its sources and struggles to say "I don't know." Double-check anything that matters, because fluency is the native skill, and accuracy is a side effect.</p>
 
   </div>
   <div class="sources">
@@ -425,13 +425,13 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
 <a class="more-card" href="how-gps-works.html">
 <span class="category cat-AITech">AI &amp; Technology</span>
 <h3>How GPS Works: The Satellites That Guide Your Day</h3>
-<p>Your phone finds itself by listening to atomic clocks 12,550 miles overhead. The elegant physics — and Einstein correction — behind GPS.</p>
+<p>Your phone finds itself by listening to atomic clocks 12,550 miles overhead. The elegant physics, and Einstein correction — behind GPS.</p>
 <span class="go">Read Article &rarr;</span>
 </a>
 <a class="more-card" href="how-starlink-works.html">
 <span class="category cat-AITech">AI &amp; Technology</span>
 <h3>How Starlink Works: Internet From Orbit</h3>
-<p>Thousands of satellites just 340 miles overhead now beam broadband to homes, ships and aircraft — and since 2025, to ordinary phones.</p>
+<p>Thousands of satellites just 340 miles overhead now beam broadband to homes, ships and aircraft, and since 2025, to ordinary phones.</p>
 <span class="go">Read Article &rarr;</span>
 </a>
 <a class="more-card" href="ai-data-centers-in-space-starmind.html">
