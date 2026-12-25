@@ -1,0 +1,12 @@
+name: Page Guard
+on:
+  push:
+    paths: ['**.html']
+jobs:
+  page-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Guard changed pages
+        run: python3 _scripts/page_guard.py --root . --base https://theglobalsocialhub.com --changed
