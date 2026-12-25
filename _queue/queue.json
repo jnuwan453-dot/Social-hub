@@ -732,8 +732,8 @@
     "published_on": "2026-12-25"
   },
   {
-    "date": "2026-12-26",
-    "display_date": "December 26, 2026",
+    "date": "2027-01-01",
+    "display_date": "January 1, 2027",
     "file": "webb-ngc602-1340-candidate-baby-stars.html",
     "title": "Webb Spots 1,340 Candidate Baby Stars",
     "card_category": "Space",
@@ -748,8 +748,8 @@
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo."
   },
   {
-    "date": "2026-12-26",
-    "display_date": "December 26, 2026",
+    "date": "2027-01-01",
+    "display_date": "January 1, 2027",
     "file": "jerusalem-2800-year-rainwater-channel-city-of-david.html",
     "title": "2,800-Year-Old Jerusalem Channel Mystery",
     "card_category": "Discoveries",
@@ -764,8 +764,8 @@
     "approval_note": "Nuwan reviewed hero + title + full text in chat and said Ok, queue all 8, 2026-12-19 Asia/Colombo."
   },
   {
-    "date": "2026-12-27",
-    "display_date": "December 27, 2026",
+    "date": "2027-01-02",
+    "display_date": "January 2, 2027",
     "file": "roman-coronagraph-blocks-999999-starlight-exoplanets.html",
     "title": "Roman Blocked 99.9999% of Starlight",
     "card_category": "Space",
@@ -780,8 +780,8 @@
     "approval_note": "Nuwan approved scheduling 2026-12-19 Asia/Colombo: held draft dec27-a-roman-coronagraph-blocks-starlight.md queued for 2026-12-27 04:30 Asia/Colombo (one of the day's pair). Hero + full text built photo-first from the approved draft; title shortened to <=60 chars for search, full detail kept in body."
   },
   {
-    "date": "2026-12-27",
-    "display_date": "December 27, 2026",
+    "date": "2027-01-02",
+    "display_date": "January 2, 2027",
     "file": "teti-nefer-tomb-luxor-3500-year-old-governor.html",
     "title": "Intact 3,500-Year-Old Tomb in Luxor",
     "card_category": "Discoveries",
@@ -796,8 +796,8 @@
     "approval_note": "Nuwan approved scheduling 2026-12-19 Asia/Colombo: held draft dec27-b-luxor-teti-nefer-tomb.md queued for 2026-12-27 04:30 Asia/Colombo (one of the day's pair). Hero + full text built photo-first from the approved draft; title shortened to <=60 chars for search, full detail kept in body."
   },
   {
-    "date": "2026-12-28",
-    "display_date": "December 28, 2026",
+    "date": "2027-01-03",
+    "display_date": "January 3, 2027",
     "file": "deep-sea-clam-lives-inside-sea-urchin-throat.html",
     "title": "New Clam in an Urchin's Throat",
     "card_category": "Science",
@@ -812,8 +812,8 @@
     "approval_note": "Nuwan approved scheduling 2026-12-19 Asia/Colombo: held draft dec28-a-deep-sea-clam-urchin-throat.md queued for 2026-12-28 04:30 Asia/Colombo (one of the day's pair). Hero + full text built photo-first from the approved draft; title shortened to <=60 chars for search, full detail kept in body."
   },
   {
-    "date": "2026-12-28",
-    "display_date": "December 28, 2026",
+    "date": "2027-01-03",
+    "display_date": "January 3, 2027",
     "file": "humanoid-robot-chip-works-without-internet-donut-gamma.html",
     "title": "Robot Chip Works Offline, Company Says",
     "card_category": "AI & Technology",
@@ -922,5 +922,83 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
     "approval_note": "Nuwan approved all 8 queue-gap drafts in chat 2026-12-19 (“Ok drafts 8ම queue කරන්න”) after seeing premium v2 heroes; queued for 2026-12-31 04:30 Asia/Colombo. Bare HELD draft adapted into full site template (photo/hook first, single Key Takeaways, FAQ schema = visible); facts unchanged."
+  },
+  {
+    "date": "2026-12-26",
+    "display_date": "December 26, 2026",
+    "file": "how-many-cells-are-in-the-human-body.html",
+    "title": "How Many Cells Are in the Human Body?",
+    "card_category": "Science",
+    "card_text": "How many cells are in the human body? About 30 trillion in a typical adult. Scientists explain the count, why blood dominates, and what stays uncertain.",
+    "image": "https://theglobalsocialhub.com/how-many-cells-hook.webp",
+    "image_alt": "Glowing human profile made of cells and neurons, with red blood cells flowing through the body, under the headline How Many Cells Are in the Human Body?",
+    "read_time": 16,
+    "status": "queued",
+    "approved": true
+  },
+  {
+    "date": "2026-12-26",
+    "display_date": "December 26, 2026",
+    "file": "artemis-iii-explained.html",
+    "title": "Artemis III Explained",
+    "card_category": "Space",
+    "card_text": "Artemis III explained: NASA's 2027 crew will not land on the Moon. They will test Orion docking with two commercial landers in Earth orbit before the 2028 landing.",
+    "image": "https://theglobalsocialhub.com/artemis-iii-explained-hook.webp",
+    "image_alt": "Illustrative artwork of an Orion-style capsule approaching a tall lunar lander above Earth's glowing dawn limb, with the Moon in the distance and the headline Artemis III, the rehearsal before the Moon landing",
+    "read_time": 14,
+    "status": "queued",
+    "approved": true
+  },
+  {
+    "date": "2026-12-27",
+    "display_date": "December 27, 2026",
+    "file": "what-lives-at-the-bottom-of-the-ocean.html",
+    "title": "What Lives at the Bottom of the Ocean?",
+    "card_category": "Science",
+    "card_text": "What lives at the bottom of the ocean? Pale snailfish, swarms of shrimp-like amphipods, giant single cells and microbes, nearly 7 miles down in total darkness.",
+    "image": "https://theglobalsocialhub.com/what-lives-at-the-bottom-of-the-ocean-hook.webp",
+    "image_alt": "Illustrative artwork of a pale pink snailfish swimming over dark trench sediment with small shrimp-like amphipods, under the headline What Lives at the Bottom of the Ocean?",
+    "read_time": 14,
+    "status": "queued",
+    "approved": true
+  },
+  {
+    "date": "2026-12-27",
+    "display_date": "December 27, 2026",
+    "file": "how-many-species-are-there-on-earth.html",
+    "title": "How Many Species Are There on Earth?",
+    "card_category": "Science",
+    "card_text": "How many species are there on Earth? About 2.3 million have names, but the best estimate for complex life is 8.7 million. Most species are still undiscovered.",
+    "image": "https://theglobalsocialhub.com/how-many-species-are-there-on-earth-hook.webp",
+    "image_alt": "Illustrative artwork of a frog, jewel beetle, hummingbird, butterfly, orchid, mushrooms, tortoise and reef fish around a green Earth, under the headline How Many Species Are There on Earth?",
+    "read_time": 14,
+    "status": "queued",
+    "approved": true
+  },
+  {
+    "date": "2026-12-28",
+    "display_date": "December 28, 2026",
+    "file": "nasa-imap-mission-explained.html",
+    "title": "NASA IMAP Mission Explained",
+    "card_category": "Space",
+    "card_text": "NASA IMAP mission explained: a probe a million miles from Earth is mapping the heliosphere, the Sun's protective bubble, and found a hidden filament at its edge.",
+    "image": "https://theglobalsocialhub.com/nasa-imap-mission-explained-hook.webp",
+    "image_alt": "Illustrative artwork of the Sun inside a violet windsock-shaped heliosphere bubble with a glowing ribbon arc and a small gold probe, under the headline NASA IMAP Mission",
+    "read_time": 14,
+    "status": "queued",
+    "approved": true
+  },
+  {
+    "date": "2026-12-28",
+    "display_date": "December 28, 2026",
+    "file": "how-much-of-the-ocean-is-unexplored.html",
+    "title": "How Much of the Ocean Is Unexplored?",
+    "card_category": "Science",
+    "card_text": "How much of the ocean is unexplored? About 71% of the seafloor lacks a detailed map, and cameras have seen less than 0.001% of the deep seafloor, NOAA reports.",
+    "image": "https://theglobalsocialhub.com/how-much-of-the-ocean-is-unexplored-hook.webp",
+    "image_alt": "Illustrative artwork of a research ship sending a sonar fan down to colorful underwater mountains and a dark trench, under the headline How Much of the Ocean Is Unexplored?",
+    "read_time": 14,
+    "status": "queued",
+    "approved": true
   }
 ]
