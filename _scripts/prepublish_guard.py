@@ -225,7 +225,7 @@ def validate_html(text, page_rel, base, root):
     # hyphen separator instead. Checked on raw HTML so entities and
     # unicode escapes in JSON-LD are caught too.
     em = chr(8212)
-    if em in text or "-" in text or "\-" in text:
+    if em in text or "&mdash;" in text or "\\u2014" in text:
         problems.append("em-dash found (banned 2026-12-26): use comma/colon/hyphen")
     visible = " ".join(p.text)
     for word in UK_SPELLINGS:

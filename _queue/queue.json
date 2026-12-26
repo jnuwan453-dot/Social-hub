@@ -961,8 +961,9 @@
     "image": "https://theglobalsocialhub.com/what-lives-at-the-bottom-of-the-ocean-hook.webp",
     "image_alt": "Illustrative artwork of a pale pink snailfish swimming over dark trench sediment with small shrimp-like amphipods, under the headline What Lives at the Bottom of the Ocean?",
     "read_time": 14,
-    "status": "queued",
-    "approved": true
+    "status": "published",
+    "approved": true,
+    "published_on": "2026-12-27"
   },
   {
     "date": "2026-12-27",
@@ -974,8 +975,9 @@
     "image": "https://theglobalsocialhub.com/how-many-species-are-there-on-earth-hook.webp",
     "image_alt": "Illustrative artwork of a frog, jewel beetle, hummingbird, butterfly, orchid, mushrooms, tortoise and reef fish around a green Earth, under the headline How Many Species Are There on Earth?",
     "read_time": 14,
-    "status": "queued",
-    "approved": true
+    "status": "published",
+    "approved": true,
+    "published_on": "2026-12-27"
   },
   {
     "date": "2026-12-28",
