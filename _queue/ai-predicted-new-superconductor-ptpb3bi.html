@@ -148,7 +148,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
       "name": "How accurate was the prediction?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Prediction and measurement landed 0.05 kelvin apart — a closeness Cornell describes as a first for a forecast made before the material was tested."
+        "text": "Prediction and measurement landed 0.05 kelvin apart, a closeness Cornell describes as a first for a forecast made before the material was tested."
       }
     },
     {
@@ -208,7 +208,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "AI Predicted a New Superconductor \u2014 and Was Right",
+      "name": "AI Predicted a New Superconductor, and Was Right",
       "item": "https://theglobalsocialhub.com/articles/ai-predicted-new-superconductor-ptpb3bi.html"
     }
   ]
@@ -247,7 +247,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <div class="meta">By <a href="../author.html" style="color:var(--blue);font-weight:600">Nuwan Janaka</a> &middot; Founder &amp; Editor &middot; <time datetime="2026-12-24">December 24, 2026</time> &middot; 8 min read</div>
   <p style="font-size:1.18rem;line-height:1.55;margin:14px 0 22px;color:var(--ink,#1a2332)">A Cornell AI model predicted a platinum-lead-bismuth crystal would superconduct at 2.93 kelvin.</p>
   <div class="keyfacts key-takeaways"><h2>What to remember</h2><ul>
-      <li>A Cornell machine-learning model, GP-Tc, predicted that a platinum, lead and bismuth compound called <strong>PtPb<sub>3</sub>Bi</strong> would become superconducting at <strong>2.93 kelvin</strong> — less than 3 degrees above absolute zero.</li>
+      <li>A Cornell machine-learning model, GP-Tc, predicted that a platinum, lead and bismuth compound called <strong>PtPb<sub>3</sub>Bi</strong> would become superconducting at <strong>2.93 kelvin</strong>, less than 3 degrees above absolute zero.</li>
       <li>Chemists at Princeton University grew the crystal and measured <strong>2.98 kelvin</strong>, a miss of just <strong>0.05 kelvin</strong>. Cornell calls it the first quantitative agreement between a predicted and measured superconductivity temperature.</li>
       <li>The team searched a catalog of some <strong>185,000</strong> inorganic crystal structures and found more than <strong>1,000</strong> candidates predicted above 10 kelvin with no previous report of superconductivity.</li>
     </ul></div>
@@ -262,36 +262,36 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   </nav>
   <div class="article-body">
 <h2 id="what-did-the-ai-predict">What did the AI actually predict?</h2>
-<p>For more than a century, finding a superconductor — a material that carries electricity with zero resistance when it gets cold enough — has mostly been a matter of luck. As Cornell postdoctoral researcher Omri Lesser put it, superconductors have historically been discovered accidentally, in what he called a random walk through the vast space of possible materials. Physicists still have no general rule for whether a given crystal will superconduct at all, or how cold it must get before it does.</p>
-<p>That is what makes the result published on December 16, 2026 in <em>Nature Materials</em> so striking. A machine-learning model built by researchers at Cornell University's National Science Foundation AI Materials Institute did not just point at a promising material. It named a specific compound — platinum, lead and bismuth, written PtPb<sub>3</sub>Bi, and a specific temperature: <strong>2.93 kelvin</strong>, less than 3 degrees above absolute zero. Chemists at Princeton University then grew the crystal and measured <strong>2.98 kelvin</strong>. The prediction was off by five hundredths of a degree.</p>
+<p>For more than a century, finding a superconductor, a material that carries electricity with zero resistance when it gets cold enough, has mostly been a matter of luck. As Cornell postdoctoral researcher Omri Lesser put it, superconductors have historically been discovered accidentally, in what he called a random walk through the vast space of possible materials. Physicists still have no general rule for whether a given crystal will superconduct at all, or how cold it must get before it does.</p>
+<p>That is what makes the result published on December 16, 2026 in <em>Nature Materials</em> so striking. A machine-learning model built by researchers at Cornell University's National Science Foundation AI Materials Institute did not just point at a promising material. It named a specific compound, platinum, lead and bismuth, written PtPb<sub>3</sub>Bi, and a specific temperature: <strong>2.93 kelvin</strong>, less than 3 degrees above absolute zero. Chemists at Princeton University then grew the crystal and measured <strong>2.98 kelvin</strong>. The prediction was off by five hundredths of a degree.</p>
 <p>Cornell describes this as the first quantitative agreement between a predicted and measured superconductivity temperature in a material. In plain terms: the computer said what would happen, at what temperature, before anyone made the stuff, and the lab proved it right. The crystal's structure, the team notes, was unlike that of any superconductor they knew.</p>
 
 <h2 id="how-can-a-computer-read-a-crystal">How can a computer read a crystal?</h2>
 <p>The hard part was not the prediction. It was teaching the computer what a crystal is. A chemical formula alone does not tell you how a material behaves: diamond and pencil graphite are both pure carbon, yet graphite conducts electricity and diamond is an insulator. The difference is how the atoms are arranged, which atoms sit next to which, and how they are bonded.</p>
 <p>So the Cornell team, led by postdoctoral researchers Omri Lesser and Aaditya Panigrahi, described each crystal by its atomic neighborhoods: a single atom, then a pair of bonded atoms, then the angle made by three. For each neighborhood they recorded properties such as the distance between atoms and how their chemistries differ, then tallied how those values spread across the whole crystal. Those tallies are called graphlet histograms.</p>
-<p>Natalie Maus, a postdoctoral researcher at MIT, working with computer scientist Jacob Gardner at the University of Pennsylvania, trained a custom statistical model called GP-Tc on those patterns plus a century of measured superconductivity temperatures. For a new crystal, GP-Tc estimates whether it is likely to superconduct, at what temperature, and — importantly — how uncertain that estimate is, so a chemist can see where the evidence is thin before spending months growing a crystal.</p>
+<p>Natalie Maus, a postdoctoral researcher at MIT, working with computer scientist Jacob Gardner at the University of Pennsylvania, trained a custom statistical model called GP-Tc on those patterns plus a century of measured superconductivity temperatures. For a new crystal, GP-Tc estimates whether it is likely to superconduct, at what temperature, and, importantly, how uncertain that estimate is, so a chemist can see where the evidence is thin before spending months growing a crystal.</p>
 
 <h2 id="what-was-the-clue">What was the clue the model found?</h2>
-<p>Here is the part that surprised the scientists. The model considered 67 features describing atomic neighborhoods, but just four were enough to predict the transition temperature nearly as well. And those four worked across the board — for the copper- and iron-based superconductor families, where how electrons pair up is still debated, as well as for textbook superconductors.</p>
+<p>Here is the part that surprised the scientists. The model considered 67 features describing atomic neighborhoods, but just four were enough to predict the transition temperature nearly as well. And those four worked across the board, for the copper- and iron-based superconductor families, where how electrons pair up is still debated, as well as for textbook superconductors.</p>
 <p>The strongest clue was a property chemists already knew how to measure: electron affinity, which tells how readily an atom accepts an extra electron. What mattered was how much that affinity differed between neighboring atoms, and how far apart they sat, bond by bond across the crystal. For decades, chemists had reached instead for electronegativity, a derived scale. The model preferred the quantity that can actually be measured.</p>
-<p>That is a genuinely useful kind of AI result. The model did not just produce an answer; it pointed at a simple, measurable organizing principle that humans had been overlooking. It is the same pattern behind other recent work, like <a href="ai-names-unknown-molecules-iceberg.html" style="color:var(--blue);font-weight:600">the AI that names unknown molecules</a> — machines spotting structure in data too large for any person to read.</p>
+<p>That is a genuinely useful kind of AI result. The model did not just produce an answer; it pointed at a simple, measurable organizing principle that humans had been overlooking. It is the same pattern behind other recent work, like <a href="ai-names-unknown-molecules-iceberg.html" style="color:var(--blue);font-weight:600">the AI that names unknown molecules</a>, machines spotting structure in data too large for any person to read.</p>
 
 <h2 id="how-many-more-are-hiding">How many more superconductors might be hiding?</h2>
 <p>Panigrahi built a search that took those clues into a catalog of some <strong>185,000</strong> inorganic crystal structures. The team compiled a candidate list, and for more than <strong>1,000</strong> materials with predicted transitions above 10 kelvin, an AI-driven search of the literature could find no previous report of superconductivity. As Lesser admitted, they do not know if there are hidden gems in there. The model is available through a public web interface, so any lab can test a crystal structure of its own.</p>
 <p>Before trusting it, the team also ran a stricter check: they pointed GP-Tc at a nickel-oxide superconductor that was discovered after the training data were compiled. The model had never seen a material of that kind, and its prediction still landed in the measured range.</p>
-<p>For the first real test, Princeton chemistry professor Leslie Schoop chose the platinum-lead-bismuth compound from the candidate list, because the model gave it a good chance and she saw a practical way to grow it. Magnetic and electrical measurements confirmed the whole crystal had become superconducting. Then Schoop asked what else she could make with the same arrangement of atoms, and her team went on to discover three more superconductors in that family — swapping platinum for gold, palladium or rhodium — reported in August in <em>Chemistry of Materials</em>. One prediction opened a whole family.</p>
+<p>For the first real test, Princeton chemistry professor Leslie Schoop chose the platinum-lead-bismuth compound from the candidate list, because the model gave it a good chance and she saw a practical way to grow it. Magnetic and electrical measurements confirmed the whole crystal had become superconducting. Then Schoop asked what else she could make with the same arrangement of atoms, and her team went on to discover three more superconductors in that family, swapping platinum for gold, palladium or rhodium, reported in August in <em>Chemistry of Materials</em>. One prediction opened a whole family.</p>
 
 <h2 id="room-temperature-near">Does this mean room-temperature superconductors are near?</h2>
 <p>No, and it is important to say so plainly. PtPb<sub>3</sub>Bi superconducts at 2.98 kelvin, which is about <strong>-454 °F</strong>. That is colder than deep space and far colder than anything in your home. This material will not be carrying power to your house. Anyone selling it that way is overselling.</p>
-<p>What it does mean is that the search itself got smarter. Superconductors already matter in MRI machines, particle accelerators and quantum computers — the same world covered in our explainer on <a href="quantum-computing-explained.html" style="color:var(--blue);font-weight:600">how quantum computing works</a>, and every one of those uses would benefit from materials that work at warmer temperatures. Until now, finding them was a random walk. A model that ranks candidates, states its uncertainty, and then proves right turns that walk into a directed search.</p>
-<p>Eun-Ah Kim, the Cornell physics professor who directs the institute and is the paper's corresponding author, has framed the challenge as showing the computer the right thing. This study is evidence the team found it. Whether the more than 1,000 untested candidates above 10 kelvin contain something transformative is unconfirmed — those are predictions, not discoveries. But for the first time, the predictions come with a track record.</p>
+<p>What it does mean is that the search itself got smarter. Superconductors already matter in MRI machines, particle accelerators and quantum computers, the same world covered in our explainer on <a href="quantum-computing-explained.html" style="color:var(--blue);font-weight:600">how quantum computing works</a>, and every one of those uses would benefit from materials that work at warmer temperatures. Until now, finding them was a random walk. A model that ranks candidates, states its uncertainty, and then proves right turns that walk into a directed search.</p>
+<p>Eun-Ah Kim, the Cornell physics professor who directs the institute and is the paper's corresponding author, has framed the challenge as showing the computer the right thing. This study is evidence the team found it. Whether the more than 1,000 untested candidates above 10 kelvin contain something transformative is unconfirmed, those are predictions, not discoveries. But for the first time, the predictions come with a track record.</p>
 <p>A century of accidental discoveries has met a model that guesses right. Which candidate crystal would you test next?</p>
 
 <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 <h3>What superconductor did the AI predict?</h3>
 <p>The model predicted that PtPb3Bi, a compound of platinum, lead and bismuth, would become superconducting at 2.93 kelvin. Princeton chemists grew the crystal and measured 2.98 kelvin, reported December 16, 2026 in Nature Materials.</p>
 <h3>How accurate was the prediction?</h3>
-<p>Prediction and measurement landed 0.05 kelvin apart — a closeness Cornell describes as a first for a forecast made before the material was tested.</p>
+<p>Prediction and measurement landed 0.05 kelvin apart, a closeness Cornell describes as a first for a forecast made before the material was tested.</p>
 <h3>What is GP-Tc?</h3>
 <p>GP-Tc is a custom statistical machine-learning model built at Cornell's NSF AI Materials Institute. It reads a crystal's atomic neighborhoods, estimates whether it will superconduct and at what temperature, and reports its own uncertainty.</p>
 <h3>Can this superconductor be used in everyday technology?</h3>
@@ -306,8 +306,8 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <div class="gsh-email-card-banner" style="position:relative;margin-bottom:16px"><img loading="lazy" src="https://theglobalsocialhub.com/images/email-banner-science.webp" srcset="https://theglobalsocialhub.com/images/email-banner-science-480w.webp 480w, https://theglobalsocialhub.com/images/email-banner-science-800w.webp 800w, https://theglobalsocialhub.com/images/email-banner-science.webp 1600w" sizes="(max-width: 700px) 92vw, 714px" alt="SCIENCE stories on Global Social Hub" style="width:100%;height:170px;object-fit:cover;border-radius:12px;display:block" width="1600" height="533"></div>
   <div style="color:#f0b429;font-weight:800;letter-spacing:.06em;font-size:13px;margin-bottom:8px">GLOBAL SOCIAL HUB</div>
   <div style="font-size:23px;font-weight:800;line-height:1.25;margin-bottom:8px">The universe is stranger than you think.</div>
-  <p style="color:#b9c9da;font-size:15px;line-height:1.55;margin:0 0 16px">One short email when a new story lands — the cosmos, new discoveries and the tech shaping what comes next. No spam, ever.</p>
-  <p style="color:#8fa8c4;font-size:13px;line-height:1.5;margin:-6px 0 16px">Signing up is only for these story emails — every article on this site stays free to read, no account needed.</p>
+  <p style="color:#b9c9da;font-size:15px;line-height:1.55;margin:0 0 16px">One short email when a new story lands, the cosmos, new discoveries and the tech shaping what comes next. No spam, ever.</p>
+  <p style="color:#8fa8c4;font-size:13px;line-height:1.5;margin:-6px 0 16px">Signing up is only for these story emails, every article on this site stays free to read, no account needed.</p>
 <div id="mlb2-49333038" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49333038">
       <div class="ml-form-align-center ">
         <div class="ml-form-embedWrapper embedForm">
@@ -414,8 +414,8 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
         </script>
 
 
-<h2>Sources &amp; Further Reading</h2><ul><li><a href="https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors" target="_blank" rel="noopener noreferrer">Cornell Chronicle — Chemical clue leads custom AI model to new family of superconductors (December 16, 2026)</a></li>
-<li><a href="https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html?utm_source=thebirdmail&utm_medium=referral" target="_blank" rel="noopener noreferrer">Phys.org — Chemical clue leads custom AI model to new family of superconductors</a></li>
+<h2>Sources &amp; Further Reading</h2><ul><li><a href="https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors" target="_blank" rel="noopener noreferrer">Cornell Chronicle, Chemical clue leads custom AI model to new family of superconductors (December 16, 2026)</a></li>
+<li><a href="https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html?utm_source=thebirdmail&utm_medium=referral" target="_blank" rel="noopener noreferrer">Phys.org, Chemical clue leads custom AI model to new family of superconductors</a></li>
 </ul>
   </div>
   <aside aria-label="Related articles"><h2 style="font:bold 22px Georgia,serif;color:var(--navy);margin:34px 0 4px">Related articles</h2>
@@ -442,7 +442,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
     Informative stories and links to original sources.<br><br>
     <a href="../about.html">About Us</a> &nbsp;&middot;&nbsp; <a href="../author.html" style="color:#e9b85d">Author: Nuwan Janaka</a> &nbsp;&middot;&nbsp; <a href="../editorial-policy.html">Editorial Policy</a> &nbsp;&middot;&nbsp; <a href="../fact-checking-policy.html">Fact-Checking Policy</a> &nbsp;&middot;&nbsp; <a href="../privacy-policy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="../terms.html">Terms &amp; Disclaimer</a> &nbsp;&middot;&nbsp; <a href="../contact.html">Contact</a>
     <br><br>
-    Follow our Facebook page: <a href="https://www.facebook.com/TheGlobalSocialHub1" target="_blank" rel="noopener noreferrer">Global Social Hub</a> &mdash; daily space, science and AI videos.
+    Follow our Facebook page: <a href="https://www.facebook.com/TheGlobalSocialHub1" target="_blank" rel="noopener noreferrer">Global Social Hub</a>, daily space, science and AI videos.
   </div>
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>

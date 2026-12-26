@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Add the signup-scope clarification line to the GSH in-article email card.
 
-One-off updater (2026-12-02): Nuwan's rule — the card must say plainly that
+One-off updater (2026-12-02): Nuwan's rule, the card must say plainly that
 signing up is only for the story emails, not a website sign-in.
 
 - Targets articles/*.html that already contain the "gsh-email-card".
@@ -18,7 +18,7 @@ ARTICLES_DIR = os.path.join(ROOT, "articles")
 ANCHOR = "No spam, ever.</p>"
 LINE = ('\n  <p style="color:#8fa8c4;font-size:13px;line-height:1.5;'
         'margin:-6px 0 16px">Signing up is only for these story emails '
-        '— every article on this site stays free to read, no account '
+        '- every article on this site stays free to read, no account '
         'needed.</p>')
 DONE_MARK = "only for these story emails"
 

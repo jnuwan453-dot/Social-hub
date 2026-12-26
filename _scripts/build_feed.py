@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-build_feed.py — Generate the Global Social Hub RSS 2.0 feed (feed.xml).
+build_feed.py, Generate the Global Social Hub RSS 2.0 feed (feed.xml).
 
 Source of truth: the sitemap. By default the LIVE sitemap
 (https://theglobalsocialhub.com/sitemap.xml) is fetched and every URL under
 /articles/ is fetched once. With --local, the repo's own sitemap.xml and
-articles/*.html files are read instead — publish_scheduled.py uses this mode
+articles/*.html files are read instead, publish_scheduled.py uses this mode
 so a just-published article (not yet live) is in the feed from the same
 commit (added 2026-12-21, Batch B: the feed had gone stale at 56/58 because
 nothing rebuilt it on publish). Title, description, publish date (JSON-LD
@@ -16,7 +16,7 @@ left untouched) rather than silently dropping it.
 
 Output: valid RSS 2.0 with content:encoded (full article body), media:content
 (hero image) and an enclosure when the image size/type can be confirmed.
-Newest first, max 100 items. Stdlib only — runs anywhere, including GitHub Actions.
+Newest first, max 100 items. Stdlib only, runs anywhere, including GitHub Actions.
 
 Usage:
     python3 build_feed.py [--out feed.xml] [--sitemap URL] [--max 100]
@@ -38,7 +38,7 @@ from xml.dom import minidom
 SITE = "https://theglobalsocialhub.com"
 FEED_URL = SITE + "/feed.xml"
 CHANNEL_TITLE = "Global Social Hub"
-CHANNEL_DESC = "Science, space and technology — explained in plain English."
+CHANNEL_DESC = "Science, space and technology, explained in plain English."
 COLOMBO = timezone(timedelta(hours=5, minutes=30))
 # Articles publish in the ~06:30 Asia/Colombo slot; used when a page only
 # carries a date (no time) in its JSON-LD.

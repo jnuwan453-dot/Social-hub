@@ -19,7 +19,7 @@
           if (res.ok) {
             form.innerHTML =
               '<div class="form-thanks" role="status">' +
-              "<h3>Thank you — your request is on its way.</h3>" +
+              "<h3>Thank you: your request is on its way.</h3>" +
               "<p>We read every request. If you left your email, we can reply to you directly.</p></div>";
           } else { throw new Error("send"); }
         })

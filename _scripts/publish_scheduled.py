@@ -4,7 +4,7 @@
 Reads _queue/queue.json.
 
 APPROVAL GATE (added 2026-12-04, permanent fix): an entry publishes
-only when its "approved" field is exactly true — set only after Nuwan
+only when its "approved" field is exactly true, set only after Nuwan
 has seen that article and OK'd it for scheduling. A missing, false or
 any other value means NOT approved (fail-closed): the entry is logged
 as "SKIPPED (not approved)" and left untouched. An article Nuwan has
@@ -16,20 +16,20 @@ Each approved entry whose "date" is today or earlier
 (Asia/Colombo) and whose "status" is "queued" gets published:
   1. _queue/<file> is copied to articles/<file>
   2. A card for it is inserted at the top of the Latest Articles
-     grid in index.html (anchored on the id="latest" section — an
+     grid in index.html (anchored on the id="latest" section, an
      earlier version used the first feature-grid on the page, which
      became the Start Here grid on 2026-12-15 and silently froze
      Latest; fixed 2026-12-17)
   3. Its URL is appended to sitemap.xml
   4. A card for it is inserted at the top of the "All stories" grid
      on its category page and that page's "N original explainers"
-     count is incremented (added 2026-12-05, permanent fix — the
+     count is incremented (added 2026-12-05, permanent fix, the
      publish flow previously never updated category pages, so the
      Dec 2-4 articles never appeared on theirs)
   5. The entry is marked "published" in _queue/queue.json
   6. search-index.json gains the article (description + H2 headings read
      from the published article file; any older empty entry is backfilled
-     the same way — 2026-12-21 Batch B fix: new entries used to be written
+     the same way, 2026-12-21 Batch B fix: new entries used to be written
      with an empty description and no headings)
   7. feed.xml is rebuilt from the local sitemap + articles
      (_scripts/build_feed.py --local) so the new article is in the feed
@@ -42,15 +42,15 @@ files, existing homepage cards, existing category cards and existing
 sitemap URLs are all skipped safely.
 
 Homepage layout (Variant A2, approved 2026-12-19): after publishing,
-the homepage is de-duplicated — Latest Articles is capped at 12 and
+the homepage is de-duplicated, Latest Articles is capped at 12 and
 never repeats the hero/Start Here cards, and each homepage category
 row shows 3 same-category articles that appear nowhere else on the
 homepage (newest first, backfilled from the category pages). Without
 this, Latest grew by 2 cards a day forever (35 cards by 2026-12-19).
 
 Per-article isolation (2026-12-25): one due article failing the
-pre-publish guard (or any per-entry error) is HELD — left queued,
-rolled back, reported — and the day's other article still publishes.
+pre-publish guard (or any per-entry error) is HELD, left queued,
+rolled back, reported, and the day's other article still publishes.
 Exit 2 means "state saved, but article(s) held" (workflow commits the
 good publish, then fails the run so 04:35 verification sees it);
 exit 1 remains catastrophic (nothing committed, next run retries).
@@ -127,7 +127,7 @@ IMAGE_NS = 'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"'
 def sitemap_image_block(entry: dict) -> str:
     """Image-sitemap entry from the queued article's og:image
     (2026-12-19), falling back to the queue entry's card image.
-    Empty when neither exists — never invent an image URL."""
+    Empty when neither exists, never invent an image URL."""
     from xml.sax.saxutils import escape as xml_escape
 
     image = ""
@@ -203,7 +203,7 @@ def refresh_category_itemlist(entry: dict, page_text: str) -> str:
             if apath.exists():
                 tm = re.search(r"<title>(.*?)</title>", apath.read_text(encoding="utf-8"), re.S)
                 if tm:
-                    title = re.split(r"\s*[—|]\s*", tm.group(1))[0].strip()
+                    title = re.split(r"\s*[-|]\s*", tm.group(1))[0].strip()
         items.append({"@type": "ListItem", "position": len(items) + 1,
                       "name": title, "url": f"{SITE}/articles/{slug}.html"})
     current["itemListElement"] = items
@@ -509,7 +509,7 @@ def update_search_index(queue: list) -> None:
     """Add newly published articles to search-index.json and backfill
     any entry with an empty description/headings from its article file,
     so no entry is ever empty (2026-12-19 search fix; fields fixed
-    2026-12-21 Batch B — the old code read queue fields that do not
+    2026-12-21 Batch B, the old code read queue fields that do not
     exist and hardcoded headings=[])."""
     search_path = ROOT / "search-index.json"
     try:
@@ -580,7 +580,7 @@ def main() -> int:
     print(f"Publish run for {today.isoformat()} (Asia/Colombo)")
 
     if HOLD_FILE.exists():
-        print("PUBLISHING ON HOLD — _queue/HOLD file present. Nothing published.")
+        print("PUBLISHING ON HOLD, _queue/HOLD file present. Nothing published.")
         return 0
 
     with open(QUEUE_JSON, encoding="utf-8") as fh:

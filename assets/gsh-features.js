@@ -40,7 +40,7 @@
     var list = getSaved(), body = document.getElementById("gsh-saved-body");
     if (!list.length) {
       body.innerHTML = '<div class="gsh-empty"><span class="gsh-empty-ico" aria-hidden="true">🔖</span>' +
-        '<strong>Nothing saved yet</strong>Tap “Save for Later” on any article and it will wait for you here — on this device only.</div>';
+        '<strong>Nothing saved yet</strong>Tap “Save for Later” on any article and it will wait for you here, on this device only.</div>';
       return;
     }
     body.innerHTML = '<ul class="gsh-saved-list">' + list.map(function(i){
@@ -82,9 +82,9 @@
   }
   function copyCitation(){
     copyText(buildCitation()).then(function(){
-      toast("Citation copied — paste it anywhere.");
+      toast("Citation copied, paste it anywhere.");
     }).catch(function(){
-      toast("Copy did not work in this browser — please copy the article link instead.");
+      toast("Copy did not work in this browser, please copy the article link instead.");
     });
   }
 
@@ -178,7 +178,7 @@
       var a = document.createElement("a");
       a.href = href; a.download = "global-social-hub-" + (ARTICLE.slug || "article") + "-fact-card.png";
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
-      toast("Fact card downloaded — share it anywhere.");
+      toast("Fact card downloaded, share it anywhere.");
     };
     if (c.toBlob) {
       c.toBlob(function(blob){

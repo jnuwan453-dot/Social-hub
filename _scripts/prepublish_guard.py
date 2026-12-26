@@ -220,6 +220,13 @@ def validate_html(text, page_rel, base, root):
         for headline in re.findall(r'"headline"\s*:\s*"([^"]+)"', block):
             if h1 and headline.strip() != h1:
                 problems.append(f"schema headline {headline!r} != H1 {h1!r}")
+    # Em-dash ban (Nuwan order 2026-12-26, rule 106): no em-dash anywhere
+    # on either site, visible text, meta or schema. Use a comma, colon or
+    # hyphen separator instead. Checked on raw HTML so entities and
+    # unicode escapes in JSON-LD are caught too.
+    em = chr(8212)
+    if em in text or "-" in text or "\-" in text:
+        problems.append("em-dash found (banned 2026-12-26): use comma/colon/hyphen")
     visible = " ".join(p.text)
     for word in UK_SPELLINGS:
         if re.search(rf"\b{word}\b", visible, re.I):

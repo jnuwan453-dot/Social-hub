@@ -55,7 +55,7 @@ TITLES = {
  'russia-rassvet-starlink-rival-third-launch': 'Russia’s Starlink Rival Grows Again',
  'sagittarius-a-black-hole': 'Sagittarius A*: The Black Hole at Our Center',
  'supervolcanoes-yellowstone-explained': 'Yellowstone Supervolcano: What Would Happen?',
- 'this-week-in-space-science-dec-7-13-2026': 'This Week in Space: 5 Big Stories (Dec 7–13)',
+ 'this-week-in-space-science-dec-7-13-2026': 'This Week in Space: 5 Big Stories (Dec 7-13)',
  'turning-carbon-dioxide-into-fuel-with-light': 'Turning CO2 Into Fuel Using Only Light',
  'voyager-farthest-human-object': 'Voyager 1: How Far Is It From Earth Now?',
  'wallabies-first-animal-transport-42000-years': 'Wallabies by Boat, 42,000 Years Ago',
@@ -65,16 +65,16 @@ TITLES = {
  'wooden-satellite-arbosat-iss-test': 'Wooden Satellite: Wood Being Tested in Orbit',
  # queued: titles already search-matched Dec 19; trim overlong only
  'what-is-dark-matter': 'What Is Dark Matter? The Invisible 27%',
- 'ai-predicted-new-superconductor-ptpb3bi': 'AI Predicted a New Superconductor — Right',
+ 'ai-predicted-new-superconductor-ptpb3bi': 'AI Predicted a New Superconductor, Right',
  'plateosaurus-romeo-juliet-mud-trap-switzerland': 'Two Dinosaurs, Fingers Touching, 200M Years',
  'jerusalem-2800-year-rainwater-channel-city-of-david': '2,800-Year-Old Jerusalem Channel Mystery',
  'webb-hebe-first-stars-population-iii': 'First Stars Found? Webb Sees Hebe’s Stars',
 }
 # slug -> {old H2 text: question form} (anchor ids unchanged)
 H2Q = {
- 'africa-splitting-turkana-rift-necking': {'How a continent breaks: stretch, neck, rupture':'How does a continent break apart?','Thirteen kilometers of crust':'How thick is the crust there now?','The rift that preserved our own ancestors':'Why did this rift preserve our ancestors?','Primed — but patient':'When will Africa finally split?'},
+ 'africa-splitting-turkana-rift-necking': {'How a continent breaks: stretch, neck, rupture':'How does a continent break apart?','Thirteen kilometers of crust':'How thick is the crust there now?','The rift that preserved our own ancestors':'Why did this rift preserve our ancestors?','Primed, but patient':'When will Africa finally split?'},
  'ai-finds-crack-post-quantum-encryption': {'What was actually found':'What did the AI actually find?','An AI did the mathematics':'How did an AI do the mathematics?'},
- 'ai-names-unknown-molecules-iceberg': {'What happened':'What happened?','Why it matters':'Why does it matter?','What it cannot do — yet':'What can it not do yet?'},
+ 'ai-names-unknown-molecules-iceberg': {'What happened':'What happened?','Why it matters':'Why does it matter?','What it cannot do, yet':'What can it not do yet?'},
  'asteroid-bennu-phosphoesters': {'A pinch of dust from a rubble pile':'What is asteroid Bennu?','What the team found':'What did the team find in the dust?','Why this bond is such a big deal':'Why is this bond such a big deal?','Made in drying puddles on a dead world':'How was it made without life?','How they know it is not contamination':'How do they know it is not contamination?','What it does not mean':'Does this mean Bennu hosted life?'},
  'battery-waste-32-billion-unitar-report': {'An “urban mine” worth $32 billion':'How much is this “urban mine” worth?','The 43 percent that left no trace':'Where did 43 percent of it go?'},
  'bepicolombo-mercury-orbit': {'Why Mercury fights back':'Why is Mercury so hard to orbit?','Eight years of falling, carefully':'Why did the trip take eight years?','Two orbiters, two very different jobs':'What will the two orbiters do?','What happens next':'What happens next?'},
@@ -104,9 +104,9 @@ H2Q = {
  'moon-south-pole-space-race': {'Water where the sun never shines':'Is there water at the Moon’s south pole?','Why it matters now':'Why does it matter now?'},
  'new-species-discovered-2025': {'Hiding in plain sight':'How were they hiding in plain sight?','Why a name is a lifeline':'Why is a name a lifeline?'},
  'nuclear-spaceship-mars-sr1-freedom': {'Three kinds of nuclear power in space':'What are the three kinds of nuclear power in space?','What changed in November 2026':'What changed in November 2026?','Three helicopters for Mars':'Why three helicopters for Mars?'},
- 'oldest-elephant-butchery-ethiopia-2-6-million-years': {'A tusk in a hillside':'What was found in the hillside?','What this does — and does not — prove':'What does this prove — and not prove?'},
+ 'oldest-elephant-butchery-ethiopia-2-6-million-years': {'A tusk in a hillside':'What was found in the hillside?','What this does, and does not, prove':'What does this prove, and not prove?'},
  'phantom-galaxy-m74-doubled-in-size': {'A galaxy that doubled in a blink':'How did a galaxy double in a blink?','A neighbor’s passing nudge':'Did a neighbor cause it?'},
- 'quantum-computing-explained': {'Bits versus qubits':'What is a qubit?','The real enemy: errors':'Why are errors the real enemy?','What quantum computers will — and won’t — do':'What will quantum computers do — and not do?','Why a qubit is not just a faster bit':'Why is a qubit not just a faster bit?'},
+ 'quantum-computing-explained': {'Bits versus qubits':'What is a qubit?','The real enemy: errors':'Why are errors the real enemy?','What quantum computers will, and won’t, do':'What will quantum computers do, and not do?','Why a qubit is not just a faster bit':'Why is a qubit not just a faster bit?'},
  'renewable-energy-passes-coal': {'Solar did the heavy lifting':'How did solar do the heavy lifting?','China’s outsized role':'What was China’s role?'},
  'robots-report-for-work': {'Enter the humanoids':'Are humanoid robots joining the workforce?','What it means for human jobs':'What does it mean for human jobs?'},
  'roman-telescope-first-images-l2': {'Why it matters: the big picture, at last':'Why does it matter?'},
@@ -115,9 +115,9 @@ H2Q = {
  'supervolcanoes-yellowstone-explained': {'What makes a volcano “super”':'What makes a volcano “super”?','“Overdue” is a myth':'Is Yellowstone overdue to erupt?','Watched around the clock':'How is Yellowstone watched?'},
  'turning-carbon-dioxide-into-fuel-with-light': {'Why carbon dioxide is so hard to crack':'Why is carbon dioxide so hard to crack?','What the numbers show':'What do the numbers show?','Why the oxygen sponge matters so much':'Why does the oxygen sponge matter?','What would have to happen next':'What would have to happen next?'},
  'voyager-farthest-human-object': {'A grand tour of the giants':'What did Voyager tour?','Running on empty, gracefully':'How is it still running?'},
- 'wallabies-first-animal-transport-42000-years': {'Bones that should not be there':'Why should these bones not be there?','Why they must have come by boat — alive':'Why must they have come by boat, alive?'},
- 'west-tokamak-39-minute-plasma-record': {'Why keeping plasma alive is so hard':'Why is keeping plasma alive so hard?','What the record does — and does not — prove':'What does the record prove — and not prove?','Why ITER cares about a smaller machine’s marathon':'Why does ITER care?'},
- 'what-is-a-black-hole': {'How a black hole forms':'How does a black hole form?','The event horizon: the point of no return':'What is the event horizon?','Three sizes of monster':'What are the three sizes of black hole?','Myths versus facts':'What are the myths — and the facts?'},
+ 'wallabies-first-animal-transport-42000-years': {'Bones that should not be there':'Why should these bones not be there?','Why they must have come by boat, alive':'Why must they have come by boat, alive?'},
+ 'west-tokamak-39-minute-plasma-record': {'Why keeping plasma alive is so hard':'Why is keeping plasma alive so hard?','What the record does, and does not, prove':'What does the record prove, and not prove?','Why ITER cares about a smaller machine’s marathon':'Why does ITER care?'},
+ 'what-is-a-black-hole': {'How a black hole forms':'How does a black hole form?','The event horizon: the point of no return':'What is the event horizon?','Three sizes of monster':'What are the three sizes of black hole?','Myths versus facts':'What are the myths, and the facts?'},
  'whirligig-beetle-vanishes-underwater-tenth-second': {'What happened':'What happened?','Why breaking the surface is so hard':'Why is breaking the surface so hard?','Why it matters':'Why does it matter?'},
  'wooden-satellite-arbosat-iss-test': {'Not lumber: what densified wood is':'What is densified wood?','Why anyone wants wood up there':'Why would anyone want wood in space?','The verdict comes in 2027':'When will we know if it worked?'},
 }
@@ -144,7 +144,7 @@ def retrofit(path: Path):
     m = re.search(r'(<meta name="description" content=")([^"]*)(")', s)
     if m and len(html.unescape(m.group(2))) > 160:
         meta = html.unescape(m.group(2))
-        cut = meta[:157].rsplit(' ', 1)[0].rstrip(' ,;:—-') + '.'
+        cut = meta[:157].rsplit(' ', 1)[0].rstrip(' ,;:--') + '.'
         if '..' in cut: cut = cut.replace('..', '.')
         s = s[:m.start(2)] + esc_attr(cut) + s[m.end(2):]
         notes.append(f'meta {len(meta)}->{len(cut)}')
@@ -175,7 +175,7 @@ def retrofit(path: Path):
                 subj = html.unescape(alt.group(1)).split(',')[0].strip() if alt else ''
                 if 3 < len(subj) < 60: newcap = subj + '. ' + credit.group(0)
             if len(newcap) > 110:
-                subj = re.split(r'[,—–]', ctext)[0].strip()
+                subj = re.split(r'[,-–]', ctext)[0].strip()
                 newcap = subj + ('. ' + credit.group(0) if credit and credit.group(0) not in subj else '.')
             f = f[:cap.start(2)] + html.escape(newcap) + f[cap.end(2):]
             notes.append(f'caption {len(ctext)}->{len(newcap)}')

@@ -1,4 +1,4 @@
-/* Global Social Hub — Space Unit & Scale Converter (sample, 2026-12-24)
+/* Global Social Hub, Space Unit & Scale Converter (sample, 2026-12-24)
    Shared conversion logic: used by the page and by test-converter.js (Node).
    Constants (exact / defined values):
      1 light-year = 9.4607304725808e12 km  (c x Julian year of 365.25 days)
@@ -52,7 +52,7 @@
      12 significant figures, scientific notation only for the very
      large (>= 1e16) or very small (< 1e-4, non-zero). */
   function formatNumber(n) {
-    if (!isFinite(n)) return '—';
+    if (!isFinite(n)) return '-';
     if (n === 0) return '0';
     var abs = Math.abs(n);
     if (abs >= 1e16 || abs < 1e-4) {
@@ -82,7 +82,7 @@
   /* Compact card value: '40.17 trillion', '268,522', '1.30183'.
      The exact grouped figure is shown separately under it. */
   function formatCard(n) {
-    if (!isFinite(n)) return '—';
+    if (!isFinite(n)) return '-';
     if (n === 0) return '0';
     var abs = Math.abs(n);
     var scales = [[1e15, 'quadrillion'], [1e12, 'trillion'], [1e9, 'billion'], [1e6, 'million']];
@@ -109,13 +109,13 @@
 
   function distanceScaleLine(km) {
     if (!isFinite(km) || km < 0) return 'Enter a distance to see how it compares with familiar landmarks.';
-    if (km === 0) return 'Zero distance — you are already there.';
+    if (km === 0) return 'Zero distance, you are already there.';
     var ly = km / LY_KM, au = km / AU_KM;
     if (km < MOON_KM * 0.995) {
       return 'That is about ' + formatRatio(km / MOON_KM) + ' of the way from Earth to the Moon (384,400 km).';
     }
     if (au < 2) {
-      return 'That is ' + timesPhrase(km / MOON_KM, 'the Earth–Moon distance') + ' — ' +
+      return 'That is ' + timesPhrase(km / MOON_KM, 'the Earth–Moon distance') + ', ' +
         timesPhrase(au, 'the Earth–Sun distance') + '.';
     }
     if (ly < 1) {
@@ -140,8 +140,8 @@
 
   function temperatureScaleLine(kelvin) {
     if (!isFinite(kelvin)) return 'Enter a temperature to see how it compares with familiar landmarks.';
-    if (kelvin < 0) return 'That is below absolute zero (0 K) — colder than anything can physically be. Check the number and try again.';
-    if (kelvin === 0) return 'That is absolute zero — the coldest temperature physics allows, where atoms nearly stop moving.';
+    if (kelvin < 0) return 'That is below absolute zero (0 K), colder than anything can physically be. Check the number and try again.';
+    if (kelvin === 0) return 'That is absolute zero, the coldest temperature physics allows, where atoms nearly stop moving.';
     if (kelvin < 273.15) {
       return 'That is ' + formatRatio(273.15 - kelvin) + ' Celsius degrees below the freezing point of water (0 °C / 32 °F).';
     }
@@ -152,12 +152,12 @@
       return 'That is hotter than human body temperature (about 37 °C) but still below the boiling point of water (100 °C / 212 °F).';
     }
     if (kelvin < 5778) {
-      return 'That is ' + timesPhrase(kelvin / 373.15, 'the boiling point of water measured in Kelvin') + ' — far beyond anything in a kitchen, yet still cooler than the surface of the Sun (5,778 K).';
+      return 'That is ' + timesPhrase(kelvin / 373.15, 'the boiling point of water measured in Kelvin') + ', far beyond anything in a kitchen, yet still cooler than the surface of the Sun (5,778 K).';
     }
     if (kelvin < 15000000) {
       return 'That is ' + timesPhrase(kelvin / 5778, 'the surface temperature of the Sun (5,778 K)') + ', measured the Kelvin way.';
     }
-    return 'That is in the territory of the Sun’s core, which reaches about 15 million Kelvin — hot enough for hydrogen fusion.';
+    return 'That is in the territory of the Sun’s core, which reaches about 15 million Kelvin, hot enough for hydrogen fusion.';
   }
 
   return {

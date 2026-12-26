@@ -30,3 +30,8 @@ schema=H1, US spelling) and REFUSES with the defect list, touching nothing.
 --approved only after Nuwan saw the article and said OK.
 `.github/workflows/queue-guard.yml` re-checks every scheduled article on any
 queue change and fails red naming defects. Publish-time guard is last line only.
+
+## Em-dash ban (2026-12-26, Nuwan order)
+No em-dash character anywhere on either site: visible text, title, meta,
+alt or JSON-LD schema. Use a comma in sentences, a colon in headings, a
+hyphen separator in titles. The guard rejects any page containing one.

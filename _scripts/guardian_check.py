@@ -103,7 +103,7 @@ def main():
         print(f"\n## Guardian check FAILED for {SITE}\n")
         for url, problems in failures.items():
             for p in problems:
-                print(f"- {url} — {p}")
+                print(f"- {url}, {p}")
         return 1
     print(f"All {len(urls)} pages and their images are healthy.")
     return 0
