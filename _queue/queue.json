@@ -989,8 +989,9 @@
     "image": "https://theglobalsocialhub.com/nasa-imap-mission-explained-hook.webp",
     "image_alt": "Illustrative artwork of the Sun inside a violet windsock-shaped heliosphere bubble with a glowing ribbon arc and a small gold probe, under the headline NASA IMAP Mission",
     "read_time": 14,
-    "status": "queued",
-    "approved": true
+    "status": "published",
+    "approved": true,
+    "published_on": "2026-12-28"
   },
   {
     "date": "2026-12-28",
@@ -1002,7 +1003,8 @@
     "image": "https://theglobalsocialhub.com/how-much-of-the-ocean-is-unexplored-hook.webp",
     "image_alt": "Illustrative artwork of a research ship sending a sonar fan down to colorful underwater mountains and a dark trench, under the headline How Much of the Ocean Is Unexplored?",
     "read_time": 14,
-    "status": "queued",
-    "approved": true
+    "status": "published",
+    "approved": true,
+    "published_on": "2026-12-28"
   }
 ]
