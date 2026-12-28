@@ -837,11 +837,12 @@
     "image": "https://theglobalsocialhub.com/quadrantids-2027-hook.webp",
     "image_alt": "Illustration of a bright orange Quadrantid fireball over a frozen lake under a crescent Moon, with text: Quadrantid Meteor Shower 2027, Peaks Jan 3-4",
     "read_time": 7,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
-    "approval_note": "Task 4/4 approved by Nuwan 2026-12-19: seasonal Quadrantids article (sample ~/workspace/seo-seasonal2-sample-dec19/, NASA/IMO verified Dec 28-Jan 12, peak Jan 3-4) queued as one of the Dec 29 pair, 04:30 Asia/Colombo. Dec 29 was empty (both slots); second slot that day still open. Pinterest pin only after the article is live (Dec 29+), never before."
+    "approval_note": "Task 4/4 approved by Nuwan 2026-12-19: seasonal Quadrantids article (sample ~/workspace/seo-seasonal2-sample-dec19/, NASA/IMO verified Dec 28-Jan 12, peak Jan 3-4) queued as one of the Dec 29 pair, 04:30 Asia/Colombo. Dec 29 was empty (both slots); second slot that day still open. Pinterest pin only after the article is live (Dec 29+), never before.",
+    "published_on": "2026-12-29"
   },
   {
     "date": "2026-12-29",
@@ -853,11 +854,12 @@
     "image": "https://theglobalsocialhub.com/australia-batteries-5000mw-hook.webp",
     "image_alt": "Illustration of rows of white grid battery containers beside a solar field at sunset in Australia, with the words Batteries Carried the Heatwave and 5,000 MW First Time",
     "read_time": 7,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-19",
-    "approval_note": "Nuwan approved all 8 queue-gap drafts in chat 2026-12-19 (“Ok drafts 8ම queue කරන්න”) after seeing premium v2 heroes; queued for 2026-12-29 04:30 Asia/Colombo. Bare HELD draft adapted into full site template (photo/hook first, single Key Takeaways, FAQ schema = visible); facts unchanged."
+    "approval_note": "Nuwan approved all 8 queue-gap drafts in chat 2026-12-19 (“Ok drafts 8ම queue කරන්න”) after seeing premium v2 heroes; queued for 2026-12-29 04:30 Asia/Colombo. Bare HELD draft adapted into full site template (photo/hook first, single Key Takeaways, FAQ schema = visible); facts unchanged.",
+    "published_on": "2026-12-29"
   },
   {
     "date": "2026-12-30",

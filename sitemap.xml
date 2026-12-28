@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://theglobalsocialhub.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://theglobalsocialhub.com/home-banner.webp</image:loc></image:image>
   </url>
   <url>
@@ -161,7 +161,7 @@
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/space.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
   </url>
   <url>
@@ -181,7 +181,7 @@
   </url>
   <url>
     <loc>https://theglobalsocialhub.com/world-news.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc></image:image>
   </url>
   <url>
@@ -586,5 +586,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://theglobalsocialhub.com/how-much-of-the-ocean-is-unexplored-hook-og-1200x630.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/quadrantid-meteor-shower-2027-peak-how-to-watch.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/quadrantids-2027-discover-og-1200x630.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://theglobalsocialhub.com/articles/australia-batteries-pass-5000mw-heatwave.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://theglobalsocialhub.com/australia-batteries-5000mw-discover-og-1200x630.webp</image:loc></image:image>
   </url>
 </urlset>
