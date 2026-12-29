@@ -1040,5 +1040,37 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
     "approval_note": "Nuwan saw hero + 390px screenshot in chat and said OK queue GSH pair for tomorrow morning, 2026-12-29 16:03 Asia/Colombo. Topic from rules 97/100 analysis approved 2026-12-29."
+  },
+  {
+    "date": "2026-12-31",
+    "display_date": "December 31, 2026",
+    "file": "anthropic-cofounder-jack-clark-2027-predictions.html",
+    "title": "What Did Anthropic's Cofounder Predict for 2027? Jack Clark's AI Warning",
+    "card_category": "AI & Technology",
+    "card_text": "Anthropic cofounder Jack Clark says 2027 will feel like 10 times 2026, with AI reshaping science and robotics. What he actually said, and what skeptics say.",
+    "image": "https://theglobalsocialhub.com/jack-clark-2027-hook.webp",
+    "image_alt": "Illustration of a researcher at a desk facing glowing 2027 calendar pages, a robot arm and a DNA helix, with the words 2027: 10 Times This Year?",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:07 Asia/Colombo. Queued for 2026-12-31 04:30 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-31",
+    "display_date": "December 31, 2026",
+    "file": "saqqara-tomb-discovery-ramses-ii-sarcophagi.html",
+    "title": "Saqqara Tomb Discovery: Sarcophagi Named for Ramses II's Queen and Son Found in Egypt",
+    "card_category": "Discoveries",
+    "card_text": "Three 3,200-year-old sarcophagi named for Queen Isetnofret I and Prince Khaemwaset were found at Saqqara. What is confirmed, and what is not yet known.",
+    "image": "https://theglobalsocialhub.com/saqqara-sarcophagi-hook.webp",
+    "image_alt": "Illustration of three pink granite sarcophagi and alabaster canopic jars in a torchlit burial chamber at Saqqara, with the words 3 Royal Sarcophagi Found",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:07 Asia/Colombo. Queued for 2026-12-31 04:30 Asia/Colombo."
   }
 ]
