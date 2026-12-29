@@ -130,7 +130,7 @@
       ctx.beginPath(); ctx.arc(cr[0], cr[1], cr[2], 0, Math.PI * 2); ctx.fill(); });
     var pad = 92, maxW = S - pad * 2;
     /* brand row */
-    ctx.fillStyle = "#d94b52";
+    ctx.fillStyle = "#c93a42";
     ctx.beginPath();
     if (ctx.roundRect) ctx.roundRect(pad, 84, 86, 86, 18); else ctx.rect(pad, 84, 86, 86);
     ctx.fill();

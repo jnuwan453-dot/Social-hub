@@ -33,7 +33,7 @@
   --navy:#101d30;
   --navy2:#172d49;
   --blue:#24547e;
-  --red:#d94b52;
+  --red:#c93a42;
   --gold:#e9b85d;
   --paper:#f4f6f9;
   --white:#ffffff;
@@ -922,6 +922,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 </script>
 <style id="batchc-mobile-nav">/* Batch C 2026-12-21: at 390px the nowrap scrolling nav cut "AI & Technology" mid-word at the screen edge. Wrap instead so every nav word is fully visible (rule 99). */@media(max-width:700px){nav{flex-wrap:wrap;overflow-x:visible;justify-content:center;padding:4px 6px}nav a{padding:9px 7px;font-size:12px}}</style>
+<style id="fix2-gsh-labels-red">
+/* Fix 2, 2026-12-29: category labels bigger, red button contrast to WCAG AA. */
+:root{--red:#c93a42}
+.category,.feature-card .category,.fb-badge{font-size:12px;letter-spacing:.5px;padding:6px 10px}
+.hero-tag,.pillar-tag{font-size:12px;letter-spacing:.5px;padding:6px 11px}
+.hero-collage span{font-size:12px;letter-spacing:.5px}
+.res-chip .res-tag{font-size:11.5px;letter-spacing:.4px;padding:4px 8px}
+@media (max-width:600px){.hb-labels a{font-size:11px;letter-spacing:0;padding:18px 1px 8px}}
+@media (max-width:700px){.tagline{font-size:11px}}
+</style>
 </head><body>
 <header id="home">
 
