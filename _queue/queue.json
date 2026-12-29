@@ -1200,5 +1200,37 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
     "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:23 Asia/Colombo. Queued for 2027-01-04 04:30 Asia/Colombo."
+  },
+  {
+    "date": "2027-01-05",
+    "display_date": "January 5, 2027",
+    "file": "why-is-the-ocean-so-warm-marine-heatwaves.html",
+    "title": "Why Is the Ocean So Warm? Marine Heatwaves Cover a Third of the Sea",
+    "card_category": "World News",
+    "card_text": "Preliminary NOAA data put a third of the sea surface in a marine heatwave on December 26, 2026. A very strong El Nino and long term warming explain why.",
+    "image": "https://theglobalsocialhub.com/ocean-so-warm-marine-heatwaves-hook.webp",
+    "image_alt": "Illustration of Earth from orbit with the Pacific Ocean glowing orange and red like a heat map, with text: A Third of the Sea Is in a Heatwave",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:27 Asia/Colombo. Queued for 2027-01-05 04:30 Asia/Colombo."
+  },
+  {
+    "date": "2027-01-05",
+    "display_date": "January 5, 2027",
+    "file": "how-cold-is-space-what-astronauts-feel.html",
+    "title": "How Cold Is Space? What Astronauts Actually Feel",
+    "card_category": "Space",
+    "card_text": "Deep space sits near minus 455 degrees Fahrenheit, yet a spacewalker can face 250 degrees in sunlight. Here is why both numbers are true at once.",
+    "image": "https://theglobalsocialhub.com/how-cold-is-space-astronaut-hook.webp",
+    "image_alt": "Illustration of an astronaut floating near a space station, golden sunlight on one side and dark shadow on the other, with text: How Cold Is Space?",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-29",
+    "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:27 Asia/Colombo. Queued for 2027-01-05 04:30 Asia/Colombo."
   }
 ]
