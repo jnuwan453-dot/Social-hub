@@ -1232,5 +1232,21 @@
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
     "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:27 Asia/Colombo. Queued for 2027-01-05 04:30 Asia/Colombo."
+  },
+  {
+    "date": "2026-12-31",
+    "display_date": "December 31, 2026",
+    "file": "prima-retinal-implant-blind-patients-reading-again.html",
+    "title": "PRIMA Retinal Implant: Blind Patients Are Reading Again",
+    "card_category": "Science",
+    "card_text": "A 2 mm chip under the retina helped 81 percent of trial patients gain meaningful vision. How PRIMA works, what it cannot do, and where it is approved.",
+    "image": "https://theglobalsocialhub.com/prima-retinal-implant-hook.webp",
+    "image_alt": "Illustration of an older patient wearing camera glasses and reading large letters, with a glowing retinal chip, with the words Reading Again",
+    "read_time": 6,
+    "status": "queued",
+    "approved": true,
+    "approved_by": "Nuwan",
+    "approved_on": "2026-12-30",
+    "approval_note": "Nuwan saw hero sample in chat and tapped Ok, Dec 31 extra danna, 2026-12-30 00:25 Asia/Colombo. Explicit exception: extra 3rd article on 2026-12-31, beyond exactly 2 that day."
   }
 ]
