@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" as="image" href="m74-hook-800w.webp" imagesrcset="m74-hook-480w.webp 480w, m74-hook-800w.webp 800w, m74-hook.webp 1600w" imagesizes="(max-width: 900px) 92vw, 500px" fetchpriority="high">
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://cdn.onesignal.com">
 <link rel="preconnect" href="https://groot.mailerlite.com">
@@ -970,7 +971,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   
     <div class="hero-stories">
       <a class="hero-main" href="articles/west-tokamak-39-minute-plasma-record.html">
-        <img loading="eager" src="https://theglobalsocialhub.com/west-tokamak-hook.webp" srcset="https://theglobalsocialhub.com/west-tokamak-hook-480w.webp 480w, https://theglobalsocialhub.com/west-tokamak-hook-800w.webp 800w, https://theglobalsocialhub.com/west-tokamak-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 790px" alt="Illustration of a glowing orange plasma ring inside a tokamak fusion reactor chamber, with the words Nearly 39 Minutes of Artificial Sun" width="1600" height="900" fetchpriority="high">
+        <img loading="lazy" src="https://theglobalsocialhub.com/west-tokamak-hook.webp" srcset="https://theglobalsocialhub.com/west-tokamak-hook-480w.webp 480w, https://theglobalsocialhub.com/west-tokamak-hook-800w.webp 800w, https://theglobalsocialhub.com/west-tokamak-hook.webp 1600w" sizes="(max-width: 900px) 92vw, 790px" alt="Illustration of a glowing orange plasma ring inside a tokamak fusion reactor chamber, with the words Nearly 39 Minutes of Artificial Sun" width="1600" height="900">
         <span class="hero-overlay">
           <span class="hero-tag">Top Story · Science</span>
           <h2>Nearly 39 Minutes of Artificial Sun: France's Fusion Machine Broke a World Record</h2>
@@ -1796,7 +1797,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     }
   }
 </style>
-  <script src="https://www.google.com/recaptcha/api.js"></script>
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
   <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
 </div>
 
@@ -1908,7 +1909,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     }
       </script>
 
-      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript" defer></script>
         <script>
             fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/takel")
         </script>
@@ -2574,8 +2575,9 @@ document.getElementById('year').textContent =
 })();
 </script>
 <style id="tap-targets">/* Mobile tap targets >=48px (2026-12-19) */@media (max-width:700px){nav a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box}footer a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box;padding:12px 8px;margin:2px 0}}</style>
-<script src="assets/on-this-day-data.js"></script>
+<script src="assets/on-this-day-data.js" defer></script>
 <script>
+document.addEventListener("DOMContentLoaded",function(){
 (function(){
   var MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
   var DAYS=[31,29,31,30,31,30,31,31,30,31,30,31];
@@ -2613,6 +2615,7 @@ document.getElementById('year').textContent =
   document.getElementById("otd-today").addEventListener("click",function(){var n=new Date();cur={m:n.getMonth()+1,d:n.getDate(),override:false};render(true);});
   render(false);
 })();
+});
 </script>
 <script src="assets/outbound-tracking.js" defer></script>
 </body>
