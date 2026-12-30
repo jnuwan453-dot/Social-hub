@@ -62,6 +62,16 @@ form button:hover{background:var(--blue)}
   gtag('js', new Date());
   gtag('config', 'G-P5NH506GM0');
 </script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 1, timeDelay: 15 } }] } },
+    });
+  });
+</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Global Social Hub">
 <meta property="og:title" content="Privacy Policy: Cookies and Your Rights | Global Social Hub">

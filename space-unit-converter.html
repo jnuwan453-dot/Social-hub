@@ -127,6 +127,16 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   gtag('js', new Date());
   gtag('config', 'G-P5NH506GM0');
 </script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "01ca7b37-5f01-4707-a0dc-a23d94e22d05",
+      promptOptions: { slidedown: { prompts: [{ type: "push", autoPrompt: true, delay: { pageViews: 1, timeDelay: 15 } }] } },
+    });
+  });
+</script>
 </head>
 <body>
 <div class="topline"></div>
@@ -162,7 +172,7 @@ footer{background:var(--navy);color:#d9e4f0;padding:34px 24px}
   <p class="lede">Astronomy runs on units built for a universe that does not fit on a road sign. A light-year is not a measure of time, an AU is the Earth–Sun distance in disguise, and Kelvin starts where temperature itself runs out. Convert any of them below, then read the plain-English line that puts the number next to something familiar.</p>
 
   <figure class="hero">
-    <img src="images/features/converter-hero.webp" alt="The band of the Milky Way galaxy stretching across a dark sky" width="1200" height="396" fetchpriority="high">
+    <img src="images/features/converter-hero.webp" srcset="images/features/converter-hero-480w.webp 480w, images/features/converter-hero-800w.webp 800w, images/features/converter-hero.webp 1200w" sizes="(max-width: 700px) 92vw, 800px" alt="The band of the Milky Way galaxy stretching across a dark sky" width="1200" height="396" fetchpriority="high">
     <figcaption><strong>Distances too big for everyday words</strong>The numbers in space news only make sense once you can swap between light-years, astronomical units, kilometers and miles, and temperatures between Kelvin, Celsius and Fahrenheit. Use the converters below, then read the plain-English line that puts each number next to something familiar, like the distance to the nearest star or the surface of the Sun. (Image: Global Social Hub)</figcaption>
   </figure>
 
