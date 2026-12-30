@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Data and Mistakes Simulation | Global Social Hub Learning</title><link rel="canonical" href="https://theglobalsocialhub.com/simulations/5-ai-data-mistakes.html"><meta name="robots" content="index, follow"><meta name="author" content="Nuwan Janaka"><meta property="og:type" content="website"><meta property="og:title" content="AI Data and Mistakes Simulation | Global Social Hub Learning"><meta property="og:description" content="AI Data and Mistakes interactive simulation for AI Campus, Undergraduate, Masters, PhD, Teachers. Predict, move, check, with missions, teacher notes and sources."><meta property="og:url" content="https://theglobalsocialhub.com/simulations/5-ai-data-mistakes.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://theglobalsocialhub.com/sim-5-ai-data-mistakes-og-1200x630.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:title" content="AI Data and Mistakes Simulation | Global Social Hub Learning"><meta name="twitter:description" content="AI Data and Mistakes interactive simulation for AI Campus, Undergraduate, Masters, PhD, Teachers. Predict, move, check, with missions, teacher notes and sources."><meta name="twitter:image" content="https://theglobalsocialhub.com/sim-5-ai-data-mistakes-og-1200x630.webp"><meta name="description" content="AI Data and Mistakes interactive simulation for AI Campus, Undergraduate, Masters, PhD, Teachers. Predict, move, check, with missions, teacher notes and sources.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0a0f24;color:#172033}
+.hero{position:relative;overflow:hidden;padding:44px 22px 54px;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,#ffffff55,transparent 18%),radial-gradient(circle at 12% 85%,#ffffff33,transparent 22%)}
+.hero .wrap{position:relative}.kicker{letter-spacing:.18em;font-weight:800;font-size:12px;text-transform:uppercase;opacity:.9}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:12px 0;max-width:820px}.hero p{font-size:18px;line-height:1.55;max-width:760px}
+.tag{display:inline-block;background:#ffffff26;border:1px solid #ffffff70;padding:6px 11px;border-radius:999px;font-weight:700;font-size:13px;margin:3px 2px}
+.wrap{max-width:1040px;margin:0 auto;padding:20px}.card{background:#fff;border-radius:22px;padding:24px;margin:18px 0;box-shadow:0 16px 40px #0005}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+canvas{width:100%;height:auto;display:block;background:linear-gradient(180deg,#0d173d,#070b1d);border-radius:18px}
+label{font-weight:800;display:block;margin:16px 0 6px}input[type=range]{width:100%;accent-color:#6d28d9;height:34px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:14px}
+.stat{background:#eef2ff;border-radius:15px;padding:14px}.stat b{font-size:23px;display:block;color:#312e81;margin-top:4px}
+button,.btn{background:#312e81;color:#fff;border:0;border-radius:999px;padding:11px 17px;font-weight:800;cursor:pointer;margin:4px;display:inline-block;text-decoration:none}
+button.alt{background:#e0e7ff;color:#312e81}button:focus-visible,input:focus-visible,a:focus-visible{outline:4px solid #f59e0b;outline-offset:2px}
+.mission{background:#f8fafc;border:2px solid #e2e8f0;border-radius:16px;padding:14px;margin:10px 0}.mission label{margin:0;font-weight:600}
+.stretch{background:#ecfdf5;border-left:7px solid #059669;padding:15px;border-radius:12px}
+.source{background:#fff7ed;border:2px dashed #f59e0b;border-radius:18px;padding:18px}
+.teacher{background:#fdf4ff;border:2px solid #e9d5ff;border-radius:18px;padding:18px}details{margin:12px 0}summary{font-weight:800;cursor:pointer;padding:8px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #cbd5e1;padding:9px;text-align:left}
+a{color:#4338ca;font-weight:700}li,p{line-height:1.6}.plain{font-size:18px;background:#fffbeb;border-radius:14px;padding:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.simcard{color:#fff;border-radius:22px;padding:24px;min-height:210px;text-decoration:none;display:block;box-shadow:0 16px 36px #0006}
+.simcard h2{font-size:28px;line-height:1.05;margin:10px 0}.simcard p{color:#fff}
+@media print{body{background:#fff}.hero,.noprint{display:none}.card{box-shadow:none;border:1px solid #999}}
+.hero{background:linear-gradient(135deg,#052e16,#065f46 55%,#0ea5e9)}</style></head><body>
+<header class="hero"><div class="wrap"><div class="kicker">Global Social Hub Learning · Interactive Lab</div><span class="tag">AI Campus</span><span class="tag">Undergraduate</span><span class="tag">Masters</span><span class="tag">PhD</span><span class="tag">Teachers</span><h1>NO AI SCORE IS PERFECT.</h1><p>Move the AI cut-off score. Watch found planets, false alarms, missed planets, precision and recall trade off.</p></div></header>
+<main class="wrap">
+<section class="card noprint"><h2>1. Predict, then move</h2><p>Predict what happens to false alarms when the cut-off drops.</p>
+<div class="grid"><div><canvas id="c" width="900" height="460" aria-label="AI Data and Mistakes stage"></canvas><label>AI cut-off score <span id="cv">0.70</span></label><input id="cut" type="range" min="0.30" max="0.95" step="0.01" value="0.70" aria-label="AI cut-off score">
+<p><button id="play">Play</button><button class="alt" id="reset">Reset</button></p></div>
+<div><h3>Linked view: live graph</h3><canvas id="g" width="520" height="340" aria-label="Live graph"></canvas>
+<div class="out"><div class="stat">Found<b id="tp"></b></div><div class="stat">False alarms<b id="fp"></b></div><div class="stat">Missed<b id="fn"></b></div><div class="stat">Precision / recall<b id="pr"></b></div></div></div></div>
+<p class="plain" id="plain" aria-live="polite"></p></section>
+<section class="card noprint"><h2>2. Missions</h2><p><b id="progress"></b></p><div class="mission"><label><input type="checkbox"> <b>Mission 1:</b> Find a cut-off with precision above 80%.</label></div><div class="mission"><label><input type="checkbox"> <b>Mission 2:</b> Pick different cut-offs for a school club and a research team.</label></div><div class="mission"><label><input type="checkbox"> <b>Mission 3:</b> Read the confusion matrix and name each box.</label></div>
+<p class="stretch"><b>Stretch mission, next level up:</b> State data source, version, seed idea and one limit. Explain why test data must stay unseen during training.</p></section>
+<section class="card teacher"><h2>3. Teacher layer and printable worksheet</h2>
+<p><b>Timing:</b> 30 minutes with discussion.</p><p><b>Easy:</b> move cut-off and watch bars. <b>Standard:</b> precision and recall trade-off. <b>Stretch:</b> reproducibility and test split.</p>
+<details><summary>Teacher answer key, tap to open</summary><p>Lower cut-off raises recall and false alarms. Higher cut-off raises precision and misses. Best choice depends on cost of each error.</p></details>
+<h3>Worksheet: AI Data and Mistakes</h3><ol><li>My prediction: ________________________________________</li><li>What I changed: ________________________________________</li><li>What I measured, with units: ________________________________________</li><li>What happened and why: ________________________________________</li><li>One question I still have: ________________________________________</li></ol>
+<p class="noprint"><button onclick="window.print()">Print worksheet</button></p></section>
+<section class="card noprint"><h2>Keep learning on Global Social Hub</h2><p>Read <a href="https://theglobalsocialhub.com/articles/how-ai-chatbots-work.html">How AI chatbots work</a> and <a href="https://theglobalsocialhub.com/articles/k2-18b-search-for-life.html">K2-18b search for life</a>.</p></section>
+<section class="card source"><h2>CHECK THE FACTS YOURSELF</h2><p>Source: NASA Exoplanet Archive, <a href="https://exoplanetarchive.ipac.caltech.edu/">exoplanet data tables</a>, and UNESCO AI in education guidance. Scores are a fixed teaching set.</p>
+<p>Checked 30 December 2026. This is a simplified learning model. Limits: 200 fixed teaching scores, not live telescope data; real models need held-out test data.</p></section>
+<p class="noprint"><a href="index.html">Back to all simulations</a></p></main>
+<script>
+const $=id=>document.getElementById(id);
+function stars(x,w,h,n=90){x.fillStyle='#fff';for(let i=0;i<n;i++){x.globalAlpha=.25+((i*37)%65)/100;x.fillRect((i*97)%w,(i*61)%h,2,2)}x.globalAlpha=1}
+function graph(cv,pts,xlab,ylab,mark){let x=cv.getContext('2d'),W=cv.width,H=cv.height;x.clearRect(0,0,W,H);stars(x,W,H,35);
+let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);if(y0==y1){y1++}
+let L=58,R=18,T=24,B=44;x.strokeStyle='#94a3b8';x.lineWidth=2;x.beginPath();x.moveTo(L,T);x.lineTo(L,H-B);x.lineTo(W-R,H-B);x.stroke();
+x.strokeStyle='#38bdf8';x.lineWidth=4;x.beginPath();pts.forEach((p,i)=>{let px=L+(p[0]-x0)/(x1-x0||1)*(W-L-R),py=H-B-(p[1]-y0)/(y1-y0)*(H-T-B);i?x.lineTo(px,py):x.moveTo(px,py)});x.stroke();
+if(mark){let px=L+(mark[0]-x0)/(x1-x0||1)*(W-L-R),py=H-B-(mark[1]-y0)/(y1-y0)*(H-T-B);x.fillStyle='#fbbf24';x.beginPath();x.arc(px,py,9,0,7);x.fill();x.strokeStyle='#fff';x.stroke()}
+x.fillStyle='#fff';x.font='bold 17px Arial';x.fillText(ylab,10,22);x.fillText(xlab,W/2-50,H-12);
+x.font='15px Arial';x.fillText(y1.toFixed(y1<10?1:0),8,T+5);x.fillText(y0.toFixed(y0<10?1:0),8,H-B);}
+function title(x,t){x.fillStyle='#fff';x.font='bold 26px Arial';x.fillText(t,26,42)}
+let playing=false,timer=null;
+function playBtn(step){let b=$('play');if(!b)return;b.onclick=()=>{playing=!playing;b.textContent=playing?'Pause':'Play';if(playing){timer=setInterval(step,650)}else clearInterval(timer)}}
+function missions(){let boxes=[...document.querySelectorAll('.mission input')];let upd=()=>{$('progress').textContent=boxes.filter(b=>b.checked).length+' of '+boxes.length+' missions done'};boxes.forEach(b=>b.onchange=upd);upd()}
+
+let real=[],fake=[];for(let i=0;i<40;i++)real.push(.35+.63*((i*37)%40)/39);
+for(let i=0;i<160;i++)fake.push(.05+.85*Math.pow(((i*53)%160)/159,2.2));
+function counts(c){let TP=real.filter(s=>s>=c).length,FP=fake.filter(s=>s>=c).length;return[TP,FP,40-TP]}
+function draw(){let c=+$('cut').value;$('cv').textContent=c.toFixed(2);let[TP,FP,FN]=counts(c),TN=160-FP;
+let prec=TP+FP?TP/(TP+FP)*100:100,rec=TP/40*100;
+$('tp').textContent=TP+' of 40';$('fp').textContent=FP;$('fn').textContent=FN;$('pr').textContent=Math.round(prec)+'% / '+Math.round(rec)+'%';
+$('plain').textContent='Cut-off '+c.toFixed(2)+' finds '+TP+' planets, with '+FP+' false alarms and '+FN+' missed. Precision '+Math.round(prec)+'%, recall '+Math.round(rec)+'%. Confusion matrix: TP '+TP+', FP '+FP+', FN '+FN+', TN '+TN+'.';
+let x=$('c').getContext('2d');x.clearRect(0,0,900,460);stars(x,900,460,35);
+let bars=[['Found',TP,'#22c55e',40],['False alarms',FP,'#f87171',160],['Missed',FN,'#fbbf24',40],['Correct no',TN,'#38bdf8',160]];
+bars.forEach((b,i)=>{let bx=75+i*205,bh=255*b[1]/b[3];x.fillStyle=b[2];x.fillRect(bx,355-bh,135,bh);x.fillStyle='#fff';x.font='bold 25px Arial';x.fillText(b[1],bx+48,345-bh);x.font='18px Arial';x.fillText(b[0],bx+8,388)});
+title(x,'Cut-off '+c.toFixed(2)+' | precision '+Math.round(prec)+'% | recall '+Math.round(rec)+'%');
+let pts=[];for(let cc=.3;cc<=.95;cc+=.05){let[a,b]=counts(cc);pts.push([cc,a+b?a/(a+b)*100:100])}graph($('g'),pts,'cut-off','precision %',[c,prec]);}
+$('cut').oninput=draw;$('reset').onclick=()=>{$('cut').value=.7;draw()};
+playBtn(()=>{$('cut').value=Math.min(.95,+$('cut').value+.05);draw()});draw();
+missions();</script><nav class="wrap" aria-label="More learning"><p><strong>More learning:</strong> <a href="../education.html">Education hub</a> · <a href="../free-resources.html">Free resources</a> · <a href="index.html">All simulations</a></p></nav></body></html>

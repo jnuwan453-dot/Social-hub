@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crater and Impact Simulation | Global Social Hub Learning</title><link rel="canonical" href="https://theglobalsocialhub.com/simulations/11-crater-impact.html"><meta name="robots" content="index, follow"><meta name="author" content="Nuwan Janaka"><meta property="og:type" content="website"><meta property="og:title" content="Crater and Impact Simulation | Global Social Hub Learning"><meta property="og:description" content="Crater and Impact interactive simulation for K-2, Grades 3-5, Grades 6-8, Teachers. Predict, move, check, with missions, teacher notes and sources."><meta property="og:url" content="https://theglobalsocialhub.com/simulations/11-crater-impact.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://theglobalsocialhub.com/sim-11-crater-impact-og-1200x630.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:title" content="Crater and Impact Simulation | Global Social Hub Learning"><meta name="twitter:description" content="Crater and Impact interactive simulation for K-2, Grades 3-5, Grades 6-8, Teachers. Predict, move, check, with missions, teacher notes and sources."><meta name="twitter:image" content="https://theglobalsocialhub.com/sim-11-crater-impact-og-1200x630.webp"><meta name="description" content="Crater and Impact interactive simulation for K-2, Grades 3-5, Grades 6-8, Teachers. Predict, move, check, with missions, teacher notes and sources.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0a0f24;color:#172033}
+.hero{position:relative;overflow:hidden;padding:44px 22px 54px;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,#ffffff55,transparent 18%),radial-gradient(circle at 12% 85%,#ffffff33,transparent 22%)}
+.hero .wrap{position:relative}.kicker{letter-spacing:.18em;font-weight:800;font-size:12px;text-transform:uppercase;opacity:.9}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:12px 0;max-width:820px}.hero p{font-size:18px;line-height:1.55;max-width:760px}
+.tag{display:inline-block;background:#ffffff26;border:1px solid #ffffff70;padding:6px 11px;border-radius:999px;font-weight:700;font-size:13px;margin:3px 2px}
+.wrap{max-width:1040px;margin:0 auto;padding:20px}.card{background:#fff;border-radius:22px;padding:24px;margin:18px 0;box-shadow:0 16px 40px #0005}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+canvas{width:100%;height:auto;display:block;background:linear-gradient(180deg,#0d173d,#070b1d);border-radius:18px}
+label{font-weight:800;display:block;margin:16px 0 6px}input[type=range]{width:100%;accent-color:#6d28d9;height:34px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:14px}
+.stat{background:#eef2ff;border-radius:15px;padding:14px}.stat b{font-size:23px;display:block;color:#312e81;margin-top:4px}
+button,.btn{background:#312e81;color:#fff;border:0;border-radius:999px;padding:11px 17px;font-weight:800;cursor:pointer;margin:4px;display:inline-block;text-decoration:none}
+button.alt{background:#e0e7ff;color:#312e81}button:focus-visible,input:focus-visible,a:focus-visible{outline:4px solid #f59e0b;outline-offset:2px}
+.mission{background:#f8fafc;border:2px solid #e2e8f0;border-radius:16px;padding:14px;margin:10px 0}.mission label{margin:0;font-weight:600}
+.stretch{background:#ecfdf5;border-left:7px solid #059669;padding:15px;border-radius:12px}
+.source{background:#fff7ed;border:2px dashed #f59e0b;border-radius:18px;padding:18px}
+.teacher{background:#fdf4ff;border:2px solid #e9d5ff;border-radius:18px;padding:18px}details{margin:12px 0}summary{font-weight:800;cursor:pointer;padding:8px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #cbd5e1;padding:9px;text-align:left}
+a{color:#4338ca;font-weight:700}li,p{line-height:1.6}.plain{font-size:18px;background:#fffbeb;border-radius:14px;padding:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.simcard{color:#fff;border-radius:22px;padding:24px;min-height:210px;text-decoration:none;display:block;box-shadow:0 16px 36px #0006}
+.simcard h2{font-size:28px;line-height:1.05;margin:10px 0}.simcard p{color:#fff}
+@media print{body{background:#fff}.hero,.noprint{display:none}.card{box-shadow:none;border:1px solid #999}}
+.hero{background:linear-gradient(135deg,#292524,#9a3412 58%,#facc15)}</style></head><body>
+<header class="hero"><div class="wrap"><div class="kicker">Global Social Hub Learning · Interactive Lab</div><span class="tag">K-2</span><span class="tag">Grades 3-5</span><span class="tag">Grades 6-8</span><span class="tag">Teachers</span><h1>DROP A SPACE ROCK. MEASURE THE SCAR.</h1><p>Change space rock size and speed. See crater width grow, then link it to a fair-test science fair tray.</p></div></header>
+<main class="wrap">
+<section class="card noprint"><h2>1. Predict, then move</h2><p>Predict: size or speed, which changes crater width more in this model?</p>
+<div class="grid"><div><canvas id="c" width="900" height="460" aria-label="Crater and Impact stage"></canvas><label>Rock width <span id="dv">10</span> m</label><input id="diam" type="range" min="1" max="100" step="1" value="10" aria-label="Rock diameter"><label>Impact speed <span id="sv">20</span> km/s</label><input id="speed" type="range" min="5" max="50" step="1" value="20" aria-label="Impact speed">
+<p><button id="play">Play</button><button class="alt" id="reset">Reset</button></p></div>
+<div><h3>Linked view: live graph</h3><canvas id="g" width="520" height="340" aria-label="Live graph"></canvas>
+<div class="out"><div class="stat">Crater width guide<b id="crater"></b></div><div class="stat">Energy guide<b id="energy"></b></div><div class="stat">Compare<b id="compare"></b></div><div class="stat">Fair test<b>Change one thing</b></div></div></div></div>
+<p class="plain" id="plain" aria-live="polite"></p></section>
+<section class="card noprint"><h2>2. Missions</h2><p><b id="progress"></b></p><div class="mission"><label><input type="checkbox"> <b>Mission 1:</b> Double rock width, keep speed fixed.</label></div><div class="mission"><label><input type="checkbox"> <b>Mission 2:</b> Double speed, keep width fixed.</label></div><div class="mission"><label><input type="checkbox"> <b>Mission 3:</b> Design a flour-tray fair test with repeats.</label></div>
+<p class="stretch"><b>Stretch mission, next level up:</b> Explain why real crater size also depends on rock density, angle and target ground.</p></section>
+<section class="card teacher"><h2>3. Teacher layer and printable worksheet</h2>
+<p><b>Timing:</b> 20 minutes plus tray test if available.</p><p><b>Easy:</b> big rock, big crater picture. <b>Standard:</b> one variable at a time. <b>Stretch:</b> model limits explanation.</p>
+<details><summary>Teacher answer key, tap to open</summary><p>In this guide model width scales near linearly with rock width and weaker with speed. Real impacts vary with angle, density and target.</p></details>
+<h3>Worksheet: Crater and Impact</h3><ol><li>My prediction: ________________________________________</li><li>What I changed: ________________________________________</li><li>What I measured, with units: ________________________________________</li><li>What happened and why: ________________________________________</li><li>One question I still have: ________________________________________</li></ol>
+<p class="noprint"><button onclick="window.print()">Print worksheet</button></p></section>
+<section class="card noprint"><h2>Keep learning on Global Social Hub</h2><p>Read <a href="https://theglobalsocialhub.com/articles/hera-dart-crater-dimorphos.html">Hera, DART and Dimorphos</a> and <a href="https://theglobalsocialhub.com/articles/asteroid-bennu-phosphoesters.html">Asteroid Bennu</a>.</p></section>
+<section class="card source"><h2>CHECK THE FACTS YOURSELF</h2><p>Source: NASA, <a href="https://science.nasa.gov/planetary-defense/">planetary defense and impacts</a>, and USGS crater education pages.</p>
+<p>Checked 30 December 2026. This is a simplified learning model. Limits: teaching scaling guide only, not a hazard forecast; atmosphere breakup is left out.</p></section>
+<p class="noprint"><a href="index.html">Back to all simulations</a></p></main>
+<script>
+const $=id=>document.getElementById(id);
+function stars(x,w,h,n=90){x.fillStyle='#fff';for(let i=0;i<n;i++){x.globalAlpha=.25+((i*37)%65)/100;x.fillRect((i*97)%w,(i*61)%h,2,2)}x.globalAlpha=1}
+function graph(cv,pts,xlab,ylab,mark){let x=cv.getContext('2d'),W=cv.width,H=cv.height;x.clearRect(0,0,W,H);stars(x,W,H,35);
+let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);if(y0==y1){y1++}
+let L=58,R=18,T=24,B=44;x.strokeStyle='#94a3b8';x.lineWidth=2;x.beginPath();x.moveTo(L,T);x.lineTo(L,H-B);x.lineTo(W-R,H-B);x.stroke();
+x.strokeStyle='#38bdf8';x.lineWidth=4;x.beginPath();pts.forEach((p,i)=>{let px=L+(p[0]-x0)/(x1-x0||1)*(W-L-R),py=H-B-(p[1]-y0)/(y1-y0)*(H-T-B);i?x.lineTo(px,py):x.moveTo(px,py)});x.stroke();
+if(mark){let px=L+(mark[0]-x0)/(x1-x0||1)*(W-L-R),py=H-B-(mark[1]-y0)/(y1-y0)*(H-T-B);x.fillStyle='#fbbf24';x.beginPath();x.arc(px,py,9,0,7);x.fill();x.strokeStyle='#fff';x.stroke()}
+x.fillStyle='#fff';x.font='bold 17px Arial';x.fillText(ylab,10,22);x.fillText(xlab,W/2-50,H-12);
+x.font='15px Arial';x.fillText(y1.toFixed(y1<10?1:0),8,T+5);x.fillText(y0.toFixed(y0<10?1:0),8,H-B);}
+function title(x,t){x.fillStyle='#fff';x.font='bold 26px Arial';x.fillText(t,26,42)}
+let playing=false,timer=null;
+function playBtn(step){let b=$('play');if(!b)return;b.onclick=()=>{playing=!playing;b.textContent=playing?'Pause':'Play';if(playing){timer=setInterval(step,650)}else clearInterval(timer)}}
+function missions(){let boxes=[...document.querySelectorAll('.mission input')];let upd=()=>{$('progress').textContent=boxes.filter(b=>b.checked).length+' of '+boxes.length+' missions done'};boxes.forEach(b=>b.onchange=upd);upd()}
+
+function crater(d,v){return 18*d*Math.pow(v/20,.55)}
+function draw(){let d=+$('diam').value,v=+$('speed').value,c=crater(d,v);$('dv').textContent=d;$('sv').textContent=v;
+$('crater').textContent=Math.round(c)+' m';let mass=2700*4/3*Math.PI*Math.pow(d/2,3),E=.5*mass*Math.pow(v*1000,2);
+$('energy').textContent=E>1e15?(E/4.184e15).toFixed(2)+' megatons TNT guide':Math.round(E/4.184e9).toLocaleString()+' tons TNT guide';
+$('compare').textContent=c>500?'About 5 football fields':c>150?'About a football field':c>50?'About a school hall':'About a classroom';
+$('plain').textContent='A '+d+' m rock at '+v+' km/s makes a crater near '+Math.round(c)+' m wide in this teaching model.';
+let x=$('c').getContext('2d');x.clearRect(0,0,900,460);stars(x,900,250,60);
+x.fillStyle='#44403c';x.fillRect(0,300,900,160);
+let w=Math.min(760,120+c*1.05);x.fillStyle='#292524';x.beginPath();x.ellipse(450,355,w/2,62,0,0,Math.PI);x.fill();
+x.strokeStyle='#facc15';x.lineWidth=6;x.beginPath();x.ellipse(450,355,w/2,62,0,0,Math.PI);x.stroke();
+x.fillStyle='#a8a29e';x.beginPath();x.arc(450,150,Math.max(10,d*.75),0,7);x.fill();
+x.strokeStyle='#fb923c';x.lineWidth=5;x.beginPath();x.moveTo(450,150+Math.max(10,d*.75));x.lineTo(450,300);x.stroke();
+x.fillStyle='#fff';x.font='bold 19px Arial';x.fillText('crater about '+Math.round(c)+' m',365,438);
+title(x,d+' m rock | '+v+' km/s');
+let pts=[];for(let dd=1;dd<=100;dd+=9)pts.push([dd,crater(dd,v)]);graph($('g'),pts,'rock width m','crater m',[d,c]);}
+$('diam').oninput=$('speed').oninput=draw;$('reset').onclick=()=>{$('diam').value=10;$('speed').value=20;draw()};
+playBtn(()=>{$('diam').value=Math.min(100,+$('diam').value+10);draw()});draw();
+missions();</script><nav class="wrap" aria-label="More learning"><p><strong>More learning:</strong> <a href="../education.html">Education hub</a> · <a href="../free-resources.html">Free resources</a> · <a href="index.html">All simulations</a></p></nav></body></html>

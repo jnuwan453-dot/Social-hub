@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stars and Telescope Simulation | Global Social Hub Learning</title><link rel="canonical" href="https://theglobalsocialhub.com/simulations/4-stars-telescope.html"><meta name="robots" content="index, follow"><meta name="author" content="Nuwan Janaka"><meta property="og:type" content="website"><meta property="og:title" content="Stars and Telescope Simulation | Global Social Hub Learning"><meta property="og:description" content="Stars and Telescope interactive simulation for 9-11 O/L, 12-13 A/L, Campus, Teachers. Predict, move, check, with missions, teacher notes and sources."><meta property="og:url" content="https://theglobalsocialhub.com/simulations/4-stars-telescope.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://theglobalsocialhub.com/sim-4-stars-telescope-og-1200x630.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:title" content="Stars and Telescope Simulation | Global Social Hub Learning"><meta name="twitter:description" content="Stars and Telescope interactive simulation for 9-11 O/L, 12-13 A/L, Campus, Teachers. Predict, move, check, with missions, teacher notes and sources."><meta name="twitter:image" content="https://theglobalsocialhub.com/sim-4-stars-telescope-og-1200x630.webp"><meta name="description" content="Stars and Telescope interactive simulation for 9-11 O/L, 12-13 A/L, Campus, Teachers. Predict, move, check, with missions, teacher notes and sources.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0a0f24;color:#172033}
+.hero{position:relative;overflow:hidden;padding:44px 22px 54px;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,#ffffff55,transparent 18%),radial-gradient(circle at 12% 85%,#ffffff33,transparent 22%)}
+.hero .wrap{position:relative}.kicker{letter-spacing:.18em;font-weight:800;font-size:12px;text-transform:uppercase;opacity:.9}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:12px 0;max-width:820px}.hero p{font-size:18px;line-height:1.55;max-width:760px}
+.tag{display:inline-block;background:#ffffff26;border:1px solid #ffffff70;padding:6px 11px;border-radius:999px;font-weight:700;font-size:13px;margin:3px 2px}
+.wrap{max-width:1040px;margin:0 auto;padding:20px}.card{background:#fff;border-radius:22px;padding:24px;margin:18px 0;box-shadow:0 16px 40px #0005}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+canvas{width:100%;height:auto;display:block;background:linear-gradient(180deg,#0d173d,#070b1d);border-radius:18px}
+label{font-weight:800;display:block;margin:16px 0 6px}input[type=range]{width:100%;accent-color:#6d28d9;height:34px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:14px}
+.stat{background:#eef2ff;border-radius:15px;padding:14px}.stat b{font-size:23px;display:block;color:#312e81;margin-top:4px}
+button,.btn{background:#312e81;color:#fff;border:0;border-radius:999px;padding:11px 17px;font-weight:800;cursor:pointer;margin:4px;display:inline-block;text-decoration:none}
+button.alt{background:#e0e7ff;color:#312e81}button:focus-visible,input:focus-visible,a:focus-visible{outline:4px solid #f59e0b;outline-offset:2px}
+.mission{background:#f8fafc;border:2px solid #e2e8f0;border-radius:16px;padding:14px;margin:10px 0}.mission label{margin:0;font-weight:600}
+.stretch{background:#ecfdf5;border-left:7px solid #059669;padding:15px;border-radius:12px}
+.source{background:#fff7ed;border:2px dashed #f59e0b;border-radius:18px;padding:18px}
+.teacher{background:#fdf4ff;border:2px solid #e9d5ff;border-radius:18px;padding:18px}details{margin:12px 0}summary{font-weight:800;cursor:pointer;padding:8px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #cbd5e1;padding:9px;text-align:left}
+a{color:#4338ca;font-weight:700}li,p{line-height:1.6}.plain{font-size:18px;background:#fffbeb;border-radius:14px;padding:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.simcard{color:#fff;border-radius:22px;padding:24px;min-height:210px;text-decoration:none;display:block;box-shadow:0 16px 36px #0006}
+.simcard h2{font-size:28px;line-height:1.05;margin:10px 0}.simcard p{color:#fff}
+@media print{body{background:#fff}.hero,.noprint{display:none}.card{box-shadow:none;border:1px solid #999}}
+.hero{background:linear-gradient(135deg,#1e1b4b,#7c2d12 60%,#f59e0b)}</style></head><body>
+<header class="hero"><div class="wrap"><div class="kicker">Global Social Hub Learning · Interactive Lab</div><span class="tag">9-11 O/L</span><span class="tag">12-13 A/L</span><span class="tag">Campus</span><span class="tag">Teachers</span><h1>BIGGER MIRROR. SHARPER STARS.</h1><p>Change mirror width, star temperature and air blur. Compare a school telescope, Hubble and Webb.</p></div></header>
+<main class="wrap">
+<section class="card noprint"><h2>1. Predict, then move</h2><p>Predict: does a bigger mirror make stars brighter, sharper, or both?</p>
+<div class="grid"><div><canvas id="c" width="900" height="460" aria-label="Stars and Telescope stage"></canvas><label>Mirror width <span id="av">0.20</span> m</label><input id="ap" type="range" min="0.05" max="8" step="0.05" value="0.2" aria-label="Mirror width"><label>Star temperature <span id="tv">5800</span> K</label><input id="temp" type="range" min="3000" max="12000" step="100" value="5800" aria-label="Star temperature"><label>Air blur, seeing <span id="sev">1.0</span> arcsec</label><input id="seeing" type="range" min="0" max="3" step="0.1" value="1" aria-label="Seeing">
+<p><button id="play">Play</button><button class="alt" id="reset">Reset</button><button class="alt preset" data-v="0.2">School 0.2 m</button><button class="alt preset" data-v="2.4">Hubble 2.4 m</button><button class="alt preset" data-v="6.5">Webb 6.5 m</button></p></div>
+<div><h3>Linked view: live graph</h3><canvas id="g" width="520" height="340" aria-label="Live graph"></canvas>
+<div class="out"><div class="stat">Sharpest detail<b id="res"></b></div><div class="stat">Light vs eye<b id="light"></b></div><div class="stat">Peak wavelength<b id="peak"></b></div><div class="stat">Star color<b id="col"></b></div></div></div></div>
+<p class="plain" id="plain" aria-live="polite"></p></section>
+<section class="card noprint"><h2>2. Missions</h2><p><b id="progress"></b></p><div class="mission"><label><input type="checkbox"> <b>Mission 1:</b> Compare school mirror and Webb detail.</label></div><div class="mission"><label><input type="checkbox"> <b>Mission 2:</b> Set seeing 3 and explain ground limits.</label></div><div class="mission"><label><input type="checkbox"> <b>Mission 3:</b> Heat star to 10000 K and read peak wavelength.</label></div>
+<p class="stretch"><b>Stretch mission, next level up:</b> Use Rayleigh limit and Wien law by hand for one case, then state one real limit the formulas miss.</p></section>
+<section class="card teacher"><h2>3. Teacher layer and printable worksheet</h2>
+<p><b>Timing:</b> 25 minutes.</p><p><b>Easy:</b> preset buttons only. <b>Standard:</b> mirror and temperature together. <b>Stretch:</b> formula check plus limits.</p>
+<details><summary>Teacher answer key, tap to open</summary><p>Bigger mirror collects more light and gives finer detail. Seeing can dominate on the ground. Hotter stars peak at shorter wavelength.</p></details>
+<h3>Worksheet: Stars and Telescope</h3><ol><li>My prediction: ________________________________________</li><li>What I changed: ________________________________________</li><li>What I measured, with units: ________________________________________</li><li>What happened and why: ________________________________________</li><li>One question I still have: ________________________________________</li></ol>
+<p class="noprint"><button onclick="window.print()">Print worksheet</button></p></section>
+<section class="card noprint"><h2>Keep learning on Global Social Hub</h2><p>Visit the <a href="https://theglobalsocialhub.com/webb-telescope.html">Webb Telescope hub</a> and <a href="https://theglobalsocialhub.com/articles/roman-telescope-first-images-l2.html">Roman telescope at L2</a>.</p></section>
+<section class="card source"><h2>CHECK THE FACTS YOURSELF</h2><p>Source: NASA Webb, <a href="https://science.nasa.gov/mission/webb/">James Webb Space Telescope</a>, 6.5 m mirror. Rayleigh limit at 550 nm.</p>
+<p>Checked 30 December 2026. This is a simplified learning model. Limits: simple diffraction plus seeing added in quadrature; detector and optics flaws left out.</p></section>
+<p class="noprint"><a href="index.html">Back to all simulations</a></p></main>
+<script>
+const $=id=>document.getElementById(id);
+function stars(x,w,h,n=90){x.fillStyle='#fff';for(let i=0;i<n;i++){x.globalAlpha=.25+((i*37)%65)/100;x.fillRect((i*97)%w,(i*61)%h,2,2)}x.globalAlpha=1}
+function graph(cv,pts,xlab,ylab,mark){let x=cv.getContext('2d'),W=cv.width,H=cv.height;x.clearRect(0,0,W,H);stars(x,W,H,35);
+let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);if(y0==y1){y1++}
+let L=58,R=18,T=24,B=44;x.strokeStyle='#94a3b8';x.lineWidth=2;x.beginPath();x.moveTo(L,T);x.lineTo(L,H-B);x.lineTo(W-R,H-B);x.stroke();
+x.strokeStyle='#38bdf8';x.lineWidth=4;x.beginPath();pts.forEach((p,i)=>{let px=L+(p[0]-x0)/(x1-x0||1)*(W-L-R),py=H-B-(p[1]-y0)/(y1-y0)*(H-T-B);i?x.lineTo(px,py):x.moveTo(px,py)});x.stroke();
+if(mark){let px=L+(mark[0]-x0)/(x1-x0||1)*(W-L-R),py=H-B-(mark[1]-y0)/(y1-y0)*(H-T-B);x.fillStyle='#fbbf24';x.beginPath();x.arc(px,py,9,0,7);x.fill();x.strokeStyle='#fff';x.stroke()}
+x.fillStyle='#fff';x.font='bold 17px Arial';x.fillText(ylab,10,22);x.fillText(xlab,W/2-50,H-12);
+x.font='15px Arial';x.fillText(y1.toFixed(y1<10?1:0),8,T+5);x.fillText(y0.toFixed(y0<10?1:0),8,H-B);}
+function title(x,t){x.fillStyle='#fff';x.font='bold 26px Arial';x.fillText(t,26,42)}
+let playing=false,timer=null;
+function playBtn(step){let b=$('play');if(!b)return;b.onclick=()=>{playing=!playing;b.textContent=playing?'Pause':'Play';if(playing){timer=setInterval(step,650)}else clearInterval(timer)}}
+function missions(){let boxes=[...document.querySelectorAll('.mission input')];let upd=()=>{$('progress').textContent=boxes.filter(b=>b.checked).length+' of '+boxes.length+' missions done'};boxes.forEach(b=>b.onchange=upd);upd()}
+
+function draw(){let D=+$('ap').value,T=+$('temp').value,see=+$('seeing').value;$('av').textContent=D.toFixed(2);$('tv').textContent=T;$('sev').textContent=see.toFixed(1);
+let diff=1.22*550e-9/D*206265,total=Math.sqrt(diff*diff+see*see);
+$('res').textContent=total.toFixed(2)+' arcsec';$('light').textContent=Math.round((D/.007)**2).toLocaleString()+'x';
+let peak=2898000/T;$('peak').textContent=Math.round(peak)+' nm';$('col').textContent=T<4500?'Orange red':T<6000?'Yellow white':T<8000?'White':'Blue white';
+$('plain').textContent='A '+D.toFixed(2)+' m mirror gives detail near '+total.toFixed(2)+' arcsec with this air blur. The star peaks at '+Math.round(peak)+' nm.';
+let x=$('c').getContext('2d');x.clearRect(0,0,900,460);stars(x,900,460,120);
+let blur=Math.max(3,Math.min(52,total*16)),col=T<4500?'#fb923c':T<6000?'#fde68a':T<8000?'#f8fafc':'#93c5fd';
+[385,515].forEach(px=>{let g=x.createRadialGradient(px,185,2,px,185,blur*2.3);g.addColorStop(0,col);g.addColorStop(1,col+'00');x.fillStyle=g;x.beginPath();x.arc(px,185,blur*2.3,0,7);x.fill();x.fillStyle=col;x.beginPath();x.arc(px,185,Math.max(4,blur*.32),0,7);x.fill()});
+x.fillStyle='#fff';x.font='19px Arial';x.fillText('Two close stars',395,305);
+let w=70+D/8*650;x.fillStyle='#f59e0b';x.fillRect(125,355,w,28);x.strokeStyle='#fff';x.strokeRect(125,355,720,28);
+x.fillStyle='#fff';x.font='bold 19px Arial';x.fillText('Mirror '+D.toFixed(2)+' m',125,345);
+let grad=x.createLinearGradient(125,0,845,0);grad.addColorStop(0,'#7f1d1d');grad.addColorStop(.45,'#facc15');grad.addColorStop(.7,'#22c55e');grad.addColorStop(1,'#7c3aed');
+x.fillStyle=grad;x.fillRect(125,405,720,18);let px=125+Math.max(0,Math.min(1,(peak-250)/900))*720;x.fillStyle='#fff';x.fillRect(px-3,398,6,32);
+title(x,'Detail '+total.toFixed(2)+' arcsec | peak '+Math.round(peak)+' nm');
+let pts=[];for(let d=.05;d<=8;d*=1.35){let dd=1.22*550e-9/d*206265;pts.push([d,Math.sqrt(dd*dd+see*see)])}graph($('g'),pts,'mirror m','detail arcsec',[D,total]);}
+['ap','temp','seeing'].forEach(id=>$(id).oninput=draw);
+document.querySelectorAll('.preset').forEach(b=>b.onclick=()=>{$('ap').value=b.dataset.v;if(+b.dataset.v>6)$('seeing').value=0;draw()});
+$('reset').onclick=()=>{$('ap').value=.2;$('temp').value=5800;$('seeing').value=1;draw()};
+playBtn(()=>{$('temp').value=Math.min(12000,+$('temp').value+500);draw()});draw();
+missions();</script><nav class="wrap" aria-label="More learning"><p><strong>More learning:</strong> <a href="../education.html">Education hub</a> · <a href="../free-resources.html">Free resources</a> · <a href="index.html">All simulations</a></p></nav></body></html>

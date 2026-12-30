@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Earth Tilt and Seasons Simulation | Global Social Hub Learning</title><link rel="canonical" href="https://theglobalsocialhub.com/simulations/1-earth-tilt-seasons.html"><meta name="robots" content="index, follow"><meta name="author" content="Nuwan Janaka"><meta property="og:type" content="website"><meta property="og:title" content="Earth Tilt and Seasons Simulation | Global Social Hub Learning"><meta property="og:description" content="Earth Tilt and Seasons interactive simulation for Grades 3-5, Grades 6-8, 9-11 O/L, Teachers. Predict, move, check, with missions, teacher notes and sources."><meta property="og:url" content="https://theglobalsocialhub.com/simulations/1-earth-tilt-seasons.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://theglobalsocialhub.com/sim-1-earth-tilt-seasons-og-1200x630.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:title" content="Earth Tilt and Seasons Simulation | Global Social Hub Learning"><meta name="twitter:description" content="Earth Tilt and Seasons interactive simulation for Grades 3-5, Grades 6-8, 9-11 O/L, Teachers. Predict, move, check, with missions, teacher notes and sources."><meta name="twitter:image" content="https://theglobalsocialhub.com/sim-1-earth-tilt-seasons-og-1200x630.webp"><meta name="description" content="Earth Tilt and Seasons interactive simulation for Grades 3-5, Grades 6-8, 9-11 O/L, Teachers. Predict, move, check, with missions, teacher notes and sources.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0a0f24;color:#172033}
+.hero{position:relative;overflow:hidden;padding:44px 22px 54px;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,#ffffff55,transparent 18%),radial-gradient(circle at 12% 85%,#ffffff33,transparent 22%)}
+.hero .wrap{position:relative}.kicker{letter-spacing:.18em;font-weight:800;font-size:12px;text-transform:uppercase;opacity:.9}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:.98;margin:12px 0;max-width:820px}.hero p{font-size:18px;line-height:1.55;max-width:760px}
+.tag{display:inline-block;background:#ffffff26;border:1px solid #ffffff70;padding:6px 11px;border-radius:999px;font-weight:700;font-size:13px;margin:3px 2px}
+.wrap{max-width:1040px;margin:0 auto;padding:20px}.card{background:#fff;border-radius:22px;padding:24px;margin:18px 0;box-shadow:0 16px 40px #0005}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+canvas{width:100%;height:auto;display:block;background:linear-gradient(180deg,#0d173d,#070b1d);border-radius:18px}
+label{font-weight:800;display:block;margin:16px 0 6px}input[type=range]{width:100%;accent-color:#6d28d9;height:34px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:14px}
+.stat{background:#eef2ff;border-radius:15px;padding:14px}.stat b{font-size:23px;display:block;color:#312e81;margin-top:4px}
+button,.btn{background:#312e81;color:#fff;border:0;border-radius:999px;padding:11px 17px;font-weight:800;cursor:pointer;margin:4px;display:inline-block;text-decoration:none}
+button.alt{background:#e0e7ff;color:#312e81}button:focus-visible,input:focus-visible,a:focus-visible{outline:4px solid #f59e0b;outline-offset:2px}
+.mission{background:#f8fafc;border:2px solid #e2e8f0;border-radius:16px;padding:14px;margin:10px 0}.mission label{margin:0;font-weight:600}
+.stretch{background:#ecfdf5;border-left:7px solid #059669;padding:15px;border-radius:12px}
+.source{background:#fff7ed;border:2px dashed #f59e0b;border-radius:18px;padding:18px}
+.teacher{background:#fdf4ff;border:2px solid #e9d5ff;border-radius:18px;padding:18px}details{margin:12px 0}summary{font-weight:800;cursor:pointer;padding:8px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #cbd5e1;padding:9px;text-align:left}
+a{color:#4338ca;font-weight:700}li,p{line-height:1.6}.plain{font-size:18px;background:#fffbeb;border-radius:14px;padding:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.simcard{color:#fff;border-radius:22px;padding:24px;min-height:210px;text-decoration:none;display:block;box-shadow:0 16px 36px #0006}
+.simcard h2{font-size:28px;line-height:1.05;margin:10px 0}.simcard p{color:#fff}
+@media print{body{background:#fff}.hero,.noprint{display:none}.card{box-shadow:none;border:1px solid #999}}
+.hero{background:linear-gradient(135deg,#064e3b,#2563eb 58%,#f59e0b)}</style></head><body>
+<header class="hero"><div class="wrap"><div class="kicker">Global Social Hub Learning · Interactive Lab</div><span class="tag">Grades 3-5</span><span class="tag">Grades 6-8</span><span class="tag">9-11 O/L</span><span class="tag">Teachers</span><h1>TILT EARTH. SWAP THE SEASONS.</h1><p>Move the tilt, month and latitude. Watch the Sun path, day length and seasons change together, from Colombo to the poles.</p></div></header>
+<main class="wrap">
+<section class="card noprint"><h2>1. Predict, then move</h2><p>Predict first: if tilt becomes 0 degrees, will seasons stay or vanish? Then move the slider.</p>
+<div class="grid"><div><canvas id="c" width="900" height="460" aria-label="Earth Tilt and Seasons stage"></canvas><label>Earth tilt <span id="tv">23.5</span> degrees</label><input id="tilt" type="range" min="0" max="45" step="0.5" value="23.5" aria-label="Earth tilt"><label>Month <span id="mv">June</span></label><input id="month" type="range" min="0" max="11" step="1" value="5" aria-label="Month"><label>Latitude <span id="lv">7</span> degrees, Colombo preset</label><input id="lat" type="range" min="-66" max="66" step="1" value="7" aria-label="Latitude">
+<p><button id="play">Play</button><button class="alt" id="reset">Reset</button><button class="alt preset" data-v="7">Colombo 7N</button><button class="alt preset" data-v="40">40N</button><button class="alt preset" data-v="-40">40S</button></p></div>
+<div><h3>Linked view: live graph</h3><canvas id="g" width="520" height="340" aria-label="Live graph"></canvas>
+<div class="out"><div class="stat">Season here<b id="season"></b></div><div class="stat">Noon Sun height<b id="sunh"></b></div><div class="stat">Day length<b id="dayl"></b></div><div class="stat">Earth-Sun distance<b id="dist"></b></div></div></div></div>
+<p class="plain" id="plain" aria-live="polite"></p></section>
+<section class="card noprint"><h2>2. Missions</h2><p><b id="progress"></b></p><div class="mission"><label><input type="checkbox"> <b>Mission 1:</b> Set tilt 0 and describe the year.</label></div><div class="mission"><label><input type="checkbox"> <b>Mission 2:</b> Compare Colombo in June and December.</label></div><div class="mission"><label><input type="checkbox"> <b>Mission 3:</b> Test the distance wrong idea: January is near closest to the Sun, so why is the north in winter?</label></div>
+<p class="stretch"><b>Stretch mission, next level up:</b> At latitude 40 north, calculate noon Sun height at both solstices and explain the gap with tilt geometry.</p></section>
+<section class="card teacher"><h2>3. Teacher layer and printable worksheet</h2>
+<p><b>Timing:</b> 20 minutes: 4 predict, 10 explore, 6 explain.</p><p><b>Easy:</b> move month only and name the season. <b>Standard:</b> compare two latitudes in one month. <b>Stretch:</b> solstice angle calculation.</p>
+<details><summary>Teacher answer key, tap to open</summary><p>Tilt 0 removes seasons. Colombo near the equator has small day-length change. Seasons come from tilt changing Sun height and day length, not distance.</p></details>
+<h3>Worksheet: Earth Tilt and Seasons</h3><ol><li>My prediction: ________________________________________</li><li>What I changed: ________________________________________</li><li>What I measured, with units: ________________________________________</li><li>What happened and why: ________________________________________</li><li>One question I still have: ________________________________________</li></ol>
+<p class="noprint"><button onclick="window.print()">Print worksheet</button></p></section>
+<section class="card noprint"><h2>Keep learning on Global Social Hub</h2><p>Read <a href="https://theglobalsocialhub.com/articles/why-is-it-cold-in-january-closest-to-the-sun.html">Why is it cold in January?</a> and use <a href="https://theglobalsocialhub.com/free-resources.html">Free Resources</a>.</p></section>
+<section class="card source"><h2>CHECK THE FACTS YOURSELF</h2><p>Source: NASA Space Place, <a href="https://spaceplace.nasa.gov/seasons/en/">Why do we have seasons?</a> Earth tilt is about 23.5 degrees.</p>
+<p>Checked 30 December 2026. This is a simplified learning model. Limits: circular-orbit dates and a simple day-length formula; local weather is not modeled.</p></section>
+<p class="noprint"><a href="index.html">Back to all simulations</a></p></main>
+<script>
+const $=id=>document.getElementById(id);
+function stars(x,w,h,n=90){x.fillStyle='#fff';for(let i=0;i<n;i++){x.globalAlpha=.25+((i*37)%65)/100;x.fillRect((i*97)%w,(i*61)%h,2,2)}x.globalAlpha=1}
+function graph(cv,pts,xlab,ylab,mark){let x=cv.getContext('2d'),W=cv.width,H=cv.height;x.clearRect(0,0,W,H);stars(x,W,H,35);
+let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);if(y0==y1){y1++}
+let L=58,R=18,T=24,B=44;x.strokeStyle='#94a3b8';x.lineWidth=2;x.beginPath();x.moveTo(L,T);x.lineTo(L,H-B);x.lineTo(W-R,H-B);x.stroke();
+x.strokeStyle='#38bdf8';x.lineWidth=4;x.beginPath();pts.forEach((p,i)=>{let px=L+(p[0]-x0)/(x1-x0||1)*(W-L-R),py=H-B-(p[1]-y0)/(y1-y0)*(H-T-B);i?x.lineTo(px,py):x.moveTo(px,py)});x.stroke();
+if(mark){let px=L+(mark[0]-x0)/(x1-x0||1)*(W-L-R),py=H-B-(mark[1]-y0)/(y1-y0)*(H-T-B);x.fillStyle='#fbbf24';x.beginPath();x.arc(px,py,9,0,7);x.fill();x.strokeStyle='#fff';x.stroke()}
+x.fillStyle='#fff';x.font='bold 17px Arial';x.fillText(ylab,10,22);x.fillText(xlab,W/2-50,H-12);
+x.font='15px Arial';x.fillText(y1.toFixed(y1<10?1:0),8,T+5);x.fillText(y0.toFixed(y0<10?1:0),8,H-B);}
+function title(x,t){x.fillStyle='#fff';x.font='bold 26px Arial';x.fillText(t,26,42)}
+let playing=false,timer=null;
+function playBtn(step){let b=$('play');if(!b)return;b.onclick=()=>{playing=!playing;b.textContent=playing?'Pause':'Play';if(playing){timer=setInterval(step,650)}else clearInterval(timer)}}
+function missions(){let boxes=[...document.querySelectorAll('.mission input')];let upd=()=>{$('progress').textContent=boxes.filter(b=>b.checked).length+' of '+boxes.length+' missions done'};boxes.forEach(b=>b.onchange=upd);upd()}
+
+const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function calc(t,m,la){let decl=-t*Math.cos((m+.5)/12*2*Math.PI);let h=Math.max(0,90-Math.abs(la-decl));
+let cosH=-Math.tan(la*Math.PI/180)*Math.tan(decl*Math.PI/180);cosH=Math.max(-1,Math.min(1,cosH));let day=24*Math.acos(cosH)/Math.PI;return{decl,h,day}}
+function draw(){let t=+$('tilt').value,m=+$('month').value,la=+$('lat').value;$('tv').textContent=t;$('mv').textContent=months[m];$('lv').textContent=la;
+let r=calc(t,m,la);let season=Math.abs(la)<15?'Tropical, small change':(la*r.decl>8?'Summer':la*r.decl<-8?'Winter':'Spring or autumn');
+$('season').textContent=season;$('sunh').textContent=Math.round(r.h)+' degrees';$('dayl').textContent=r.day.toFixed(1)+' hours';
+let dist=149.6-2.5*Math.cos(m/12*2*Math.PI);$('dist').textContent=dist.toFixed(1)+' million km';
+$('plain').textContent='At latitude '+la+', '+months[m]+' gives noon Sun height '+Math.round(r.h)+' degrees and day length '+r.day.toFixed(1)+' hours. Tilt, not distance, drives the season.';
+let x=$('c').getContext('2d');x.clearRect(0,0,900,460);stars(x,900,460);
+let g=x.createRadialGradient(115,230,8,115,230,95);g.addColorStop(0,'#fff7cc');g.addColorStop(1,'#f59e0b00');x.fillStyle=g;x.beginPath();x.arc(115,230,95,0,7);x.fill();
+x.fillStyle='#fbbf24';x.beginPath();x.arc(115,230,42,0,7);x.fill();x.fillStyle='#78350f';x.font='bold 19px Arial';x.fillText('SUN',92,237);
+x.strokeStyle='#fde68a';x.lineWidth=3;for(let y=125;y<=335;y+=52){x.beginPath();x.moveTo(170,y);x.lineTo(555,y);x.stroke()}
+x.save();x.translate(685,230);x.rotate(-t*Math.PI/180*(m>2&&m<9?1:-1));
+let eg=x.createRadialGradient(-35,-35,10,0,0,112);eg.addColorStop(0,'#7dd3fc');eg.addColorStop(1,'#1d4ed8');x.fillStyle=eg;x.beginPath();x.arc(0,0,108,0,7);x.fill();
+x.fillStyle='#22c55e';x.beginPath();x.ellipse(-35,-42,48,27,-.5,0,7);x.fill();x.beginPath();x.ellipse(32,50,55,29,.4,0,7);x.fill();
+x.save();x.beginPath();x.arc(0,0,108,0,7);x.clip();x.fillStyle='#050816aa';x.fillRect(0,-108,108,216);x.restore();
+x.strokeStyle='#fff';x.lineWidth=5;x.beginPath();x.moveTo(0,-148);x.lineTo(0,148);x.stroke();x.fillStyle='#fff';x.font='bold 22px Arial';x.fillText('N',-8,-156);x.fillText('S',-8,174);x.restore();
+title(x,months[m]+' | tilt '+t+' degrees | latitude '+la);
+let pts=months.map((_,i)=>[i+1,calc(t,i,la).day]);graph($('g'),pts,'month','day hours',[m+1,r.day]);}
+['tilt','month','lat'].forEach(id=>$(id).oninput=draw);
+document.querySelectorAll('.preset').forEach(b=>b.onclick=()=>{$('lat').value=b.dataset.v;draw()});
+$('reset').onclick=()=>{$('tilt').value=23.5;$('month').value=5;$('lat').value=7;draw()};
+playBtn(()=>{$('month').value=(+$('month').value+1)%12;draw()});draw();
+missions();</script><nav class="wrap" aria-label="More learning"><p><strong>More learning:</strong> <a href="../education.html">Education hub</a> · <a href="../free-resources.html">Free resources</a> · <a href="index.html">All simulations</a></p></nav></body></html>
