@@ -35,3 +35,5 @@ queue change and fails red naming defects. Publish-time guard is last line only.
 No em-dash character anywhere on either site: visible text, title, meta,
 alt or JSON-LD schema. Use a comma in sentences, a colon in headings, a
 hyphen separator in titles. The guard rejects any page containing one.
+
+- Author meta on every page: `<meta name="author" content="Nuwan Janaka">` (never the site name). Schema author is the Person Nuwan Janaka; publisher stays the Organization.
