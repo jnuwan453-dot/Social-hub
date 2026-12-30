@@ -1797,8 +1797,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     }
   }
 </style>
-  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-  <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+  <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD" style="min-height:78px"></div>
 </div>
 
               <input type="hidden" name="ml-submit" value="1">
@@ -1833,11 +1832,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     </div>
 <!-- Google sign-in (added alongside the MailerLite form, the form below is unchanged) -->
 <div class="g-signin" style="margin:16px 0 0">
-  <div id="g-signin-button"></div>
+  <div id="g-signin-button" style="min-height:44px"></div>
   <p id="g-signin-msg" style="display:none;font-size:14px;line-height:1.5;margin:10px 0 0"></p>
   <p style="font-size:12px;color:#8fa8c4;margin:8px 0 0">Or continue with Google in one click, then confirm in your inbox. Signing up is only for these story emails, every article stays free to read, no account needed.</p>
 </div>
-<script src="https://accounts.google.com/gsi/client" async defer></script>
 <script>
   // ===== PER-CARD CONFIG, only "offer" changes per card (see table) =====
   var GSIGNIN_CONFIG = {
@@ -1876,10 +1874,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       });
   }
 
-  window.addEventListener("load", function () {
+  window.gSigninInit = function () {
     if (!window.google || !google.accounts || !google.accounts.id) {
-      // Google's script was blocked or failed to load: point at the form
-      // below, which remains the working signup path.
       gSigninShowMsg("Please use the email form above to join.");
       return;
     }
@@ -1896,7 +1892,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       shape: "pill",
       logo_alignment: "left"
     });
-  });
+  };
 </script>
 <!-- /Google sign-in -->
 
@@ -1909,10 +1905,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     }
       </script>
 
-      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript" defer></script>
-        <script>
-            fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/takel")
-        </script>
 
     <style type="text/css">
       /* GSH dark-band fit, overrides for the MailerLite embed */
@@ -2618,5 +2610,39 @@ document.addEventListener("DOMContentLoaded",function(){
 });
 </script>
 <script src="assets/outbound-tracking.js" defer></script>
+<script>
+  // Load the heavy signup third parties (reCAPTCHA, Google sign-in,
+  // MailerLite) only when the reader scrolls near the form, so they do
+  // not block the hero paint on mobile. Same form, same look.
+  (function () {
+    var form = document.getElementById("mlb2-49333038");
+    if (!form) return;
+    var loaded = false;
+    function loadScript(src, onload) {
+      var el = document.createElement("script");
+      el.src = src; el.async = true;
+      if (onload) el.onload = onload;
+      document.body.appendChild(el);
+    }
+    function loadAll() {
+      if (loaded) return; loaded = true;
+      loadScript("https://www.google.com/recaptcha/api.js");
+      loadScript("https://accounts.google.com/gsi/client", function () {
+        if (window.gSigninInit) window.gSigninInit();
+      });
+      loadScript("https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519");
+      fetch("https://assets.mailerlite.com/jsonp/2838669/forms/205674705644946899/takel").catch(function(){});
+    }
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); loadAll(); }
+      }, { rootMargin: "800px 0px" });
+      io.observe(form);
+    } else {
+      window.addEventListener("load", loadAll);
+    }
+    form.addEventListener("focusin", loadAll);
+  })();
+</script>
 </body>
 </html>
