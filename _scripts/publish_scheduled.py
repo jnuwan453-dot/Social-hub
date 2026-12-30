@@ -107,7 +107,7 @@ CARD_TEMPLATE = """      <article class="feature-card" data-category="{card_cate
           <span class="category">{card_category}</span>
           <h3>{title}</h3>
           <p>{card_text}</p>
-          <div class="story-meta">Global Social Hub &middot; {display_date} &middot; {read_time} min read</div>
+          <div class="story-meta">By <a href="author.html">Nuwan Janaka</a> &middot; {display_date} &middot; {read_time} min read</div>
           <a class="read-link" href="articles/{file}">Read Article &rarr;</a>
         </div>
       </article>
