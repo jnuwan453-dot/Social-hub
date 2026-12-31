@@ -1087,11 +1087,12 @@
     "image": "https://theglobalsocialhub.com/artemis-ii-launch-date-crew-hero.webp",
     "image_alt": "Illustration of four astronauts in orange suits walking toward a launching Moon rocket under a huge full Moon, with text: Artemis II, Already Flew",
     "read_time": 6,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
-    "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:10 Asia/Colombo. Queued for 2027-01-01 04:30 Asia/Colombo."
+    "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:10 Asia/Colombo. Queued for 2027-01-01 04:30 Asia/Colombo.",
+    "published_on": "2027-01-01"
   },
   {
     "date": "2027-01-01",
@@ -1103,11 +1104,12 @@
     "image": "https://theglobalsocialhub.com/ces-2027-humanoid-robots-hero.webp",
     "image_alt": "Illustration of a white humanoid robot gesturing on a neon-lit Las Vegas exhibition floor, with text: CES 2027, Humanoid Robots",
     "read_time": 6,
-    "status": "queued",
+    "status": "published",
     "approved": true,
     "approved_by": "Nuwan",
     "approved_on": "2026-12-29",
-    "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:10 Asia/Colombo. Queued for 2027-01-01 04:30 Asia/Colombo."
+    "approval_note": "Nuwan saw hero images + phone screenshots in chat and said OK, 2026-12-29 16:10 Asia/Colombo. Queued for 2027-01-01 04:30 Asia/Colombo.",
+    "published_on": "2027-01-01"
   },
   {
     "date": "2027-01-02",
